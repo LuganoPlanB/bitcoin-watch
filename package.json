@@ -1,14 +1,13 @@
 {
-  "name": "portwatch-vi",
+  "name": "bitcoin-watch",
   "private": true,
   "type": "module",
-  "description": "Tracker of community efforts to run GTA VI on PC, plus the scout that updates it every 3 hours.",
+  "description": "A topic-first Bitcoin protocol research index.",
   "scripts": {
-    "scout": "node scripts/scout.mjs",
-    "scout:dry": "node scripts/scout.mjs --dry-run"
+    "build": "node scripts/build-site.mjs",
+    "build:fixture": "node scripts/build-site.mjs",
+    "preview": "node scripts/preview.mjs",
+    "test": "node --test tests/*.test.mjs"
   },
-  "engines": { "node": ">=20" },
-  "dependencies": {
-    "@anthropic-ai/sdk": "latest"
-  }
+  "engines": { "node": ">=20" }
 }

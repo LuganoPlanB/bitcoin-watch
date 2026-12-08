@@ -1,0 +1,8 @@
+{
+  "title": "Bitcoin Watch",
+  "description": "A topic-first research index for Bitcoin protocol development.",
+  "featuredTopic": {
+    "title": "Post Quantum Security",
+    "introduction": "Follow proposals and primary sources about Bitcoin's transition to post-quantum security."
+  }
+}

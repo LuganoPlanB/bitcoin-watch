@@ -1,31 +1,21 @@
-// Deploy-time build, run by .github/workflows/pages.yml after the site files are copied:
-//   node scripts/build-site.mjs _site
-// Writes the article pages, news archive, RSS feed, sitemap and IndexNow key into the site folder.
-// It also compares the new sitemap with the one that's live now and, if any URL is new or changed,
-// writes indexnow.json (outside the site folder) for the workflow to send once the deploy is live.
-import { readFile, writeFile, mkdir } from 'node:fs/promises';
-import { dirname, join } from 'node:path';
-import { buildSite, changedUrls, indexNowPayload, SITE_URL } from './lib/site-build.mjs';
+// Explicit offline entry point. The publish directory is always _site/.
+import { mkdir, readFile, rm, writeFile } from 'node:fs/promises';
+import { join } from 'node:path';
+import { buildBitcoinSite } from './lib/bitcoin-site.mjs';
 
-const out = process.argv[2] || '_site';
-const data = JSON.parse(await readFile('data/tracker.json', 'utf8'));
-const { files, entries } = buildSite(data);
-
+if (process.argv.length > 2) throw new Error('Usage: node scripts/build-site.mjs (writes _site/)');
+const fixture = JSON.parse(await readFile('data/bitcoin-watch.json', 'utf8'));
+const files = buildBitcoinSite(fixture);
+const publishFiles = JSON.parse(await readFile('publish-files.json', 'utf8'));
+if (!Array.isArray(publishFiles) || !publishFiles.every((path) => typeof path === 'string'
+    && /^[a-zA-Z0-9][a-zA-Z0-9._/-]*$/.test(path) && !path.split('/').includes('..'))
+    || new Set(publishFiles).size !== publishFiles.length
+    || JSON.stringify(Object.keys(files).sort()) !== JSON.stringify([...publishFiles].sort())) {
+  throw new Error('Generated files must match the explicit publish-files.json allowlist.');
+}
+await rm('_site', { recursive: true, force: true });
+await mkdir('_site', { recursive: true });
 for (const [path, content] of Object.entries(files)) {
-  const target = join(out, path);
-  await mkdir(dirname(target), { recursive: true });
-  await writeFile(target, content);
+  await writeFile(join('_site', path), content);
 }
-
-let previous = null;
-try {
-  const res = await fetch(`${SITE_URL}sitemap.xml`, { signal: AbortSignal.timeout(15000) });
-  if (res.ok) previous = await res.text();
-} catch (err) {
-  console.log(`Couldn't read the live sitemap (${err.message}); treating every URL as new.`);
-}
-const urls = changedUrls(previous, entries);
-if (urls.length) await writeFile('indexnow.json', JSON.stringify(indexNowPayload(urls)));
-
-console.log(`Wrote ${Object.keys(files).length} files to ${out}/.`);
-console.log(urls.length ? `New or changed since the last deploy:\n  ${urls.join('\n  ')}` : 'No URL changed since the last deploy.');
+console.log(`Built Bitcoin Watch: ${Object.keys(files).length} file(s) in _site/ (offline).`);
