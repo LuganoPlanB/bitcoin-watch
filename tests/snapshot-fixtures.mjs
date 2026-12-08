@@ -14,7 +14,7 @@ export async function syntheticFetch({ failures = {}, edited = false } = {}) {
   const second = JSON.parse(await fixture('delving-topic.json'));
   second.id = 2419;
   second.post_stream.posts.forEach((post) => { post.topic_id = 2419; post.id += 100; });
-  second.post_stream.stream = [9101, 9102, 9103];
+  second.post_stream.stream = second.post_stream.posts.map((post) => post.id);
   const candidate = config.topics[topic.id]['commit-delay-reveal'].aliases[0];
   const bodies = {
     'https://delvingbitcoin.org/t/3338.json': first,

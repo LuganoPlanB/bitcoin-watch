@@ -85,19 +85,43 @@ async function json(url, context, headers) {
 async function discourse(entry, context) {
   const url = httpsUrl(entry.url);
   const match = /^\/t\/(?:[^/]+\/)?([1-9]\d*)\/?$/.exec(url.pathname);
-  if (url.hostname !== 'delvingbitcoin.org' || !match) invalid('Discourse reader accepts only a Delving topic permalink.');
-  const topicId = Number(match[1]);
+  const topicId = Number(match?.[1]);
+  if (url.hostname !== 'delvingbitcoin.org' || !positiveInt(topicId)) invalid('Discourse reader accepts only a Delving topic permalink.');
   const endpoint = `${url.origin}/t/${topicId}.json`;
   const { value } = await json(endpoint, context);
   if (value?.id !== topicId || typeof value.title !== 'string' || !Array.isArray(value.post_stream?.posts) || !Array.isArray(value.post_stream?.stream)) invalid('Malformed or mismatched Delving topic.');
-  const posts = value.post_stream.posts.slice(0, context.limits.discoursePosts);
+
   const stream = value.post_stream.stream;
-  const ids = new Set();
+  const streamIds = new Set(stream);
+  if (!stream.every(positiveInt) || streamIds.size !== stream.length) invalid('Malformed or duplicate Delving stream identity.');
+  const recentIds = stream.slice(-context.limits.discoursePosts);
+  const postsById = new Map();
+  for (const post of value.post_stream.posts) {
+    if (!streamIds.has(post?.id) || postsById.has(post.id)) invalid('Malformed or duplicate Delving post identity.');
+    postsById.set(post.id, post);
+  }
+
+  // Topic JSON ordinarily includes the opening page. Get the missing recent IDs in one bounded request.
+  const missingIds = recentIds.filter((id) => !postsById.has(id));
+  if (missingIds.length) {
+    const postEndpoint = new URL(`/t/${topicId}/posts.json`, url.origin);
+    for (const id of missingIds) postEndpoint.searchParams.append('post_ids[]', String(id));
+    const { value: batch } = await json(postEndpoint.href, context);
+    const requestedIds = new Set(missingIds);
+    const posts = batch?.post_stream?.posts;
+    if (!Array.isArray(posts) || posts.length !== requestedIds.size) invalid('Delving recent post response does not match the requested window.');
+    for (const post of posts) {
+      if (!requestedIds.delete(post?.id)) invalid('Delving returned an unexpected or duplicate recent post ID.');
+      postsById.set(post.id, post);
+    }
+  }
+
+  const postNumbers = new Set();
   const events = [];
-  for (const post of posts) {
-    if (!positiveInt(post?.id) || !positiveInt(post.post_number) || !positiveInt(post.version) || ids.has(post.id)
-      || !stream.includes(post.id) || (post.topic_id !== undefined && post.topic_id !== topicId)) invalid('Malformed or duplicate Delving post identity.');
-    ids.add(post.id);
+  for (const id of recentIds) {
+    const post = postsById.get(id);
+    if (post.topic_id !== topicId || !positiveInt(post.post_number) || !positiveInt(post.version) || postNumbers.has(post.post_number)) invalid('Malformed or duplicate Delving post identity.');
+    postNumbers.add(post.post_number);
     const created = timestamp(post.created_at);
     const updated = timestamp(post.updated_at);
     if (updated < created) invalid('Delving post update precedes creation.');
@@ -108,8 +132,8 @@ async function discourse(entry, context) {
   }
   return {
     state: 'ok', upstreamId: `discourse:delvingbitcoin.org:topic:${topicId}`, title: value.title, events,
-    coverage: { kind: 'topic-window', endpoint, requests: 1, limit: context.limits.discoursePosts, returned: posts.length, totalKnown: stream.length,
-      complete: stream.length === ids.size && stream.every((id) => ids.has(id)), deletionsObserved: false },
+    coverage: { kind: 'topic-window', endpoint, requests: missingIds.length ? 2 : 1, limit: context.limits.discoursePosts,
+      returned: recentIds.length, totalKnown: stream.length, complete: recentIds.length === stream.length, deletionsObserved: false },
   };
 }
 

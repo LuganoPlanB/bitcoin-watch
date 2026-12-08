@@ -51,9 +51,9 @@ test('Delving fixture replay adds one stable edit event and keeps upstream creat
     id: 'discourse:delvingbitcoin.org:post:9001:revision:2', upstreamId: 'discourse:delvingbitcoin.org:post:9001',
     kind: 'post-edited', eventTime: '2026-12-08T09:30:00.000Z', primaryUrl: 'https://delvingbitcoin.org/t/3338/1', summary: 'Post 1 edited (revision 2)',
   });
-  assert.equal(first.coverage.complete, false);
+  assert.equal(first.coverage.complete, true);
   assert.equal(edited.coverage.deletionsObserved, false);
-  assert.equal(edited.coverage.totalKnown, 3);
+  assert.equal(edited.coverage.totalKnown, 1);
   assert.equal(edited.coverage.returned, 1);
   assert.equal(original.calls.length, 1);
   const drift = structuredClone(edited);
@@ -61,21 +61,42 @@ test('Delving fixture replay adds one stable edit event and keeps upstream creat
   assert.deepEqual(mergeSourceEvents(edited, drift).events, edited.events, 'A stable revision keeps its first upstream event time');
 });
 
-test('Delving requests one topic window, caps returned posts at twenty and does not infer removals', async () => {
+test('Delving requests at most twenty recent post IDs even when the opening page does not overlap', async () => {
   const value = JSON.parse(await fixture('delving-topic.json'));
-  value.post_stream.posts = Array.from({ length: 25 }, (_, index) => ({ ...value.post_stream.posts[0], id: 9001 + index, post_number: index + 1 }));
-  value.post_stream.stream = value.post_stream.posts.map((post) => post.id);
-  const fake = transport({ 'https://delvingbitcoin.org/t/3338.json': JSON.stringify(value) });
+  const posts = Array.from({ length: 45 }, (_, index) => ({ ...value.post_stream.posts[0], id: 9001 + index, post_number: index + 1 }));
+  value.post_stream.posts = posts.slice(0, 20);
+  value.post_stream.stream = posts.map((post) => post.id);
+  const recent = posts.slice(-20);
+  const query = recent.map((post) => `post_ids%5B%5D=${post.id}`).join('&');
+  const fake = transport({
+    'https://delvingbitcoin.org/t/3338.json': JSON.stringify(value),
+    [`https://delvingbitcoin.org/t/3338/posts.json?${query}`]: JSON.stringify({ post_stream: { posts: [...recent].reverse() } }),
+  });
   const result = await readSource(discussion, { ...fake, checkedAt });
-  assert.equal(fake.calls.length, 1);
-  assert.equal(result.events.length, 20);
-  assert.equal(result.coverage.limit, 20);
-  assert.equal(result.coverage.complete, false);
-  assert.equal(result.coverage.deletionsObserved, false);
+  assert.equal(fake.calls.length, 2);
+  assert.deepEqual(result.events.map((event) => event.upstreamId), recent.map((post) => `discourse:delvingbitcoin.org:post:${post.id}`));
+  assert.deepEqual(result.coverage, { kind: 'topic-window', endpoint: 'https://delvingbitcoin.org/t/3338.json', requests: 2, limit: 20, returned: 20, totalKnown: 45, complete: false, deletionsObserved: false });
   const changedSource = await readSource(discussion, { ...fake, checkedAt });
   changedSource.upstreamId = 'discourse:delvingbitcoin.org:topic:2419';
   changedSource.events = [];
   assert.deepEqual(mergeSourceEvents(result, changedSource).events, []);
+});
+
+test('Delving rejects incomplete, wrong-topic, duplicate or unrequested recent posts and invalid dates', async () => {
+  const value = JSON.parse(await fixture('delving-topic.json'));
+  value.post_stream.stream.push(9003, 9004);
+  const base = value.post_stream.posts[0];
+  const third = { ...base, id: 9003, post_number: 3 };
+  const fourth = { ...base, id: 9004, post_number: 4 };
+  for (const posts of [[third], [third, third], [third, { ...fourth, id: 9005 }],
+    [third, { ...fourth, topic_id: 2419 }], [third, { ...fourth, updated_at: 'unknown' }]]) {
+    const fake = transport({
+      'https://delvingbitcoin.org/t/3338.json': JSON.stringify(value),
+      'https://delvingbitcoin.org/t/3338/posts.json?post_ids%5B%5D=9003&post_ids%5B%5D=9004': JSON.stringify({ post_stream: { posts } }),
+    });
+    await assert.rejects(readSource(discussion, { ...fake, checkedAt }), { code: 'invalid-data' });
+    assert.equal(fake.calls.length, 2);
+  }
 });
 
 test('mail aliases merge only after raw headers prove the same exact Message-ID', async () => {
@@ -196,7 +217,7 @@ test('collection and replay preserve Markdown bytes, stable IDs, notes and curat
   const secondTopic = JSON.parse(await fixture('delving-topic.json'));
   secondTopic.id = 2419;
   secondTopic.post_stream.posts.forEach((post) => { post.topic_id = 2419; post.id += 100; });
-  secondTopic.post_stream.stream = [9101, 9102, 9103];
+  secondTopic.post_stream.stream = secondTopic.post_stream.posts.map((post) => post.id);
   const fake = transport({
     'https://delvingbitcoin.org/t/3338.json': await fixture('delving-topic.json'),
     'https://delvingbitcoin.org/t/2419.json': JSON.stringify(secondTopic),

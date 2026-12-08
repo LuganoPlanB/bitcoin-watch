@@ -10,13 +10,13 @@ Every request is an anonymous GET, with credentials omitted, no authorization he
 
 | Importer | Requests and supported scope | Stable event identity and event date |
 | --- | --- | --- |
-| `discourse` | One `https://delvingbitcoin.org/t/{topic-id}.json` request; at most 20 returned posts. Topic ID must match the permalink. | Post ID plus creation, or post ID plus upstream revision number for an edit. Uses `created_at` and `updated_at` respectively. |
+| `discourse` | One `https://delvingbitcoin.org/t/{topic-id}.json` request, plus at most one `/t/{topic-id}/posts.json` request for missing IDs from the latest 20 posts in its visible stream. Both responses must match the curated topic. | Post ID plus creation, or post ID plus upstream revision number for an edit. Uses `created_at` and `updated_at` respectively. |
 | `mail` | One raw message for a supported primary archive URL, plus at most three explicitly configured candidate aliases. | Exact header Message-ID, retaining case. Publication time is the message's Date header. |
 | `github` | One first-page GET to `/repos/{owner}/{repo}/commits?per_page=30&page=1`; repository must be explicitly configured and match the curated repository URL. | Configured owner/repo plus commit SHA. Uses the commit's committer timestamp. |
 
 `checkedAt` records when collection was attempted; it is never an event date. Replaying a known event ID preserves its first observed upstream event time. An edit's next revision gets a separate event; a check by itself creates no activity. Events missing from a later window remain retained. No reader infers source deletion, consensus, BIP status, activation, total repository activity or board progress.
 
-Delving coverage records returned posts, known stream size and whether that visible stream fits the response window. A partial response cannot establish the disappearance of a post. The GitHub window describes the current default branch's first page of commits; it does not claim complete repository history, pull requests, issues, all branches or Projects coverage. Even an empty page is only the observed commit window.
+Delving coverage records the observed recent posts, known stream size and whether that visible stream fits the window. Every selected post must resolve with a matching ID, topic and valid timestamps before advancing the last successful check. Older saved events remain available after they fall outside the window. The GitHub window describes the current default branch's first page of commits; it does not claim complete repository history, pull requests, issues, all branches or Projects coverage. Even an empty page is only the observed commit window.
 
 ## Mail evidence and configuration
 
