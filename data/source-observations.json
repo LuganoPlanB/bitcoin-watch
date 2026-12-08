@@ -1,14 +1,14 @@
 {
   "version": 1,
   "provenance": "live",
-  "checkedAt": "2026-12-08T22:10:53.303Z",
+  "checkedAt": "2026-12-08T22:39:42.924Z",
   "records": [
     {
       "topicId": "post-quantum-security",
       "entryId": "cryptography-upgrade",
       "importer": "discourse",
       "primaryUrl": "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338",
-      "checkedAt": "2026-12-08T22:10:53.303Z",
+      "checkedAt": "2026-12-08T22:39:42.924Z",
       "upstreamId": "discourse:delvingbitcoin.org:topic:3338",
       "events": [
         {
@@ -234,15 +234,259 @@
           "eventTime": "2026-12-08T09:25:50.994Z",
           "primaryUrl": "https://delvingbitcoin.org/t/3338/20",
           "summary": "Post 20 edited (revision 3)"
+        },
+        {
+          "id": "discourse:delvingbitcoin.org:post:9615:created",
+          "upstreamId": "discourse:delvingbitcoin.org:post:9615",
+          "kind": "post-created",
+          "eventTime": "2026-12-08T16:33:19.032Z",
+          "primaryUrl": "https://delvingbitcoin.org/t/3338/40",
+          "summary": "Post 40 published"
+        },
+        {
+          "id": "discourse:delvingbitcoin.org:post:9619:created",
+          "upstreamId": "discourse:delvingbitcoin.org:post:9619",
+          "kind": "post-created",
+          "eventTime": "2026-12-08T17:10:17.727Z",
+          "primaryUrl": "https://delvingbitcoin.org/t/3338/41",
+          "summary": "Post 41 published"
+        },
+        {
+          "id": "discourse:delvingbitcoin.org:post:9615:revision:2",
+          "upstreamId": "discourse:delvingbitcoin.org:post:9615",
+          "kind": "post-edited",
+          "eventTime": "2026-12-08T17:25:59.081Z",
+          "primaryUrl": "https://delvingbitcoin.org/t/3338/40",
+          "summary": "Post 40 edited (revision 2)"
+        },
+        {
+          "id": "discourse:delvingbitcoin.org:post:9622:created",
+          "upstreamId": "discourse:delvingbitcoin.org:post:9622",
+          "kind": "post-created",
+          "eventTime": "2026-12-08T17:38:50.389Z",
+          "primaryUrl": "https://delvingbitcoin.org/t/3338/42",
+          "summary": "Post 42 published"
+        },
+        {
+          "id": "discourse:delvingbitcoin.org:post:9623:created",
+          "upstreamId": "discourse:delvingbitcoin.org:post:9623",
+          "kind": "post-created",
+          "eventTime": "2026-12-08T17:41:23.065Z",
+          "primaryUrl": "https://delvingbitcoin.org/t/3338/43",
+          "summary": "Post 43 published"
+        },
+        {
+          "id": "discourse:delvingbitcoin.org:post:9622:revision:2",
+          "upstreamId": "discourse:delvingbitcoin.org:post:9622",
+          "kind": "post-edited",
+          "eventTime": "2026-12-08T17:44:49.541Z",
+          "primaryUrl": "https://delvingbitcoin.org/t/3338/42",
+          "summary": "Post 42 edited (revision 2)"
+        },
+        {
+          "id": "discourse:delvingbitcoin.org:post:9626:created",
+          "upstreamId": "discourse:delvingbitcoin.org:post:9626",
+          "kind": "post-created",
+          "eventTime": "2026-12-08T17:50:47.247Z",
+          "primaryUrl": "https://delvingbitcoin.org/t/3338/44",
+          "summary": "Post 44 published"
+        },
+        {
+          "id": "discourse:delvingbitcoin.org:post:9623:revision:2",
+          "upstreamId": "discourse:delvingbitcoin.org:post:9623",
+          "kind": "post-edited",
+          "eventTime": "2026-12-08T17:51:28.522Z",
+          "primaryUrl": "https://delvingbitcoin.org/t/3338/43",
+          "summary": "Post 43 edited (revision 2)"
+        },
+        {
+          "id": "discourse:delvingbitcoin.org:post:9627:created",
+          "upstreamId": "discourse:delvingbitcoin.org:post:9627",
+          "kind": "post-created",
+          "eventTime": "2026-12-08T17:52:41.124Z",
+          "primaryUrl": "https://delvingbitcoin.org/t/3338/45",
+          "summary": "Post 45 published"
+        },
+        {
+          "id": "discourse:delvingbitcoin.org:post:9628:created",
+          "upstreamId": "discourse:delvingbitcoin.org:post:9628",
+          "kind": "post-created",
+          "eventTime": "2026-12-08T17:59:41.471Z",
+          "primaryUrl": "https://delvingbitcoin.org/t/3338/46",
+          "summary": "Post 46 published"
+        },
+        {
+          "id": "discourse:delvingbitcoin.org:post:9629:created",
+          "upstreamId": "discourse:delvingbitcoin.org:post:9629",
+          "kind": "post-created",
+          "eventTime": "2026-12-08T18:06:48.154Z",
+          "primaryUrl": "https://delvingbitcoin.org/t/3338/47",
+          "summary": "Post 47 published"
+        },
+        {
+          "id": "discourse:delvingbitcoin.org:post:9631:created",
+          "upstreamId": "discourse:delvingbitcoin.org:post:9631",
+          "kind": "post-created",
+          "eventTime": "2026-12-08T18:27:12.107Z",
+          "primaryUrl": "https://delvingbitcoin.org/t/3338/48",
+          "summary": "Post 48 published"
+        },
+        {
+          "id": "discourse:delvingbitcoin.org:post:9633:created",
+          "upstreamId": "discourse:delvingbitcoin.org:post:9633",
+          "kind": "post-created",
+          "eventTime": "2026-12-08T18:44:47.460Z",
+          "primaryUrl": "https://delvingbitcoin.org/t/3338/49",
+          "summary": "Post 49 published"
+        },
+        {
+          "id": "discourse:delvingbitcoin.org:post:9634:created",
+          "upstreamId": "discourse:delvingbitcoin.org:post:9634",
+          "kind": "post-created",
+          "eventTime": "2026-12-08T18:44:57.183Z",
+          "primaryUrl": "https://delvingbitcoin.org/t/3338/50",
+          "summary": "Post 50 published"
+        },
+        {
+          "id": "discourse:delvingbitcoin.org:post:9636:created",
+          "upstreamId": "discourse:delvingbitcoin.org:post:9636",
+          "kind": "post-created",
+          "eventTime": "2026-12-08T19:02:30.755Z",
+          "primaryUrl": "https://delvingbitcoin.org/t/3338/51",
+          "summary": "Post 51 published"
+        },
+        {
+          "id": "discourse:delvingbitcoin.org:post:9637:created",
+          "upstreamId": "discourse:delvingbitcoin.org:post:9637",
+          "kind": "post-created",
+          "eventTime": "2026-12-08T19:16:26.969Z",
+          "primaryUrl": "https://delvingbitcoin.org/t/3338/52",
+          "summary": "Post 52 published"
+        },
+        {
+          "id": "discourse:delvingbitcoin.org:post:9638:created",
+          "upstreamId": "discourse:delvingbitcoin.org:post:9638",
+          "kind": "post-created",
+          "eventTime": "2026-12-08T19:27:51.097Z",
+          "primaryUrl": "https://delvingbitcoin.org/t/3338/53",
+          "summary": "Post 53 published"
+        },
+        {
+          "id": "discourse:delvingbitcoin.org:post:9638:revision:2",
+          "upstreamId": "discourse:delvingbitcoin.org:post:9638",
+          "kind": "post-edited",
+          "eventTime": "2026-12-08T19:33:33.843Z",
+          "primaryUrl": "https://delvingbitcoin.org/t/3338/53",
+          "summary": "Post 53 edited (revision 2)"
+        },
+        {
+          "id": "discourse:delvingbitcoin.org:post:9643:created",
+          "upstreamId": "discourse:delvingbitcoin.org:post:9643",
+          "kind": "post-created",
+          "eventTime": "2026-12-08T20:18:53.354Z",
+          "primaryUrl": "https://delvingbitcoin.org/t/3338/54",
+          "summary": "Post 54 published"
+        },
+        {
+          "id": "discourse:delvingbitcoin.org:post:9643:revision:2",
+          "upstreamId": "discourse:delvingbitcoin.org:post:9643",
+          "kind": "post-edited",
+          "eventTime": "2026-12-08T20:27:59.378Z",
+          "primaryUrl": "https://delvingbitcoin.org/t/3338/54",
+          "summary": "Post 54 edited (revision 2)"
+        },
+        {
+          "id": "discourse:delvingbitcoin.org:post:9645:created",
+          "upstreamId": "discourse:delvingbitcoin.org:post:9645",
+          "kind": "post-created",
+          "eventTime": "2026-12-08T20:42:47.229Z",
+          "primaryUrl": "https://delvingbitcoin.org/t/3338/55",
+          "summary": "Post 55 published"
+        },
+        {
+          "id": "discourse:delvingbitcoin.org:post:9647:created",
+          "upstreamId": "discourse:delvingbitcoin.org:post:9647",
+          "kind": "post-created",
+          "eventTime": "2026-12-08T21:13:41.128Z",
+          "primaryUrl": "https://delvingbitcoin.org/t/3338/56",
+          "summary": "Post 56 published"
+        },
+        {
+          "id": "discourse:delvingbitcoin.org:post:9647:revision:2",
+          "upstreamId": "discourse:delvingbitcoin.org:post:9647",
+          "kind": "post-edited",
+          "eventTime": "2026-12-08T21:30:11.864Z",
+          "primaryUrl": "https://delvingbitcoin.org/t/3338/56",
+          "summary": "Post 56 edited (revision 2)"
+        },
+        {
+          "id": "discourse:delvingbitcoin.org:post:9651:created",
+          "upstreamId": "discourse:delvingbitcoin.org:post:9651",
+          "kind": "post-created",
+          "eventTime": "2026-12-08T21:31:50.181Z",
+          "primaryUrl": "https://delvingbitcoin.org/t/3338/57",
+          "summary": "Post 57 published"
+        },
+        {
+          "id": "discourse:delvingbitcoin.org:post:9652:created",
+          "upstreamId": "discourse:delvingbitcoin.org:post:9652",
+          "kind": "post-created",
+          "eventTime": "2026-12-08T21:38:10.626Z",
+          "primaryUrl": "https://delvingbitcoin.org/t/3338/58",
+          "summary": "Post 58 published"
+        },
+        {
+          "id": "discourse:delvingbitcoin.org:post:9652:revision:2",
+          "upstreamId": "discourse:delvingbitcoin.org:post:9652",
+          "kind": "post-edited",
+          "eventTime": "2026-12-08T21:39:12.506Z",
+          "primaryUrl": "https://delvingbitcoin.org/t/3338/58",
+          "summary": "Post 58 edited (revision 2)"
+        },
+        {
+          "id": "discourse:delvingbitcoin.org:post:9653:created",
+          "upstreamId": "discourse:delvingbitcoin.org:post:9653",
+          "kind": "post-created",
+          "eventTime": "2026-12-08T22:00:03.012Z",
+          "primaryUrl": "https://delvingbitcoin.org/t/3338/59",
+          "summary": "Post 59 published"
         }
       ],
-      "newEventIds": [],
-      "lastGoodAt": "2026-12-08T22:10:53.303Z",
+      "newEventIds": [
+        "discourse:delvingbitcoin.org:post:9615:created",
+        "discourse:delvingbitcoin.org:post:9619:created",
+        "discourse:delvingbitcoin.org:post:9615:revision:2",
+        "discourse:delvingbitcoin.org:post:9622:created",
+        "discourse:delvingbitcoin.org:post:9623:created",
+        "discourse:delvingbitcoin.org:post:9622:revision:2",
+        "discourse:delvingbitcoin.org:post:9626:created",
+        "discourse:delvingbitcoin.org:post:9623:revision:2",
+        "discourse:delvingbitcoin.org:post:9627:created",
+        "discourse:delvingbitcoin.org:post:9628:created",
+        "discourse:delvingbitcoin.org:post:9629:created",
+        "discourse:delvingbitcoin.org:post:9631:created",
+        "discourse:delvingbitcoin.org:post:9633:created",
+        "discourse:delvingbitcoin.org:post:9634:created",
+        "discourse:delvingbitcoin.org:post:9636:created",
+        "discourse:delvingbitcoin.org:post:9637:created",
+        "discourse:delvingbitcoin.org:post:9638:created",
+        "discourse:delvingbitcoin.org:post:9638:revision:2",
+        "discourse:delvingbitcoin.org:post:9643:created",
+        "discourse:delvingbitcoin.org:post:9643:revision:2",
+        "discourse:delvingbitcoin.org:post:9645:created",
+        "discourse:delvingbitcoin.org:post:9647:created",
+        "discourse:delvingbitcoin.org:post:9647:revision:2",
+        "discourse:delvingbitcoin.org:post:9651:created",
+        "discourse:delvingbitcoin.org:post:9652:created",
+        "discourse:delvingbitcoin.org:post:9652:revision:2",
+        "discourse:delvingbitcoin.org:post:9653:created"
+      ],
+      "lastGoodAt": "2026-12-08T22:39:42.924Z",
       "error": null,
       "coverage": {
         "kind": "topic-window",
         "endpoint": "https://delvingbitcoin.org/t/3338.json",
-        "requests": 1,
+        "requests": 2,
         "limit": 20,
         "returned": 20,
         "totalKnown": 59,
@@ -257,7 +501,7 @@
       "entryId": "commit-reveal",
       "importer": "discourse",
       "primaryUrl": "https://delvingbitcoin.org/t/commit-reveal-for-pq-migration/2419",
-      "checkedAt": "2026-12-08T22:10:53.303Z",
+      "checkedAt": "2026-12-08T22:39:42.924Z",
       "upstreamId": "discourse:delvingbitcoin.org:topic:2419",
       "events": [
         {
@@ -310,7 +554,7 @@
         }
       ],
       "newEventIds": [],
-      "lastGoodAt": "2026-12-08T22:10:53.303Z",
+      "lastGoodAt": "2026-12-08T22:39:42.924Z",
       "error": null,
       "coverage": {
         "kind": "topic-window",
@@ -330,7 +574,7 @@
       "entryId": "commit-delay-reveal",
       "importer": "mail",
       "primaryUrl": "https://groups.google.com/g/bitcoindev/c/252W5Cz6B6o/m/cl8Ng_3SCAAJ",
-      "checkedAt": "2026-12-08T22:10:53.303Z",
+      "checkedAt": "2026-12-08T22:39:42.924Z",
       "upstreamId": null,
       "events": [],
       "newEventIds": [],
@@ -356,7 +600,7 @@
       "entryId": "tadge-dryja-post",
       "importer": null,
       "primaryUrl": "https://x.com/tdryja/status/2128487425580105850",
-      "checkedAt": "2026-12-08T22:10:53.303Z",
+      "checkedAt": "2026-12-08T22:39:42.924Z",
       "upstreamId": null,
       "events": [],
       "newEventIds": [],

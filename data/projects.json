@@ -2,8 +2,8 @@
   "version": 1,
   "projectUrl": "https://github.com/orgs/bitcoin/projects/8",
   "provenance": "live",
-  "checkedAt": "2026-12-08T22:10:54.312Z",
-  "lastGoodAt": "2026-12-08T22:10:54.312Z",
+  "checkedAt": "2026-12-08T22:39:43.983Z",
+  "lastGoodAt": "2026-12-08T22:39:43.983Z",
   "board": {
     "public": true,
     "number": 8,
@@ -85,7 +85,7 @@
         "IPC",
         "Needs rebase"
       ],
-      "updatedAt": "2026-11-24T17:22:09.000Z"
+      "updatedAt": "2026-12-08T22:29:41.000Z"
     },
     {
       "id": "27701337",
@@ -438,6 +438,21 @@
       "upstreamUpdatedAt": "2026-12-08T17:17:14.000Z",
       "changes": [
         "Labels",
+        "Upstream item timestamp"
+      ]
+    },
+    {
+      "id": "84700485:6d14fe0cc3962076e62003fc0e3e4dfe7ff8c3da138341b6c3f5203293db2233",
+      "kind": "change-observed",
+      "title": "ipc: Expose Chain interface to IPC clients",
+      "url": "https://github.com/bitcoin/bitcoin/pull/29409",
+      "labels": [
+        "IPC",
+        "Needs rebase"
+      ],
+      "observedAt": "2026-12-08T22:39:43.983Z",
+      "upstreamUpdatedAt": "2026-12-08T22:29:41.000Z",
+      "changes": [
         "Upstream item timestamp"
       ]
     }
