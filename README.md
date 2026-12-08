@@ -15,7 +15,7 @@ Open <http://127.0.0.1:8080/>. Set `PORT=8081` to choose another local port. Sto
 
 `npm run build` is offline too. It reads site metadata at `data/bitcoin-watch.json`, curated Markdown in `content/topics/` and an optional saved source snapshot at `data/source-observations.json`. It emits the complete site into **`_site/`**, replacing any previous output after validation. Serve or publish only `_site/`, never the repository root. `npm run build:fixture` explicitly ignores collected snapshots for a deterministic editorial preview. With no saved snapshot, the dossier says that updates have not been checked. The featured topic is selected by its stable `featuredTopicId` in the site metadata; its title, question and curator come from Markdown.
 
-Generated paths must match the explicit `publish-files.json` allowlist. Its sole topic template, `topics/{topic-id}/index.html`, expands only to validated topic IDs from regular Markdown files in `content/topics/`. It is not a filesystem wildcard. A second dossier needs only a new Markdown file; it cannot add scripts, inherited assets or arbitrary output paths. The current dossier is <http://127.0.0.1:8080/topics/post-quantum-security/>. The stylesheet and self-hosted Inter font/license are explicit static entries; [brand provenance](docs/brand-provenance.md) records their pinned source.
+Generated paths must match the explicit `publish-files.json` allowlist. The topic template, `topics/{topic-id}/index.html`, expands only to validated topic IDs from regular Markdown files in `content/topics/`. The BIP template, `bips/{bip-number}/index.html`, expands only to validated numeric catalog identities. Neither is a filesystem wildcard. A second dossier needs only a new Markdown file; it cannot add scripts, inherited assets or arbitrary output paths. The current dossier is <http://127.0.0.1:8080/topics/post-quantum-security/>. The stylesheet, local BIP search script and self-hosted Inter font/license are explicit static entries; [brand provenance](docs/brand-provenance.md) records the font and token source.
 
 ```sh
 npm test
@@ -36,6 +36,10 @@ npm run build
 
 Refresh makes bounded anonymous public-source requests and atomically saves separate machine records. A failed source retains its last successful data and date; the build displays that source as stale while other sources remain usable. Refresh exits 1 for any failed source after saving partial results, so run the offline build separately even after that exit if you want to preview the failure status. It never publishes or edits Markdown. Collection schedules and deployment remain separate release work.
 
+## Pinned BIP data
+
+[The BIP importer](docs/bip-import.md) documents the included metadata-only `data/bips.json`, its exact bitcoin/bips commit and bounded first-parent history. `npm run import:bips -- --repository PATH --pin COMMIT --snapshots 33` reconstructs it from a local Git object database without fetching or executing upstream code. Both offline build modes render the pinned catalog at <http://127.0.0.1:8080/bips/> and stable numbered pages such as <http://127.0.0.1:8080/bips/3/>. The index searches by number, current title or historical title. All rows and links remain in static HTML without JavaScript. Detail pages distinguish upstream status, source-labelled dates and observed changes, with pinned specifications, comparisons and actual changed-file links.
+
 ## Browser verification
 
 With a preinstalled Chrome/Chromium executable and an authorized evidence directory, run the optional native UI gate after building:
@@ -48,6 +52,10 @@ UI_EVIDENCE_DIR=/absolute/path/to/evidence BROWSER_EXECUTABLE=/usr/bin/google-ch
 This opens a fresh temporary profile with Chrome's sandbox enabled. It captures the homepage and dossier at 390/1440 CSS pixels, 100%/200% root text size (computed 16/32px), and light/dark system appearance. Viewport size and device pixel scale remain fixed when enlarging text. The evidence directory receives full-page PNGs, enlarged-phone focus captures and `matrix.json` with image hashes, observed layout, keyboard focus and link destinations. Profiles and the local test server are cleaned up afterward.
 
 The gate serves only `_site/` by default; `UI_SITE_ROOT=/absolute/path/to/built-site` selects an isolated artifact. It checks keyboard activation of each approved source URL and the first imported activity link against offline destination fixtures at the browser request boundary; it does not fetch or verify upstream page content or availability. `UI_SOURCE_STATES=stale,ok,unverified` additionally asserts those dossier states and the visible synthetic-data label when verifying a synthetic snapshot. Ordinary `npm test` and the build remain browser-independent and offline.
+
+Run the BIP matrix with the same browser/evidence variables and `npm run test:bips-ui`. It checks index/detail at 390/1440, 100%/200% text and both appearances under a simulated `/bitcoin-watch/` deployment prefix. It verifies number/title lookup, empty/reset, intact heading words, accessible status labels, keyboard entry, direct revision anchors and evidence-link activation. Index captures include the full unfiltered first viewport and a full-page numbered lookup; all unfiltered rows are checked for overflow. `matrix.json` records that capture state and the exact served-file/catalog hashes. External navigation uses offline destination fixtures and makes no upstream availability or scroll claim.
+
+For labelled synthetic long-title, rename and missing-field cases, run `node tests/build-bip-ui-fixture.mjs /absolute/authorized/fixture-directory`, then set `UI_SITE_ROOT` to its `_site/` and `UI_BIP_CATALOG` to its `data/bips.json` when running the BIP matrix. This builds a separate local artifact; the checked-in catalog remains factual pinned upstream data.
 
 ## Automation boundary
 

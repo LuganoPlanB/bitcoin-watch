@@ -20,7 +20,7 @@ export function page({ title, description, body, base = './', siteTitle = 'Bitco
   <a class="skip-link" href="#_main">Skip to content</a>
   <header class="site-header shell">
     <a class="site-name" href="${base}">${escapeHtml(siteTitle)}</a>
-    <nav aria-label="Main navigation"><a href="${base}#dossiers">Research topics</a><a href="https://github.com/LuganoPlanB/bitcoin-watch">Contribute on GitHub</a></nav>
+    <nav aria-label="Main navigation"><a href="${base}#dossiers">Research topics</a><a href="${base}bips/">BIP index</a><a href="https://github.com/LuganoPlanB/bitcoin-watch">Contribute on GitHub</a></nav>
   </header>
   <main id="_main" class="shell" tabindex="-1">
 ${body}

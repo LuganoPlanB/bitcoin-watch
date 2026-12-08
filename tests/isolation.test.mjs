@@ -8,6 +8,7 @@ import test from 'node:test';
 import { copyBuildSource, outputFiles } from './helpers.mjs';
 
 const repo = resolve(dirname(fileURLToPath(import.meta.url)), '..');
+const bips = JSON.parse(await readFile(join(repo, 'data/bips.json'), 'utf8'));
 
 test('fixture build removes stale legacy output without credentials or outbound TCP', async (t) => {
   const root = await mkdtemp(join(tmpdir(), 'bitcoin-isolation-'));
@@ -26,9 +27,11 @@ test('fixture build removes stale legacy output without credentials or outbound 
   });
   assert.equal(result.status, 0, result.stderr);
   const files = await outputFiles(join(root, '_site'));
-  assert.deepEqual(Object.keys(files), ['assets/fonts/inter-latin.woff2', 'assets/fonts/OFL.txt', 'assets/research.css', 'index.html', 'topics/post-quantum-security/index.html']);
+  assert.deepEqual(Object.keys(files), ['assets/bip-search.js', 'assets/fonts/inter-latin.woff2', 'assets/fonts/OFL.txt', 'assets/research.css', 'index.html', 'topics/post-quantum-security/index.html', 'bips/index.html', ...bips.proposals.map((proposal) => `bips/${proposal.number}/index.html`)].sort((a, b) => a.localeCompare(b, 'en')));
   const html = await readFile(join(root, '_site/index.html'), 'utf8');
-  assert.doesNotMatch(Object.values(files).filter((value) => typeof value === 'string').join('\n'), /portwatch|supabase|fluxer|indexnow|google-site-verification|<script\b/i);
+  assert.doesNotMatch(Object.values(files).filter((value) => typeof value === 'string').join('\n'), /portwatch|supabase|fluxer|indexnow|google-site-verification/i);
+  const scripts = Object.entries(files).filter(([path]) => path.endsWith('.html')).flatMap(([path, body]) => [...body.matchAll(/<script\b([^>]*)>/g)].map((match) => ({ path, attributes: match[1] })));
+  assert.deepEqual(scripts, [{ path: 'bips/index.html', attributes: ' src="../assets/bip-search.js" defer' }]);
   assert.match(html, /Bitcoin Watch/);
 
   await writeFile(join(root, 'publish-files.json'), '["index.html", "google-old.html"]');

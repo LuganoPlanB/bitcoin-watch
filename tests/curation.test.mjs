@@ -11,6 +11,7 @@ import { copyBuildSource, outputFiles, repo } from './helpers.mjs';
 
 const example = await readFile(join(repo, 'docs/topic-example.md'), 'utf8');
 const seed = await readFile(join(repo, 'content/topics/post-quantum-security.md'), 'utf8');
+const bips = JSON.parse(await readFile(join(repo, 'data/bips.json'), 'utf8'));
 const build = (cwd) => spawnSync(process.execPath, ['scripts/build-site.mjs'], { cwd, encoding: 'utf8', env: {} });
 
 test('plain links are complete entries; metadata and reading order belong to Markdown', () => {
@@ -73,7 +74,7 @@ test('Markdown-only PR rehearsal adds a plain link, reorders sources, builds a s
   const result = build(root);
   assert.equal(result.status, 0, result.stderr);
   const files = await outputFiles(join(root, '_site'));
-  assert.deepEqual(Object.keys(files), ['assets/fonts/inter-latin.woff2', 'assets/fonts/OFL.txt', 'assets/research.css', 'index.html', 'topics/example-research/index.html', 'topics/post-quantum-security/index.html']);
+  assert.deepEqual(Object.keys(files), ['assets/bip-search.js', 'assets/fonts/inter-latin.woff2', 'assets/fonts/OFL.txt', 'assets/research.css', 'index.html', 'topics/example-research/index.html', 'topics/post-quantum-security/index.html', 'bips/index.html', ...bips.proposals.map((proposal) => `bips/${proposal.number}/index.html`)].sort((a, b) => a.localeCompare(b, 'en')));
   const html = files['topics/post-quantum-security/index.html'];
   assert.deepEqual([...html.matchAll(/<li id="([^"]+)"/g)].map((match) => match[1]), ['commit-reveal', 'cryptography-upgrade', 'commit-delay-reveal', 'tadge-dryja-post', 'additional-plain-link']);
   assert.match(html, /A plain link added in a Markdown-only contribution/);

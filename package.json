@@ -7,9 +7,11 @@
     "build": "node scripts/build-site.mjs",
     "build:fixture": "node scripts/build-site.mjs --fixture",
     "refresh": "node scripts/refresh-sources.mjs",
+    "import:bips": "node scripts/import-bips.mjs",
     "preview": "node scripts/preview.mjs",
     "test": "node --test tests/*.test.mjs",
-    "test:ui": "node --test tests/research-ui.mjs"
+    "test:ui": "node --test tests/research-ui.mjs",
+    "test:bips-ui": "node --test tests/bip-ui.mjs"
   },
   "engines": { "node": ">=20" }
 }

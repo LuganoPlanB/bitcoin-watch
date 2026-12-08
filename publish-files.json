@@ -1,7 +1,10 @@
 [
   "index.html",
   "assets/research.css",
+  "assets/bip-search.js",
   "assets/fonts/inter-latin.woff2",
   "assets/fonts/OFL.txt",
-  "topics/{topic-id}/index.html"
+  "topics/{topic-id}/index.html",
+  "bips/index.html",
+  "bips/{bip-number}/index.html"
 ]

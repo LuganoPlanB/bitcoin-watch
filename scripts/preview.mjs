@@ -16,6 +16,7 @@ export function createPreviewServer(root = resolve('_site')) {
       const body = await readFile(target);
       const contentType = target.endsWith('.html') ? 'text/html; charset=utf-8'
         : target.endsWith('.css') ? 'text/css; charset=utf-8'
+          : target.endsWith('.js') ? 'text/javascript; charset=utf-8'
           : target.endsWith('.woff2') ? 'font/woff2'
             : target.endsWith('.txt') ? 'text/plain; charset=utf-8' : 'application/octet-stream';
       response.writeHead(200, { 'Content-Type': contentType });

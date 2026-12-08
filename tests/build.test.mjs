@@ -14,6 +14,7 @@ import { buildTopicPreviews } from '../scripts/lib/topic-preview.mjs';
 const repo = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const fixture = JSON.parse(await readFile(join(repo, 'data/bitcoin-watch.json'), 'utf8'));
 const topics = [parseTopicMarkdown(await readFile(join(repo, 'content/topics/post-quantum-security.md'), 'utf8'))];
+const bips = JSON.parse(await readFile(join(repo, 'data/bips.json'), 'utf8'));
 
 test('fixture builds in two fresh source trees with identical complete output', async (t) => {
   const root = await mkdtemp(join(tmpdir(), 'bitcoin-build-'));
@@ -27,7 +28,7 @@ test('fixture builds in two fresh source trees with identical complete output', 
     outputs.push(await outputFiles(join(cwd, '_site')));
   }
   assert.deepEqual(outputs[0], outputs[1]);
-  assert.deepEqual(Object.keys(outputs[0]), ['assets/fonts/inter-latin.woff2', 'assets/fonts/OFL.txt', 'assets/research.css', 'index.html', 'topics/post-quantum-security/index.html']);
+  assert.deepEqual(Object.keys(outputs[0]), ['assets/bip-search.js', 'assets/fonts/inter-latin.woff2', 'assets/fonts/OFL.txt', 'assets/research.css', 'index.html', 'topics/post-quantum-security/index.html', 'bips/index.html', ...bips.proposals.map((proposal) => `bips/${proposal.number}/index.html`)].sort((a, b) => a.localeCompare(b, 'en')));
   assert.match(outputs[0]['index.html'], /<title>Bitcoin Watch<\/title>/);
   assert.match(outputs[0]['index.html'], /Post Quantum Security/);
 });
@@ -74,6 +75,7 @@ test('preview serves stylesheet and font with their browser content types', asyn
   const root = await mkdtemp(join(tmpdir(), 'bitcoin-assets-'));
   t.after(() => rm(root, { recursive: true, force: true }));
   await writeFile(join(root, 'research.css'), 'body { color: navy; }');
+  await writeFile(join(root, 'bip-search.js'), '/* local search */');
   await writeFile(join(root, 'inter.woff2'), 'font fixture');
   await writeFile(join(root, 'OFL.txt'), 'license fixture');
   await writeFile(join(root, 'binary.bin'), 'binary fixture');
@@ -82,6 +84,7 @@ test('preview serves stylesheet and font with their browser content types', asyn
   await new Promise((resolve) => server.listen(0, '127.0.0.1', resolve));
   const base = `http://127.0.0.1:${server.address().port}`;
   assert.match((await fetch(`${base}/research.css`)).headers.get('content-type'), /text\/css/);
+  assert.match((await fetch(`${base}/bip-search.js`)).headers.get('content-type'), /text\/javascript/);
   assert.equal((await fetch(`${base}/inter.woff2`)).headers.get('content-type'), 'font/woff2');
   assert.match((await fetch(`${base}/OFL.txt`)).headers.get('content-type'), /text\/plain/);
   assert.equal((await fetch(`${base}/binary.bin`)).headers.get('content-type'), 'application/octet-stream');

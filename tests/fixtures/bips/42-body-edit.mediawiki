@@ -1,0 +1,17 @@
+<pre>
+  BIP: 42
+  Title: Synthetic proposal with a deliberately long title for a narrow research index
+  Authors: Fixture Author
+           Second Fixture Author
+  Status: Draft
+  Type: Standards Track
+  Created: 2020-01-02
+</pre>
+
+== Synthetic body ==
+Edited text. Status: Active in a body is not metadata.
+[[File:bip-0042/diagram.svg|diagram]]
+[[bip-0042/vectors.json|test vectors]]
+[[bip-0043/unrelated.svg|another proposal]]
+[[bip-0042/missing.png|missing file]]
+[[bip-0042/link.svg|symlink]]
