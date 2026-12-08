@@ -53,7 +53,7 @@ Use only HTTP(S) source URLs without embedded credentials. Missing titles, notes
 3. Run `npm run preview` and open `http://127.0.0.1:8080/topics/YOUR-TOPIC-ID/`. Follow the changed source links, confirm notes and reading order, and check entry anchors. `PORT=8081 npm run preview` uses another port. Stop with Ctrl+C.
 4. In the PR description, name the changed dossier, its preview path and entry IDs, explain the editorial reason, and record the commands and results. A reviewer checks out the same proposed revision and repeats the local build and preview before merge. Review the rendered change alongside the Markdown diff.
 
-The current workflow provides manual fork-scoped fixture verification. There is no hosted or automatically deployed PR preview. The steps above are the local PR-preview path; opening a PR and deployment use the repository's separate release process. Generated `_site/` output is ignored and should not be committed.
+Same-fork pull requests run the read-only fixture workflow. On the PR's Actions run, download `bitcoin-watch-preview-COMMIT`, extract it into a separate directory and serve that directory with a local static server. The artifact contains only `_site/` contents, expires after seven days and deliberately excludes collected observations. Match the run's head revision and PR before reviewing it. The steps above also provide a local preview; previews are not automatically deployed. Opening a PR and deployment use the repository's separate release process. Generated `_site/` output is ignored and should not be committed.
 
 To rehearse the contributor cases in an isolated temporary source tree without changing your dossier, run:
 

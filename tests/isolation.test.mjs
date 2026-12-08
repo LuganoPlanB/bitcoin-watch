@@ -41,19 +41,23 @@ test('fixture build removes stale legacy output without credentials or outbound 
   assert.deepEqual(await outputFiles(join(root, '_site')), files);
 });
 
-test('active workflow is manual, fork-scoped and limited to local validation', async () => {
+test('active workflow provides read-only same-fork previews without collection or deployment', async () => {
   const directory = join(repo, '.github/workflows');
   const workflows = (await readdir(directory)).filter((path) => /\.ya?ml$/.test(path));
   assert.deepEqual(workflows, ['bitcoin-watch.yml']);
   const workflow = await readFile(join(directory, workflows[0]), 'utf8');
   const events = workflow.match(/^on:\n((?:[ \t].*\n|\n)*)/m)?.[1];
   assert.ok(events);
-  assert.deepEqual([...events.matchAll(/^  (\w+):/gm)].map((match) => match[1]), ['workflow_dispatch']);
+  assert.deepEqual([...events.matchAll(/^  (\w+):/gm)].map((match) => match[1]), ['workflow_dispatch', 'pull_request']);
+  assert.match(workflow, /types: \[opened, synchronize, reopened, ready_for_review\]/);
+  assert.match(workflow, /github.event.pull_request.head.repo.full_name == github.repository/);
   assert.match(workflow, /if: github.repository == 'LuganoPlanB\/bitcoin-watch'/);
   assert.match(workflow, /permissions:\n  contents: read\n/);
   assert.match(workflow, /persist-credentials: false/);
-  assert.doesNotMatch(workflow, /secrets\.|: write\b|deploy-pages|upload.*artifact|workflow_call|curl\b|wrangler\b|git push|npm install|https?:\/\//i);
+  assert.doesNotMatch(workflow, /secrets\.|: write\b|deploy-pages|workflow_call|pull_request_target|schedule:|curl\b|wrangler\b|git push|npm install|https?:\/\//i);
+  assert.match(workflow, /uses: actions\/upload-artifact@v4/);
+  assert.match(workflow, /path: _site\/\n          if-no-files-found: error\n          retention-days: 7/);
   const runs = [...workflow.matchAll(/^        run: (.+)$/gm)].map((match) => match[1]);
-  assert.deepEqual(runs, ['node --test tests/*.test.mjs', 'node scripts/build-site.mjs']);
+  assert.deepEqual(runs, ['node --test tests/*.test.mjs', 'node scripts/build-site.mjs --fixture']);
   await assert.rejects(readdir(join(repo, 'functions')), { code: 'ENOENT' });
 });
