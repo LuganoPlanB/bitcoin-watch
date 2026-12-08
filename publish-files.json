@@ -1,3 +1,7 @@
 [
-  "index.html"
+  "index.html",
+  "assets/research.css",
+  "assets/fonts/inter-latin.woff2",
+  "assets/fonts/OFL.txt",
+  "topics/{topic-id}/index.html"
 ]

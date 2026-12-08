@@ -14,7 +14,11 @@ export function createPreviewServer(root = resolve('_site')) {
         return;
       }
       const body = await readFile(target);
-      response.writeHead(200, { 'Content-Type': target.endsWith('.html') ? 'text/html; charset=utf-8' : 'application/octet-stream' });
+      const contentType = target.endsWith('.html') ? 'text/html; charset=utf-8'
+        : target.endsWith('.css') ? 'text/css; charset=utf-8'
+          : target.endsWith('.woff2') ? 'font/woff2'
+            : target.endsWith('.txt') ? 'text/plain; charset=utf-8' : 'application/octet-stream';
+      response.writeHead(200, { 'Content-Type': contentType });
       response.end(body);
     } catch (error) {
       response.writeHead(error instanceof URIError ? 400 : 404).end('Not found');
