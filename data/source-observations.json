@@ -1,14 +1,14 @@
 {
   "version": 1,
   "provenance": "live",
-  "checkedAt": "2026-12-08T22:08:28.509Z",
+  "checkedAt": "2026-12-08T22:10:53.303Z",
   "records": [
     {
       "topicId": "post-quantum-security",
       "entryId": "cryptography-upgrade",
       "importer": "discourse",
       "primaryUrl": "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338",
-      "checkedAt": "2026-12-08T22:08:28.509Z",
+      "checkedAt": "2026-12-08T22:10:53.303Z",
       "upstreamId": "discourse:delvingbitcoin.org:topic:3338",
       "events": [
         {
@@ -236,37 +236,8 @@
           "summary": "Post 20 edited (revision 3)"
         }
       ],
-      "newEventIds": [
-        "discourse:delvingbitcoin.org:post:9507:created",
-        "discourse:delvingbitcoin.org:post:9507:revision:2",
-        "discourse:delvingbitcoin.org:post:9510:created",
-        "discourse:delvingbitcoin.org:post:9511:created",
-        "discourse:delvingbitcoin.org:post:9510:revision:2",
-        "discourse:delvingbitcoin.org:post:9514:created",
-        "discourse:delvingbitcoin.org:post:9515:created",
-        "discourse:delvingbitcoin.org:post:9516:created",
-        "discourse:delvingbitcoin.org:post:9517:created",
-        "discourse:delvingbitcoin.org:post:9519:created",
-        "discourse:delvingbitcoin.org:post:9522:created",
-        "discourse:delvingbitcoin.org:post:9522:revision:2",
-        "discourse:delvingbitcoin.org:post:9523:created",
-        "discourse:delvingbitcoin.org:post:9523:revision:3",
-        "discourse:delvingbitcoin.org:post:9526:created",
-        "discourse:delvingbitcoin.org:post:9527:created",
-        "discourse:delvingbitcoin.org:post:9531:created",
-        "discourse:delvingbitcoin.org:post:9527:revision:3",
-        "discourse:delvingbitcoin.org:post:9535:created",
-        "discourse:delvingbitcoin.org:post:9535:revision:3",
-        "discourse:delvingbitcoin.org:post:9541:created",
-        "discourse:delvingbitcoin.org:post:9542:created",
-        "discourse:delvingbitcoin.org:post:9542:revision:2",
-        "discourse:delvingbitcoin.org:post:9545:created",
-        "discourse:delvingbitcoin.org:post:9546:created",
-        "discourse:delvingbitcoin.org:post:9549:created",
-        "discourse:delvingbitcoin.org:post:9560:created",
-        "discourse:delvingbitcoin.org:post:9560:revision:3"
-      ],
-      "lastGoodAt": "2026-12-08T22:08:28.509Z",
+      "newEventIds": [],
+      "lastGoodAt": "2026-12-08T22:10:53.303Z",
       "error": null,
       "coverage": {
         "kind": "topic-window",
@@ -286,7 +257,7 @@
       "entryId": "commit-reveal",
       "importer": "discourse",
       "primaryUrl": "https://delvingbitcoin.org/t/commit-reveal-for-pq-migration/2419",
-      "checkedAt": "2026-12-08T22:08:28.509Z",
+      "checkedAt": "2026-12-08T22:10:53.303Z",
       "upstreamId": "discourse:delvingbitcoin.org:topic:2419",
       "events": [
         {
@@ -338,15 +309,8 @@
           "summary": "Post 1 edited (revision 2)"
         }
       ],
-      "newEventIds": [
-        "discourse:delvingbitcoin.org:post:7317:created",
-        "discourse:delvingbitcoin.org:post:7391:created",
-        "discourse:delvingbitcoin.org:post:7439:created",
-        "discourse:delvingbitcoin.org:post:7441:created",
-        "discourse:delvingbitcoin.org:post:7442:created",
-        "discourse:delvingbitcoin.org:post:7317:revision:2"
-      ],
-      "lastGoodAt": "2026-12-08T22:08:28.509Z",
+      "newEventIds": [],
+      "lastGoodAt": "2026-12-08T22:10:53.303Z",
       "error": null,
       "coverage": {
         "kind": "topic-window",
@@ -366,7 +330,7 @@
       "entryId": "commit-delay-reveal",
       "importer": "mail",
       "primaryUrl": "https://groups.google.com/g/bitcoindev/c/252W5Cz6B6o/m/cl8Ng_3SCAAJ",
-      "checkedAt": "2026-12-08T22:08:28.509Z",
+      "checkedAt": "2026-12-08T22:10:53.303Z",
       "upstreamId": null,
       "events": [],
       "newEventIds": [],
@@ -392,7 +356,7 @@
       "entryId": "tadge-dryja-post",
       "importer": null,
       "primaryUrl": "https://x.com/tdryja/status/2128487425580105850",
-      "checkedAt": "2026-12-08T22:08:28.509Z",
+      "checkedAt": "2026-12-08T22:10:53.303Z",
       "upstreamId": null,
       "events": [],
       "newEventIds": [],

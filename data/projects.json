@@ -2,8 +2,8 @@
   "version": 1,
   "projectUrl": "https://github.com/orgs/bitcoin/projects/8",
   "provenance": "live",
-  "checkedAt": "2026-12-08T22:08:29.417Z",
-  "lastGoodAt": "2026-12-08T17:13:30.329Z",
+  "checkedAt": "2026-12-08T22:10:54.312Z",
+  "lastGoodAt": "2026-12-08T22:10:54.312Z",
   "board": {
     "public": true,
     "number": 8,
@@ -30,9 +30,10 @@
       "repositoryPublic": true,
       "labels": [
         "CI failed",
-        "IPC"
+        "IPC",
+        "Needs rebase"
       ],
-      "updatedAt": "2026-12-08T12:53:14.000Z"
+      "updatedAt": "2026-12-08T17:17:14.000Z"
     },
     {
       "id": "27701334",
@@ -422,6 +423,23 @@
       "observedAt": "2026-12-08T17:13:30.329Z",
       "upstreamUpdatedAt": "2024-01-25T21:57:43.000Z",
       "changes": []
+    },
+    {
+      "id": "109981376:ebac938498dde0095194cc9c6e13865c7658ea4aedf22c1a6141bfed5d0f8702",
+      "kind": "change-observed",
+      "title": "ipc: add windows support",
+      "url": "https://github.com/bitcoin/bitcoin/pull/32387",
+      "labels": [
+        "CI failed",
+        "IPC",
+        "Needs rebase"
+      ],
+      "observedAt": "2026-12-08T22:10:54.312Z",
+      "upstreamUpdatedAt": "2026-12-08T17:17:14.000Z",
+      "changes": [
+        "Labels",
+        "Upstream item timestamp"
+      ]
     }
   ],
   "coverage": {
@@ -429,6 +447,6 @@
     "returned": 20,
     "hasNextPage": true
   },
-  "error": "rate-limit",
-  "state": "stale"
+  "error": null,
+  "state": "ok"
 }
