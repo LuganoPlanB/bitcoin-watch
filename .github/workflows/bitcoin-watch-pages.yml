@@ -1,0 +1,139 @@
+name: Bitcoin Watch Pages release
+
+on:
+  workflow_dispatch: {}
+  schedule:
+    - cron: '17 */6 * * *'
+
+permissions: {}
+
+concurrency:
+  group: bitcoin-watch-release
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    if: github.repository == 'LuganoPlanB/bitcoin-watch' && startsWith(github.ref, 'refs/heads/') && (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && github.ref == format('refs/heads/{0}', github.event.repository.default_branch)))
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    outputs:
+      base: ${{ steps.revision.outputs.base }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - id: revision
+        run: printf 'base=%s\n' "$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      - name: Verify the quarantined release contract
+        run: env -i PATH="$PATH" node --test tests/isolation.test.mjs tests/release.test.mjs
+      - name: Collect once without credentials
+        run: env -i PATH="$PATH" node scripts/collect-release.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: public-observations
+          path: |
+            data/source-observations.json
+            data/projects.json
+            collection-report.json
+          if-no-files-found: error
+          retention-days: 7
+
+  persist:
+    needs: collect
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    outputs:
+      revision: ${{ steps.save.outputs.revision }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.collect.outputs.base }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/download-artifact@v4
+        with:
+          name: public-observations
+          path: collected
+      - name: Persist only validated public observations
+        id: save
+        env:
+          BASE_REVISION: ${{ needs.collect.outputs.base }}
+          RELEASE_REF: ${{ github.ref }}
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+          test "${RELEASE_REF#refs/heads/}" != "$RELEASE_REF"
+          git check-ref-format "$RELEASE_REF"
+          current_revision=$(git ls-remote origin "$RELEASE_REF")
+          test "${current_revision%%$'\t'*}" = "$BASE_REVISION"
+          cp collected/data/source-observations.json data/source-observations.json
+          cp collected/data/projects.json data/projects.json
+          node scripts/collect-release.mjs --validate
+          git add -f -- data/source-observations.json data/projects.json
+          git diff --cached --name-only > "$RUNNER_TEMP/snapshot-paths"
+          if grep -Ev '^(data/source-observations\.json|data/projects\.json)$' "$RUNNER_TEMP/snapshot-paths"; then exit 1; fi
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'data: refresh public Bitcoin observations'
+            git push origin "HEAD:$RELEASE_REF"
+          fi
+          printf 'revision=%s\n' "$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+  build:
+    needs: persist
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    outputs:
+      revision: ${{ needs.persist.outputs.revision }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.persist.outputs.revision }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/collect-release.mjs --validate
+      - run: node --test tests/*.test.mjs
+      - run: node scripts/build-site.mjs
+      - run: node scripts/verify-site.mjs
+        env:
+          RELEASE_REVISION: ${{ needs.persist.outputs.revision }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: release-manifest-${{ needs.persist.outputs.revision }}
+          path: release-manifest.json
+          if-no-files-found: error
+          retention-days: 7
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site/
+      - name: Record built revision
+        env:
+          RELEASE_REVISION: ${{ needs.persist.outputs.revision }}
+        run: printf 'Built and persisted revision %s\n' "$RELEASE_REVISION" >> "$GITHUB_STEP_SUMMARY"
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy the verified site artifact
+        id: deployment
+        uses: actions/deploy-pages@v4

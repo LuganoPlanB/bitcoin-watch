@@ -1,5 +1,7 @@
 node_modules/
 _site/
+collection-report.json
+release-manifest.json
 /data/source-observations.json
 /data/source-observations.json.lock
 /data/source-observations.json.tmp-*

@@ -1,15 +1,17 @@
 name: Bitcoin Watch fixture verification
 
-# Manual validation only. Repository Actions settings are not changed here.
+# Read-only previews only. Repository Actions settings are not changed here.
 on:
   workflow_dispatch: {}
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
 
 permissions:
   contents: read
 
 jobs:
   fixture:
-    if: github.repository == 'LuganoPlanB/bitcoin-watch'
+    if: github.repository == 'LuganoPlanB/bitcoin-watch' && (github.event_name == 'workflow_dispatch' || github.event.pull_request.head.repo.full_name == github.repository)
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -22,4 +24,11 @@ jobs:
       - name: Verify the offline fixture
         run: node --test tests/*.test.mjs
       - name: Build the explicit publish directory
-        run: node scripts/build-site.mjs
+        run: node scripts/build-site.mjs --fixture
+      - name: Save the offline preview
+        uses: actions/upload-artifact@v4
+        with:
+          name: bitcoin-watch-preview-${{ github.sha }}
+          path: _site/
+          if-no-files-found: error
+          retention-days: 7
