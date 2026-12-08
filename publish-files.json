@@ -6,5 +6,6 @@
   "assets/fonts/OFL.txt",
   "topics/{topic-id}/index.html",
   "bips/index.html",
-  "bips/{bip-number}/index.html"
+  "bips/{bip-number}/index.html",
+  "projects/index.html"
 ]

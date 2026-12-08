@@ -28,7 +28,7 @@ test('fixture builds in two fresh source trees with identical complete output', 
     outputs.push(await outputFiles(join(cwd, '_site')));
   }
   assert.deepEqual(outputs[0], outputs[1]);
-  assert.deepEqual(Object.keys(outputs[0]), ['assets/bip-search.js', 'assets/fonts/inter-latin.woff2', 'assets/fonts/OFL.txt', 'assets/research.css', 'index.html', 'topics/post-quantum-security/index.html', 'bips/index.html', ...bips.proposals.map((proposal) => `bips/${proposal.number}/index.html`)].sort((a, b) => a.localeCompare(b, 'en')));
+  assert.deepEqual(Object.keys(outputs[0]), ['assets/bip-search.js', 'assets/fonts/inter-latin.woff2', 'assets/fonts/OFL.txt', 'assets/research.css', 'index.html', 'projects/index.html', 'topics/post-quantum-security/index.html', 'bips/index.html', ...bips.proposals.map((proposal) => `bips/${proposal.number}/index.html`)].sort((a, b) => a.localeCompare(b, 'en')));
   assert.match(outputs[0]['index.html'], /<title>Bitcoin Watch<\/title>/);
   assert.match(outputs[0]['index.html'], /Post Quantum Security/);
 });

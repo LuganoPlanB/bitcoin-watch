@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "repository": "bitcoin/bitcoin",
+  "limits": {
+    "first": 20,
+    "perPage": 1,
+    "timeoutMs": 15000,
+    "maxBytes": 2097152
+  },
+  "observations": [
+    {
+      "channel": "anonymous-html",
+      "observedAt": "2026-12-08T17:06:02.691Z",
+      "url": "https://github.com/bitcoin/bitcoin/projects",
+      "state": "no-public-links",
+      "status": 200,
+      "namedBoardCandidates": [],
+      "displayedOpenCount": null,
+      "readableItems": null
+    },
+    {
+      "channel": "anonymous-organization-html",
+      "observedAt": "2026-12-08T17:06:03.155Z",
+      "url": "https://github.com/orgs/bitcoin/projects",
+      "state": "public-links",
+      "status": 200,
+      "namedBoardCandidates": [
+        "https://github.com/orgs/bitcoin/projects/3",
+        "https://github.com/orgs/bitcoin/projects/4",
+        "https://github.com/orgs/bitcoin/projects/5",
+        "https://github.com/orgs/bitcoin/projects/7",
+        "https://github.com/orgs/bitcoin/projects/8"
+      ],
+      "displayedOpenCount": 5,
+      "readableItems": null
+    },
+    {
+      "channel": "anonymous-named-html",
+      "observedAt": "2026-12-08T17:06:03.617Z",
+      "url": "https://github.com/orgs/bitcoin/projects/8",
+      "state": "public-html",
+      "status": 200,
+      "public": true,
+      "number": 8,
+      "title": "Process Separation",
+      "linkedItem": null,
+      "coverage": "one public linked item at most; HTML initial window only, not a supported API or full board import"
+    },
+    {
+      "channel": "existing-gh-named-visibility",
+      "observedAt": "2026-12-08T17:06:04.153Z",
+      "query": "query BitcoinWatchNamedVisibility { organization(login:\"bitcoin\") { projectV2(number:8) { public } } }",
+      "state": "restricted",
+      "status": 200,
+      "public": null,
+      "exitCode": 0
+    },
+    {
+      "channel": "anonymous-rest-project",
+      "method": "GET",
+      "observedAt": "2026-12-08T17:06:04.520Z",
+      "url": "https://api.github.com/orgs/bitcoin/projectsV2/8",
+      "apiVersion": "2026-03-10",
+      "state": "public-readable",
+      "status": 200,
+      "public": true,
+      "number": 8,
+      "title": "Process Separation"
+    },
+    {
+      "channel": "anonymous-rest-items",
+      "method": "GET",
+      "observedAt": "2026-12-08T17:06:05.139Z",
+      "url": "https://api.github.com/orgs/bitcoin/projectsV2/8/items?per_page=1&q=repo%3Abitcoin%2Fbitcoin",
+      "apiVersion": "2026-03-10",
+      "repositoryCheck": {
+        "url": "https://api.github.com/repos/bitcoin/bitcoin",
+        "status": 200,
+        "public": true
+      },
+      "state": "public-readable",
+      "status": 200,
+      "returned": 1,
+      "hasNextPage": true,
+      "linkedItem": {
+        "id": "84700447",
+        "title": "ipc: add bitcoin-mine test program",
+        "url": "https://github.com/bitcoin/bitcoin/pull/30437",
+        "repository": "bitcoin/bitcoin",
+        "repositoryPublic": true,
+        "labels": [
+          "Needs rebase",
+          "IPC"
+        ],
+        "updatedAt": "2026-11-23T10:56:08Z"
+      },
+      "coverage": "one filtered public item window; not full board progress or history"
+    },
+    {
+      "channel": "existing-gh-rest-project",
+      "method": "GET",
+      "observedAt": "2026-12-08T17:06:05.714Z",
+      "url": "https://api.github.com/orgs/bitcoin/projectsV2/8",
+      "apiVersion": "2026-03-10",
+      "exitCode": 1,
+      "state": "restricted",
+      "status": 404
+    },
+    {
+      "channel": "existing-gh-rest-items",
+      "method": "GET",
+      "observedAt": "2026-12-08T17:06:06.038Z",
+      "url": "https://api.github.com/orgs/bitcoin/projectsV2/8/items?per_page=1&q=repo%3Abitcoin%2Fbitcoin",
+      "apiVersion": "2026-03-10",
+      "status": 404,
+      "exitCode": 1,
+      "state": "restricted"
+    },
+    {
+      "channel": "anonymous-api",
+      "observedAt": "2026-12-08T17:06:06.394Z",
+      "query": "query BitcoinWatchBoardVisibility { repository(owner: \"bitcoin\", name: \"bitcoin\") { projectsV2(first: 20) { totalCount nodes { public } pageInfo { hasNextPage } } } }",
+      "state": "restricted",
+      "status": 403
+    },
+    {
+      "channel": "existing-gh-credential",
+      "credentialClass": "existing configured gh credential; token type and granted permissions uninspected",
+      "intendedCollectorCredential": "not established",
+      "observedAt": "2026-12-08T17:06:06.410Z",
+      "query": "query BitcoinWatchBoardVisibility { repository(owner: \"bitcoin\", name: \"bitcoin\") { projectsV2(first: 20) { totalCount nodes { public } pageInfo { hasNextPage } } } }",
+      "state": "restricted",
+      "status": 200,
+      "associationCount": 7,
+      "returnedSlots": 7,
+      "publicRecords": 0,
+      "unknownOrNonpublicRecords": 7,
+      "hasNextPage": false,
+      "readableItems": null
+    }
+  ],
+  "itemCoverage": "see channel-specific public proof; one filtered REST window only",
+  "importer": "supported anonymous REST candidate; production integration deferred to L5.2"
+}

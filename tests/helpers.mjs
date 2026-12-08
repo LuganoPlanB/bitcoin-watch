@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url';
 export const repo = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 
 export async function copyBuildSource(destination) {
-  for (const path of ['scripts/build-site.mjs', 'scripts/lib', 'content/topics', 'assets/research.css', 'assets/bip-search.js', 'assets/fonts', 'data/bitcoin-watch.json', 'data/bips.json', 'publish-files.json']) {
+  for (const path of ['scripts/build-site.mjs', 'scripts/lib', 'content/topics', 'assets/research.css', 'assets/bip-search.js', 'assets/fonts', 'data/bitcoin-watch.json', 'data/bips.json', 'data/projects.json', 'publish-files.json']) {
     await mkdir(dirname(join(destination, path)), { recursive: true });
     await cp(join(repo, path), join(destination, path), { recursive: true });
   }

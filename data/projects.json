@@ -1,0 +1,434 @@
+{
+  "version": 1,
+  "projectUrl": "https://github.com/orgs/bitcoin/projects/8",
+  "provenance": "live",
+  "checkedAt": "2026-12-08T17:13:30.329Z",
+  "lastGoodAt": "2026-12-08T17:13:30.329Z",
+  "board": {
+    "public": true,
+    "number": 8,
+    "title": "Process Separation"
+  },
+  "items": [
+    {
+      "id": "84700447",
+      "title": "ipc: add bitcoin-mine test program",
+      "url": "https://github.com/bitcoin/bitcoin/pull/30437",
+      "repository": "bitcoin/bitcoin",
+      "repositoryPublic": true,
+      "labels": [
+        "IPC",
+        "Needs rebase"
+      ],
+      "updatedAt": "2026-11-23T10:56:08.000Z"
+    },
+    {
+      "id": "109981376",
+      "title": "ipc: add windows support",
+      "url": "https://github.com/bitcoin/bitcoin/pull/32387",
+      "repository": "bitcoin/bitcoin",
+      "repositoryPublic": true,
+      "labels": [
+        "CI failed",
+        "IPC"
+      ],
+      "updatedAt": "2026-12-08T12:53:14.000Z"
+    },
+    {
+      "id": "27701334",
+      "title": "Multiprocess bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin/pull/10102",
+      "repository": "bitcoin/bitcoin",
+      "repositoryPublic": true,
+      "labels": [
+        "GUI",
+        "Needs rebase",
+        "RPC/REST/ZMQ"
+      ],
+      "updatedAt": "2026-11-03T23:51:55.000Z"
+    },
+    {
+      "id": "27701335",
+      "title": "multiprocess: Add bitcoin-wallet -ipcconnect option",
+      "url": "https://github.com/bitcoin/bitcoin/pull/19460",
+      "repository": "bitcoin/bitcoin",
+      "repositoryPublic": true,
+      "labels": [
+        "Build system",
+        "Needs rebase",
+        "Utils/log/libs",
+        "Wallet"
+      ],
+      "updatedAt": "2026-11-01T05:45:00.000Z"
+    },
+    {
+      "id": "27701336",
+      "title": "multiprocess: Add bitcoin-gui -ipcconnect option",
+      "url": "https://github.com/bitcoin/bitcoin/pull/19461",
+      "repository": "bitcoin/bitcoin",
+      "repositoryPublic": true,
+      "labels": [
+        "GUI",
+        "Needs rebase",
+        "Utils/log/libs"
+      ],
+      "updatedAt": "2026-11-01T05:44:57.000Z"
+    },
+    {
+      "id": "84700485",
+      "title": "ipc: Expose Chain interface to IPC clients",
+      "url": "https://github.com/bitcoin/bitcoin/pull/29409",
+      "repository": "bitcoin/bitcoin",
+      "repositoryPublic": true,
+      "labels": [
+        "IPC",
+        "Needs rebase"
+      ],
+      "updatedAt": "2026-11-24T17:22:09.000Z"
+    },
+    {
+      "id": "27701337",
+      "title": "MOVEONLY: Expose BanMapToJson / BanMapFromJson",
+      "url": "https://github.com/bitcoin/bitcoin/pull/22848",
+      "repository": "bitcoin/bitcoin",
+      "repositoryPublic": true,
+      "labels": [
+        "Refactoring"
+      ],
+      "updatedAt": "2024-01-25T21:57:43.000Z"
+    },
+    {
+      "id": "107940807",
+      "title": "ipc: Handle unclean shutdowns better",
+      "url": "https://github.com/bitcoin/bitcoin/pull/32345",
+      "repository": "bitcoin/bitcoin",
+      "repositoryPublic": true,
+      "labels": [],
+      "updatedAt": "2026-09-15T19:09:05.000Z"
+    },
+    {
+      "id": "27701338",
+      "title": "multiprocess: Start using init makeNode, makeChain, etc methods",
+      "url": "https://github.com/bitcoin/bitcoin/pull/22219",
+      "repository": "bitcoin/bitcoin",
+      "repositoryPublic": true,
+      "labels": [
+        "IPC",
+        "Utils/log/libs"
+      ],
+      "updatedAt": "2024-01-25T21:57:43.000Z"
+    },
+    {
+      "id": "109981421",
+      "title": "RFC: Multiprocess binaries and packaging options",
+      "url": "https://github.com/bitcoin/bitcoin/issues/30983",
+      "repository": "bitcoin/bitcoin",
+      "repositoryPublic": true,
+      "labels": [],
+      "updatedAt": "2026-10-27T07:13:13.000Z"
+    },
+    {
+      "id": "114144185",
+      "title": "depends: fix multiprocess build on OpenBSD (apply capnp patch, correct SHA256SUM command)",
+      "url": "https://github.com/bitcoin/bitcoin/pull/32690",
+      "repository": "bitcoin/bitcoin",
+      "repositoryPublic": true,
+      "labels": [
+        "Build system"
+      ],
+      "updatedAt": "2026-07-30T18:43:52.000Z"
+    },
+    {
+      "id": "109981405",
+      "title": "multiprocess: `ipc_tests` fail on *BSD",
+      "url": "https://github.com/bitcoin/bitcoin/issues/31618",
+      "repository": "bitcoin/bitcoin",
+      "repositoryPublic": true,
+      "labels": [
+        "Tests"
+      ],
+      "updatedAt": "2026-10-06T19:14:34.000Z"
+    },
+    {
+      "id": "27701339",
+      "title": "Refactor: separate gui from wallet and node",
+      "url": "https://github.com/bitcoin/bitcoin/pull/10244",
+      "repository": "bitcoin/bitcoin",
+      "repositoryPublic": true,
+      "labels": [
+        "GUI"
+      ],
+      "updatedAt": "2024-01-25T21:57:43.000Z"
+    },
+    {
+      "id": "27701340",
+      "title": "multiprocess: Add basic spawn and IPC support",
+      "url": "https://github.com/bitcoin/bitcoin/pull/19160",
+      "repository": "bitcoin/bitcoin",
+      "repositoryPublic": true,
+      "labels": [
+        "Build system"
+      ],
+      "updatedAt": "2024-01-25T21:57:43.000Z"
+    },
+    {
+      "id": "27701341",
+      "title": "MOVEONLY: Move common init code to init/common",
+      "url": "https://github.com/bitcoin/bitcoin/pull/21732",
+      "repository": "bitcoin/bitcoin",
+      "repositoryPublic": true,
+      "labels": [
+        "Build system",
+        "Refactoring"
+      ],
+      "updatedAt": "2024-01-25T21:57:43.000Z"
+    },
+    {
+      "id": "27701342",
+      "title": "Remove pointer cast in CRPCTable::dumpArgMap",
+      "url": "https://github.com/bitcoin/bitcoin/pull/21035",
+      "repository": "bitcoin/bitcoin",
+      "repositoryPublic": true,
+      "labels": [
+        "RPC/REST/ZMQ",
+        "Refactoring"
+      ],
+      "updatedAt": "2024-01-25T21:57:43.000Z"
+    },
+    {
+      "id": "94562307",
+      "title": "multiprocess: Add bitcoin wrapper executable",
+      "url": "https://github.com/bitcoin/bitcoin/pull/31375",
+      "repository": "bitcoin/bitcoin",
+      "repositoryPublic": true,
+      "labels": [
+        "IPC"
+      ],
+      "updatedAt": "2026-09-09T19:08:03.000Z"
+    },
+    {
+      "id": "27701344",
+      "title": "Refactor: Start to separate wallet from node",
+      "url": "https://github.com/bitcoin/bitcoin/pull/14437",
+      "repository": "bitcoin/bitcoin",
+      "repositoryPublic": true,
+      "labels": [
+        "Refactoring",
+        "Wallet"
+      ],
+      "updatedAt": "2024-01-25T21:57:43.000Z"
+    },
+    {
+      "id": "27701345",
+      "title": "Remove wallet -> node global function calls",
+      "url": "https://github.com/bitcoin/bitcoin/pull/15288",
+      "repository": "bitcoin/bitcoin",
+      "repositoryPublic": true,
+      "labels": [
+        "Refactoring",
+        "Wallet"
+      ],
+      "updatedAt": "2024-01-25T21:57:43.000Z"
+    },
+    {
+      "id": "27701347",
+      "title": "refactor: Add ChainClient setMockTime, getWallets methods",
+      "url": "https://github.com/bitcoin/bitcoin/pull/17999",
+      "repository": "bitcoin/bitcoin",
+      "repositoryPublic": true,
+      "labels": [
+        "Refactoring"
+      ],
+      "updatedAt": "2024-01-25T21:57:43.000Z"
+    }
+  ],
+  "events": [
+    {
+      "id": "84700447:0378bab6908cd95630860716dbf1bce74f826743d2df820819bad0b29f6194ee",
+      "kind": "first-observed",
+      "title": "ipc: add bitcoin-mine test program",
+      "url": "https://github.com/bitcoin/bitcoin/pull/30437",
+      "observedAt": "2026-12-08T17:13:30.329Z",
+      "upstreamUpdatedAt": "2026-11-23T10:56:08.000Z",
+      "changes": []
+    },
+    {
+      "id": "109981376:2ba1f430cfb28ca1bd88effde2fd0bf05c9c8992c96f254816cab9c0b9687487",
+      "kind": "first-observed",
+      "title": "ipc: add windows support",
+      "url": "https://github.com/bitcoin/bitcoin/pull/32387",
+      "observedAt": "2026-12-08T17:13:30.329Z",
+      "upstreamUpdatedAt": "2026-12-08T12:53:14.000Z",
+      "changes": []
+    },
+    {
+      "id": "27701334:506a3db54c5f8b890d72e1a7b89a6eadb7492c6d4b1dfa47197acc6408a22888",
+      "kind": "first-observed",
+      "title": "Multiprocess bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin/pull/10102",
+      "observedAt": "2026-12-08T17:13:30.329Z",
+      "upstreamUpdatedAt": "2026-11-03T23:51:55.000Z",
+      "changes": []
+    },
+    {
+      "id": "27701335:c1528b7a85019ccef04cc99a6920775a4b31d8d5019b91acb17c4abad2589494",
+      "kind": "first-observed",
+      "title": "multiprocess: Add bitcoin-wallet -ipcconnect option",
+      "url": "https://github.com/bitcoin/bitcoin/pull/19460",
+      "observedAt": "2026-12-08T17:13:30.329Z",
+      "upstreamUpdatedAt": "2026-11-01T05:45:00.000Z",
+      "changes": []
+    },
+    {
+      "id": "27701336:d8a735e8020be254453fad7d2c5f170a127c9f34098cdd7b0f93acd233a13acc",
+      "kind": "first-observed",
+      "title": "multiprocess: Add bitcoin-gui -ipcconnect option",
+      "url": "https://github.com/bitcoin/bitcoin/pull/19461",
+      "observedAt": "2026-12-08T17:13:30.329Z",
+      "upstreamUpdatedAt": "2026-11-01T05:44:57.000Z",
+      "changes": []
+    },
+    {
+      "id": "84700485:cf8f51cbf853900fb4a09a595c4374e7623608b86974806aaa4fc6d975326b2b",
+      "kind": "first-observed",
+      "title": "ipc: Expose Chain interface to IPC clients",
+      "url": "https://github.com/bitcoin/bitcoin/pull/29409",
+      "observedAt": "2026-12-08T17:13:30.329Z",
+      "upstreamUpdatedAt": "2026-11-24T17:22:09.000Z",
+      "changes": []
+    },
+    {
+      "id": "27701337:13951de1ad1b367e766e673d3451123464b687c2e834f8b9b630888694185d35",
+      "kind": "first-observed",
+      "title": "MOVEONLY: Expose BanMapToJson / BanMapFromJson",
+      "url": "https://github.com/bitcoin/bitcoin/pull/22848",
+      "observedAt": "2026-12-08T17:13:30.329Z",
+      "upstreamUpdatedAt": "2024-01-25T21:57:43.000Z",
+      "changes": []
+    },
+    {
+      "id": "107940807:d845c4bc90cdd14c4039d5b08b1870c304ad239319bbdfd5d99e1b688689d44d",
+      "kind": "first-observed",
+      "title": "ipc: Handle unclean shutdowns better",
+      "url": "https://github.com/bitcoin/bitcoin/pull/32345",
+      "observedAt": "2026-12-08T17:13:30.329Z",
+      "upstreamUpdatedAt": "2026-09-15T19:09:05.000Z",
+      "changes": []
+    },
+    {
+      "id": "27701338:b0a2eb557046106731c5bc3fe545f36be7929c5e1dab798177949face85477fa",
+      "kind": "first-observed",
+      "title": "multiprocess: Start using init makeNode, makeChain, etc methods",
+      "url": "https://github.com/bitcoin/bitcoin/pull/22219",
+      "observedAt": "2026-12-08T17:13:30.329Z",
+      "upstreamUpdatedAt": "2024-01-25T21:57:43.000Z",
+      "changes": []
+    },
+    {
+      "id": "109981421:4b7472db9a9cba7afc3331219e467dd5d1df4327d20f7b8317a8bf2ebf8c3ead",
+      "kind": "first-observed",
+      "title": "RFC: Multiprocess binaries and packaging options",
+      "url": "https://github.com/bitcoin/bitcoin/issues/30983",
+      "observedAt": "2026-12-08T17:13:30.329Z",
+      "upstreamUpdatedAt": "2026-10-27T07:13:13.000Z",
+      "changes": []
+    },
+    {
+      "id": "114144185:f05a6a1df8cbbf6972f7205b2df87545812c5e94843e1454aa42bf437f94b19b",
+      "kind": "first-observed",
+      "title": "depends: fix multiprocess build on OpenBSD (apply capnp patch, correct SHA256SUM command)",
+      "url": "https://github.com/bitcoin/bitcoin/pull/32690",
+      "observedAt": "2026-12-08T17:13:30.329Z",
+      "upstreamUpdatedAt": "2026-07-30T18:43:52.000Z",
+      "changes": []
+    },
+    {
+      "id": "109981405:f3169312c7a896061ef1f47287f2a81ede6914f1f338590c8dd887dd67da0a68",
+      "kind": "first-observed",
+      "title": "multiprocess: `ipc_tests` fail on *BSD",
+      "url": "https://github.com/bitcoin/bitcoin/issues/31618",
+      "observedAt": "2026-12-08T17:13:30.329Z",
+      "upstreamUpdatedAt": "2026-10-06T19:14:34.000Z",
+      "changes": []
+    },
+    {
+      "id": "27701339:113e554e86fcb628ccb44f8850bb7f90ff9017b732172551c5fc941ad3252fa2",
+      "kind": "first-observed",
+      "title": "Refactor: separate gui from wallet and node",
+      "url": "https://github.com/bitcoin/bitcoin/pull/10244",
+      "observedAt": "2026-12-08T17:13:30.329Z",
+      "upstreamUpdatedAt": "2024-01-25T21:57:43.000Z",
+      "changes": []
+    },
+    {
+      "id": "27701340:d7e40cf954da60006c7a6c29bf22048679f9175751351a5873b8454801ffee11",
+      "kind": "first-observed",
+      "title": "multiprocess: Add basic spawn and IPC support",
+      "url": "https://github.com/bitcoin/bitcoin/pull/19160",
+      "observedAt": "2026-12-08T17:13:30.329Z",
+      "upstreamUpdatedAt": "2024-01-25T21:57:43.000Z",
+      "changes": []
+    },
+    {
+      "id": "27701341:ba98fe5f55ce718d86e71cbff6bed9ab0e80370e58576dd6d0f2995c9aa7d425",
+      "kind": "first-observed",
+      "title": "MOVEONLY: Move common init code to init/common",
+      "url": "https://github.com/bitcoin/bitcoin/pull/21732",
+      "observedAt": "2026-12-08T17:13:30.329Z",
+      "upstreamUpdatedAt": "2024-01-25T21:57:43.000Z",
+      "changes": []
+    },
+    {
+      "id": "27701342:5c9f401e6bda586c4196983ec17aa59982d840d9b576c56cd0455658920966b7",
+      "kind": "first-observed",
+      "title": "Remove pointer cast in CRPCTable::dumpArgMap",
+      "url": "https://github.com/bitcoin/bitcoin/pull/21035",
+      "observedAt": "2026-12-08T17:13:30.329Z",
+      "upstreamUpdatedAt": "2024-01-25T21:57:43.000Z",
+      "changes": []
+    },
+    {
+      "id": "94562307:929a180b5271e9f1bfb07bf39fc9f58d8c0dbd242493f1674fb53a2fc4a0c5c8",
+      "kind": "first-observed",
+      "title": "multiprocess: Add bitcoin wrapper executable",
+      "url": "https://github.com/bitcoin/bitcoin/pull/31375",
+      "observedAt": "2026-12-08T17:13:30.329Z",
+      "upstreamUpdatedAt": "2026-09-09T19:08:03.000Z",
+      "changes": []
+    },
+    {
+      "id": "27701344:e3c6639e0fad225f3898141d4d8c834fc3ba5798cfe1ee1ed1a179c731fb6bae",
+      "kind": "first-observed",
+      "title": "Refactor: Start to separate wallet from node",
+      "url": "https://github.com/bitcoin/bitcoin/pull/14437",
+      "observedAt": "2026-12-08T17:13:30.329Z",
+      "upstreamUpdatedAt": "2024-01-25T21:57:43.000Z",
+      "changes": []
+    },
+    {
+      "id": "27701345:18b9280774b973b5542d97e185d56a346b691d6facd44fc3e1860938c9a4459c",
+      "kind": "first-observed",
+      "title": "Remove wallet -> node global function calls",
+      "url": "https://github.com/bitcoin/bitcoin/pull/15288",
+      "observedAt": "2026-12-08T17:13:30.329Z",
+      "upstreamUpdatedAt": "2024-01-25T21:57:43.000Z",
+      "changes": []
+    },
+    {
+      "id": "27701347:c116da82b59c2199b8ac63102a30845ea54fbfe1af7120377bda62ddc49730bd",
+      "kind": "first-observed",
+      "title": "refactor: Add ChainClient setMockTime, getWallets methods",
+      "url": "https://github.com/bitcoin/bitcoin/pull/17999",
+      "observedAt": "2026-12-08T17:13:30.329Z",
+      "upstreamUpdatedAt": "2024-01-25T21:57:43.000Z",
+      "changes": []
+    }
+  ],
+  "coverage": {
+    "limit": 20,
+    "returned": 20,
+    "hasNextPage": true
+  },
+  "error": null,
+  "state": "ok"
+}

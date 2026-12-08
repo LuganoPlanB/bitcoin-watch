@@ -93,6 +93,23 @@ p { margin: 0 0 1rem; }
 .site-footer { padding-block: 2rem; border-top: var(--planb-border-strong); }
 .site-footer p:last-child { margin-bottom: 0; }
 
+/* Projects remain a source reading list, with observation limits beside it. */
+.project-intro, .project-items, .project-changes { max-width: 72ch; }
+.project-intro h1 { font-size: 2.25rem; }
+.project-intro h2 { font-size: 1.5rem; line-height: 1.4; letter-spacing: 0; text-wrap: initial; }
+.project-coverage { border-block: var(--planb-border-strong); padding-block: 1.25rem; margin-block: 1.5rem 2.5rem; font-size: 0.875rem; }
+.project-coverage p:last-child { margin-bottom: 0; }
+.project-state { color: var(--planb-color-text); }
+.project-items > h2, .project-changes > h2 { font-size: 1.5rem; }
+.project-item-list { list-style: none; padding: 0; margin: 0; }
+.project-item-list > li { border-top: var(--planb-border-strong); padding-block: 1.5rem; scroll-margin-top: 2rem; }
+.project-item-list h3 { font-size: 1.125rem; line-height: 1.5; letter-spacing: 0; text-wrap: initial; overflow-wrap: normal; }
+.project-item-list h3 a { overflow-wrap: anywhere; word-break: normal; }
+.project-item-list .meta { margin-bottom: 0.75rem; }
+.project-field { color: var(--planb-color-text-soft); }
+.project-changes { margin-top: 3rem; padding-top: 2rem; border-top: var(--planb-border-strong); }
+.project-changes time, .project-coverage time, .project-item-list time { font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+
 /* BIP lookup shares the reading surfaces' type, rules and color roles. */
 [hidden] { display: none !important; }
 code, .bip-number, .bip-identifier { font-family: ui-monospace, "SFMono-Regular", Consolas, monospace; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
@@ -158,6 +175,8 @@ code, .bip-number, .bip-identifier { font-family: ui-monospace, "SFMono-Regular"
   h1 { font-size: 2rem; }
   .bip-detail h1 { font-size: 1.5rem; }
   .bip-detail h2 { font-size: 1.25rem; }
+  .project-intro h1 { font-size: 1.5rem; }
+  .project-item-list h3 { font-size: 1rem; }
   .featured { padding-top: 1.5rem; }
   .sources { padding-left: 0; list-style-position: inside; }
   .sources > li { padding-left: 0; }

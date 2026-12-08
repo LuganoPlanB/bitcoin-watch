@@ -6,6 +6,8 @@ import { loadTopics } from './lib/topics.mjs';
 import { buildTopicPreviews } from './lib/topic-preview.mjs';
 import { loadSourceSnapshot } from './lib/source-snapshot.mjs';
 import { buildBipPages } from './lib/bip-pages.mjs';
+import { loadProjectSnapshot } from './lib/projects.mjs';
+import { buildProjectPages } from './lib/project-pages.mjs';
 
 const args = process.argv.slice(2);
 if (args.length && !(args.length === 1 && args[0] === '--fixture') && !(args.length === 2 && args[0] === '--snapshot' && args[1])) throw new Error('Usage: node scripts/build-site.mjs [--fixture | --snapshot PATH] (writes _site/)');
@@ -13,7 +15,8 @@ const fixture = JSON.parse(await readFile('data/bitcoin-watch.json', 'utf8'));
 const topics = await loadTopics();
 const snapshot = args[0] === '--fixture' ? null : await loadSourceSnapshot(args[1]);
 const bips = JSON.parse(await readFile('data/bips.json', 'utf8'));
-const files = { ...buildBitcoinSite(fixture, topics), ...buildTopicPreviews(topics, fixture, snapshot), ...buildBipPages(bips, fixture.title) };
+const projects = args[0] === '--fixture' ? null : await loadProjectSnapshot();
+const files = { ...buildBitcoinSite(fixture, topics), ...buildTopicPreviews(topics, fixture, snapshot), ...buildBipPages(bips, fixture.title), ...buildProjectPages(projects, fixture.title) };
 for (const path of ['assets/research.css', 'assets/bip-search.js', 'assets/fonts/inter-latin.woff2', 'assets/fonts/OFL.txt']) {
   files[path] = await readFile(path);
 }
