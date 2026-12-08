@@ -1,0 +1,10 @@
+{
+  "id": 3338,
+  "title": "Design for a Bitcoin cryptography upgrade (clarified)",
+  "post_stream": {
+    "stream": [9001, 9002, 9003],
+    "posts": [
+      { "id": 9001, "topic_id": 3338, "post_number": 1, "version": 2, "created_at": "2026-12-07T10:00:00Z", "updated_at": "2026-12-08T09:30:00Z", "cooked": "<p>A clarified proposal</p>" }
+    ]
+  }
+}

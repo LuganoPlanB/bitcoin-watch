@@ -1,5 +1,8 @@
 node_modules/
 _site/
+/data/source-observations.json
+/data/source-observations.json.lock
+/data/source-observations.json.tmp-*
 .claude/settings.local.json
 .env.local
 .env

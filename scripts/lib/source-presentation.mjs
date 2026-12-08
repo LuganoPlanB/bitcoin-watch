@@ -1,0 +1,52 @@
+import { escapeHtml } from './page.mjs';
+
+const time = (value) => `<time datetime="${escapeHtml(value)}">${escapeHtml(value.slice(0, 16).replace('T', ' '))} UTC</time>`;
+const failures = {
+  timeout: 'The latest refresh timed out.', 'rate-limit': 'The source rate-limited the latest refresh.',
+  'permission-or-unavailable': 'The source was restricted or unavailable during the latest refresh.',
+  network: 'The latest refresh could not reach the source.', http: 'The source returned an error during the latest refresh.',
+  'response-limit': 'The latest response exceeded the collection limit.', 'invalid-data': 'The latest response could not be verified.',
+  unverified: 'The latest response did not prove the source identity.', collection: 'The latest refresh could not collect this source.',
+  'unverified-date': 'The latest response did not provide a valid source date.',
+};
+
+/** Attach observations only to a currently published entry with the same curated URL and importer. */
+export function topicSourceRecords(topic, snapshot) {
+  return (snapshot?.records ?? []).filter((record) => record.topicId === topic.id && topic.entries.some((entry) =>
+    entry.status === 'published' && entry.id === record.entryId && entry.url === record.primaryUrl && entry.importer === record.importer));
+}
+
+export function sourceStatus(entry, record) {
+  if (!['discourse', 'mail', 'github'].includes(entry.importer)) return '';
+  let text;
+  const state = record?.state ?? 'not-checked';
+  if (!record) text = 'Source updates have not been checked.';
+  else if (['stale', 'unavailable'].includes(state)) {
+    text = `<strong>${state === 'stale' ? 'Stale source observations.' : 'Source refresh unavailable.'}</strong> ${failures[record.error?.code] ?? failures.collection}
+      ${record.lastGoodAt ? `Last successful check: ${time(record.lastGoodAt)}. Saved activity remains available.` : 'No successful source observation is recorded.'}
+      Latest attempt: ${time(record.checkedAt)}.`;
+  } else if (state === 'unverified') text = `${record.upstreamId ? 'Message date unverified. No dated activity was imported.' : 'Message identity unverified. Archive candidates have not been merged with this permalink.'} Last attempted: ${time(record.checkedAt)}.`;
+  else if (state === 'ok') text = `Last successful check: ${time(record.lastGoodAt)}.`;
+  else return '';
+  if (['ok', 'stale'].includes(state)) {
+    if (record.coverage.kind === 'topic-window' && !record.coverage.complete) text += ` Partial discussion window: ${record.coverage.returned} of ${record.coverage.totalKnown} known posts returned.`;
+    if (record.coverage.kind === 'default-branch-commits-first-page') text += ' First page of default-branch commits; other repository activity is not covered.';
+  }
+  return `<p class="source-status meta" data-source-state="${state}">${text}</p>`;
+}
+
+export function sourceActivity(topic, records) {
+  const events = new Map();
+  for (const record of records) {
+    const entry = topic.entries.find((source) => source.id === record.entryId);
+    for (const event of record.events) if (!events.has(event.id)) events.set(event.id, { ...event, sourceTitle: entry.title });
+  }
+  const all = [...events.values()].sort((a, b) => b.eventTime.localeCompare(a.eventTime) || a.id.localeCompare(b.id));
+  return `<section id="_source-activity" class="source-activity" aria-labelledby="_source-activity-title">
+    <h2 id="_source-activity-title">Source activity</h2>
+    <p class="meta">Dates below come from the original sources. Check times are shown separately in the reading list.</p>
+    ${all.length ? `${all.length > 100 ? '<p class="meta">Showing the latest 100 observed events.</p>' : ''}<ol class="activity-events">
+      ${all.slice(0, 100).map((event) => `<li>${time(event.eventTime)}<a href="${escapeHtml(event.primaryUrl)}">${escapeHtml(event.summary)} — ${escapeHtml(event.sourceTitle)}</a></li>`).join('\n      ')}
+    </ol>` : '<p>No imported activity yet. Open the sources above for the original discussion.</p>'}
+  </section>`;
+}

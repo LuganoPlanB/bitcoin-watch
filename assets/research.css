@@ -72,6 +72,7 @@ p { margin: 0 0 1rem; }
 .outline li { padding-left: 0.25rem; margin-bottom: 0.625rem; line-height: 1.5; }
 .outline a { font-size: 0.875rem; }
 .reading-list { max-width: 72ch; min-width: 0; }
+.dossier-content { min-width: 0; max-width: 72ch; }
 .reading-list > h2 { font-size: 1.5rem; }
 .sources { margin: 0; padding-left: 1.75rem; }
 .sources > li { padding: 1.75rem 0 1.75rem 0.5rem; border-top: var(--planb-border-strong); scroll-margin-top: 2rem; }
@@ -79,6 +80,15 @@ p { margin: 0 0 1rem; }
 .sources .meta { margin-bottom: 1rem; }
 .source-note:last-child { margin-bottom: 0; }
 .source-attribution, .source-date { display: block; }
+.source-status { margin-top: 1rem; }
+.source-status strong { color: var(--planb-color-text); }
+.observation-provenance { padding-block: 0.75rem; border-block: var(--planb-border-strong); font-weight: 600; }
+.source-activity { margin-top: 3rem; padding-top: 2rem; border-top: var(--planb-border-strong); }
+.source-activity h2 { font-size: 1.5rem; }
+.activity-events { padding-left: 1.5rem; }
+.activity-events li { margin-bottom: 1.25rem; padding-left: 0.25rem; }
+.activity-events time { display: block; color: var(--planb-color-text-soft); font-size: 0.875rem; font-variant-numeric: tabular-nums; }
+.outline > p { margin: 0.75rem 0 0; font-size: 0.875rem; }
 .site-footer { padding-block: 2rem; border-top: var(--planb-border-strong); }
 .site-footer p:last-child { margin-bottom: 0; }
 
