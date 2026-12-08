@@ -12,7 +12,7 @@ Attribution: AntoineP and Delving Bitcoin discussion participants
 Importer: discourse
 Date: 2026-12-07
 
-Begin with this proposed upgrade design to frame the cryptographic transition and its open questions.
+Begin with this proposed upgrade design to frame the cryptographic transition and its open questions. Compare its assumptions with the migration proposals that follow.
 
 ## commit-reveal
 [Commit-Reveal for PQ Migration](https://delvingbitcoin.org/t/commit-reveal-for-pq-migration/2419)
