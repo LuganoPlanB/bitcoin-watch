@@ -39,6 +39,45 @@ test('successful source snapshots separate upstream events, newly observed IDs a
   assert.equal(replay.records[3].state, 'link');
 });
 
+test('a reply beyond the Delving opening page reaches the dossier and a failed follow-up retains history', async () => {
+  const [entry] = topic.entries;
+  assert.equal(entry.id, 'cryptography-upgrade');
+  const topics = [{ ...topic, entries: [entry] }];
+  const posts = Array.from({ length: 21 }, (_, index) => ({
+    id: 9001 + index, topic_id: 3338, post_number: index + 1, version: 1,
+    created_at: '2026-12-07T10:00:00Z', updated_at: '2026-12-07T10:00:00Z',
+  }));
+  const calls = [];
+  const fetchDiscussion = (length, status = 200) => async (url) => {
+    calls.push(url);
+    if (url === 'https://delvingbitcoin.org/t/3338.json') {
+      return Response.json({ id: 3338, title: 'Featured discussion', post_stream: {
+        stream: posts.slice(0, length).map((post) => post.id), posts: posts.slice(0, 20),
+      } });
+    }
+    assert.equal(url, 'https://delvingbitcoin.org/t/3338/posts.json?post_ids%5B%5D=9021');
+    return Response.json({ post_stream: { posts: [posts[20]] } }, { status });
+  };
+  const options = { provenance: 'synthetic' };
+  const baseline = await collectSourceSnapshot(topics, { ...options, checkedAt: times[0], fetchImpl: fetchDiscussion(20) });
+  assert.equal(calls.length, 1);
+  const next = await collectSourceSnapshot(topics, { ...options, checkedAt: times[1], previous: baseline, fetchImpl: fetchDiscussion(21) });
+  assert.equal(calls.length, 3);
+  assert.deepEqual(upgrade(next).events.slice(0, 20), upgrade(baseline).events);
+  assert.deepEqual(upgrade(next).newEventIds, ['discourse:delvingbitcoin.org:post:9021:created']);
+  assert.equal(upgrade(next).lastGoodAt, times[1]);
+  const html = buildTopicPreviews(topics, { title: 'Bitcoin Watch' }, next)[`topics/${topic.id}/index.html`];
+  assert.match(html, /Partial discussion window: 20 of 21 known posts returned/);
+  assert.match(html, /https:\/\/delvingbitcoin.org\/t\/3338\/21/);
+
+  const replay = await collectSourceSnapshot(topics, { ...options, checkedAt: times[2], previous: next, fetchImpl: fetchDiscussion(21) });
+  assert.deepEqual(upgrade(replay).events, upgrade(next).events);
+  assert.deepEqual(upgrade(replay).newEventIds, []);
+  const checkedAt = '2026-12-11T12:00:00.000Z';
+  const failure = await collectSourceSnapshot(topics, { ...options, checkedAt, previous: replay, fetchImpl: fetchDiscussion(21, 429) });
+  assert.deepEqual(upgrade(failure), { ...upgrade(replay), checkedAt, state: 'stale', error: { code: 'rate-limit' } });
+});
+
 test('timeout, rate-limit and permission failures retain last-good events while other sources recover', async (t) => {
   const { first } = await syntheticSnapshotCase();
   for (const [failure, code] of [['timeout', 'timeout'], ['rate-limit', 'rate-limit'], ['permission', 'permission-or-unavailable']]) {
@@ -184,7 +223,6 @@ test('dossier publishes factual saved activity and distinct source states while 
   assert.match(html, /Last successful check: <time datetime="2026-12-08T12:00:00.000Z"/);
   assert.match(html, /Latest attempt: <time datetime="2026-12-09T12:00:00.000Z"/);
   assert.match(html, /Message identity unverified/);
-  assert.match(html, /Partial discussion window: 2 of 3 known posts returned/);
   assert.deepEqual([...html.matchAll(/<li id="([^"]+)"/g)].map((match) => match[1]), topic.entries.filter((entry) => entry.status === 'published').map((entry) => entry.id));
   assert.deepEqual([...html.matchAll(/<h3><a href="([^"]+)"/g)].map((match) => match[1]), topic.entries.filter((entry) => entry.status === 'published').map((entry) => entry.url));
   const activity = html.slice(html.indexOf('<section id="_source-activity"'));
