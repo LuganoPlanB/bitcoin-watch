@@ -99,6 +99,38 @@ test('Delving rejects incomplete, wrong-topic, duplicate or unrequested recent p
   }
 });
 
+test('Delving attributes edits to revision editors independently of the post author and counts visible diffs', async () => {
+  const topic = JSON.parse(await fixture('delving-edited.json'));
+  Object.assign(topic.post_stream.posts[0], { version: 3, username: 'original', name: 'Original Author', can_view_edit_history: true });
+  const post = topic.post_stream.posts[0];
+  const diff = '<table class="markdown"><tr><td class="--previous">One <del>old</del> line\ncommon</td><td class="--current">One <ins>new</ins> line\ncommon</td></tr><tr><td class="--previous"></td><td class="--current diff-ins">first\nsecond</td></tr></table>';
+  const revision = { post_id: post.id, current_revision: 3, created_at: '2026-12-08T08:30:00Z',
+    display_username: 'editor', acting_user_name: 'Actual Editor', previous_hidden: false, current_hidden: false,
+    body_changes: { side_by_side_markdown: diff } };
+  const url = `https://delvingbitcoin.org/posts/${post.id}/revisions/`;
+  const make = (rev) => transport({
+    'https://delvingbitcoin.org/t/3338.json': JSON.stringify(topic),
+    [`${url}3.json`]: JSON.stringify(rev),
+    [`${url}2.json`]: JSON.stringify({ ...revision, current_revision: 2, current_hidden: true }),
+  });
+  const observed = await readSource(discussion, { ...make(revision), checkedAt });
+  assert.equal(observed.events.find(({ kind }) => kind === 'post-created').actor.handle, 'original');
+  const edits = observed.events.filter(({ kind }) => kind === 'post-edited');
+  assert.equal(edits.length, 1);
+  assert.deepEqual(edits[0].actor, { handle: 'editor', name: 'Actual Editor' });
+  assert.deepEqual(edits[0].lines, { added: 3, removed: 1 });
+  assert.equal(edits[0].revisionAt, '2026-12-08T08:30:00.000Z');
+  assert.doesNotMatch(JSON.stringify(observed), /One old line|<table|side_by_side/);
+  const denied = await readSource(discussion, { ...make({ ...revision, previous_hidden: true }), checkedAt });
+  assert.equal(denied.state, 'ok');
+  const unattributed = denied.events.find(({ kind }) => kind === 'post-edited');
+  assert.equal(unattributed.actor, undefined);
+  const enriched = mergeSourceEvents(denied, observed).events.find(({ kind }) => kind === 'post-edited');
+  assert.equal(enriched.eventTime, unattributed.eventTime);
+  assert.equal(enriched.revisionAt, '2026-12-08T08:30:00.000Z');
+  assert.deepEqual(mergeSourceEvents(observed, denied).events, observed.events);
+});
+
 test('mail aliases merge only after raw headers prove the same exact Message-ID', async () => {
   const fake = transport({
     [`${primaryMail.url}raw`]: await fixture('mail.eml'),
@@ -221,6 +253,7 @@ test('collection and replay preserve Markdown bytes, stable IDs, notes and curat
   const fake = transport({
     'https://delvingbitcoin.org/t/3338.json': await fixture('delving-topic.json'),
     'https://delvingbitcoin.org/t/2419.json': JSON.stringify(secondTopic),
+    'https://delvingbitcoin.org/t/3099.json': JSON.stringify({ id: 3099, title: 'Post Quantum Recovery Framework', post_stream: { posts: [], stream: [] } }),
     [`${candidate}raw`]: (await fixture('mail.eml')).replace('proposal@example.org', 'd7e18968-01c8-4005-bcb4-4c770e9f7f55n@googlegroups.com'),
   });
   const first = await readTopicSources([topic], { ...fake, config, checkedAt });

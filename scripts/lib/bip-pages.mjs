@@ -1,5 +1,6 @@
 import { createHash } from 'node:crypto';
 import { escapeHtml as esc, page } from './page.mjs';
+import { lineLabel, publicName, revisionContributors, validLineCounts } from './contributions.mjs';
 
 const upstream = 'https://github.com/bitcoin/bips';
 const sha = (value) => typeof value === 'string' && /^[a-f0-9]{40}$/.test(value);
@@ -21,6 +22,8 @@ export function validateBipCatalog(catalog) {
   const revisions = new Map();
   for (const [index, revision] of catalog.revisions.entries()) {
     if (!sha(revision.commit) || revisions.has(revision.commit) || !validTime(revision.committedAt) || revision.parentCommit !== (index ? catalog.revisions[index - 1].commit : null)) fail();
+    if (revision.author !== undefined && (!index || !publicName(revision.author) || revision.author !== publicName(revision.author)
+      || !validTime(revision.authoredAt) || typeof revision.merge !== 'boolean')) fail();
     revisions.set(revision.commit, { ...revision, index });
   }
   const history = catalog.coverage?.history;
@@ -45,6 +48,7 @@ export function validateBipCatalog(catalog) {
       const revision = revisions.get(event.commit);
       if (!revision || revision.index <= previousIndex || event.id !== `bip-${number}:${event.commit}` || !['baseline', 'first-seen', 'revision', 'absent', 'reappeared'].includes(event.kind) || event.parentCommit !== revision.parentCommit || event.committedAt !== revision.committedAt || !documentPath(event.path, number) || event.commitUrl !== `${upstream}/commit/${event.commit}`) fail();
       if ((event.kind === 'baseline') !== (revision.index === 0) || !Array.isArray(event.diffs)) fail();
+      if (event.lines !== undefined && (event.kind === 'baseline' || !validLineCounts(event.lines))) fail();
       if (event.kind === 'absent' ? event.sourceUrl !== null || event.metadata !== null : !metadata(event.metadata) || event.sourceUrl !== source(event.commit, event.path) || !sha(event.blob)) fail();
       if (event.previousPath !== null && !documentPath(event.previousPath, number)) fail();
       if (event.previousSourceUrl !== null && event.previousSourceUrl !== source(event.parentCommit, event.previousPath)) fail();
@@ -79,7 +83,17 @@ function coverage(catalog) {
     </details>`;
 }
 
-function indexPage(catalog, siteTitle) {
+function bipContributors(events, revisions) {
+  return revisionContributors(events.filter((event) => event.kind !== 'baseline').map((event) => ({
+    author: revisions.get(event.commit)?.author ? { name: revisions.get(event.commit).author } : null,
+    at: event.committedAt, revision: event.commit, lines: event.lines,
+  })), {
+    heading: 'BIP revision authors', unit: 'observed commit',
+    coverage: 'Git author names on the pinned first-parent history. Dates use commit time. Lines are additions and deletions in numbered BIP documents. A merge credits its recorded commit author for the net change.',
+  });
+}
+
+function indexPage(catalog, siteTitle, revisions) {
   return page({ title: `BIP index · ${siteTitle}`, description: 'Find a Bitcoin Improvement Proposal by number or title and follow its pinned source history.', base: '../', siteTitle, body: `    <section class="bip-index" aria-labelledby="bip-index-title">
       <h1 id="bip-index-title">BIP index</h1>
       <p class="lede">Look up a proposal and follow its source history.</p>
@@ -92,6 +106,7 @@ function indexPage(catalog, siteTitle) {
       <noscript><p>All proposals are listed below. Use your browser’s Find command to search this page.</p></noscript>
       <p class="meta">Upstream header status is shown verbatim. Change dates cover ${catalog.coverage.history.transitionCount} observed transitions; earlier history is outside this index.</p>
       ${coverage(catalog)}
+      ${bipContributors(catalog.proposals.flatMap((proposal) => proposal.history), revisions)}
       <div class="bip-column-heads" aria-hidden="true"><span>BIP</span><span>Proposal</span><span>Upstream status</span><span>Last observed change</span></div>
       <ul class="bip-list">${catalog.proposals.map((proposal) => `<li class="bip-row" data-number="${proposal.number}" data-search="${esc([title(proposal), ...proposal.history.map((event) => event.metadata?.title ?? '')].join(' ').normalize('NFKC').toLowerCase())}">
         <span class="bip-number">BIP ${proposal.number}</span>
@@ -120,7 +135,7 @@ function changeSummary(event) {
   return parts.join(' ') || 'Source bytes changed; selected metadata is unchanged.';
 }
 
-function detailPage(catalog, proposal, siteTitle) {
+function detailPage(catalog, proposal, siteTitle, revisions) {
   const number = proposal.number;
   return page({ title: `BIP ${number}: ${title(proposal)} · ${siteTitle}`, description: `Upstream header status and bounded source revision history for BIP ${number}.`, base: '../../', siteTitle, body: `    <nav class="bip-breadcrumb" aria-label="Breadcrumb"><a href="../">BIP index</a> <span aria-hidden="true">/</span> <span>BIP ${number}</span></nav>
     <article class="bip-detail">
@@ -133,9 +148,11 @@ function detailPage(catalog, proposal, siteTitle) {
       ${coverage(catalog)}
       <section id="history" class="bip-history" aria-labelledby="bip-history-title" tabindex="-1"><h2 id="bip-history-title">Revision history</h2>
         <p>Newest observation first. Each link preserves its exact source revision; no proposal body is republished here.</p>
+        ${bipContributors(proposal.history, revisions)}
         <ol>${[...proposal.history].reverse().map((event) => `<li id="revision-${event.commit}" tabindex="-1">
           <h3><a href="#revision-${event.commit}">${event.kind === 'baseline' ? 'Baseline observation' : event.kind === 'first-seen' ? 'First observed' : event.kind === 'absent' ? 'Document absent' : event.kind === 'reappeared' ? 'Document returned' : 'Source revision'}: ${time(event.committedAt, true)}</a></h3>
           <p>${esc(changeSummary(event))}</p>
+          ${event.kind !== 'baseline' && revisions.get(event.commit)?.author ? `<p class="meta">Git ${revisions.get(event.commit).merge ? 'merge ' : ''}author: ${esc(revisions.get(event.commit).author)}${event.lines ? ` · ${lineLabel(event.lines)}` : ''}</p>` : ''}
           ${event.metadata ? `<p class="meta">Title at this revision: ${esc(event.metadata.title ?? 'Not supplied in header')}<br>Upstream status at this revision: ${status(event.metadata.status)}</p>` : ''}
           <ul class="bip-evidence"><li><a href="${event.commitUrl}">Commit <code>${short(event.commit)}</code></a></li>${event.sourceUrl ? `<li><a href="${event.sourceUrl}">Read BIP ${number} at this revision</a></li>` : ''}${event.previousSourceUrl ? `<li><a href="${event.previousSourceUrl}">Read BIP ${number} before this revision</a></li>` : ''}${event.compareUrl ? `<li><a href="${event.compareUrl}">Compare revisions <code>${short(event.parentCommit)}</code> to <code>${short(event.commit)}</code></a></li>` : ''}${event.diffs.map((diff) => `<li><a class="bip-file-diff" href="${event.commitUrl}#diff-${hash(diff.path)}">View change to <code>${esc(diff.path)}</code></a></li>`).join('')}</ul>
         </li>`).join('')}</ol>
@@ -146,7 +163,8 @@ function detailPage(catalog, proposal, siteTitle) {
 
 export function buildBipPages(catalog, siteTitle = 'Bitcoin Watch') {
   validateBipCatalog(catalog);
-  const files = { 'bips/index.html': indexPage(catalog, siteTitle) };
-  for (const proposal of catalog.proposals) files[`bips/${proposal.number}/index.html`] = detailPage(catalog, proposal, siteTitle);
+  const revisions = new Map(catalog.revisions.map((revision) => [revision.commit, revision]));
+  const files = { 'bips/index.html': indexPage(catalog, siteTitle, revisions) };
+  for (const proposal of catalog.proposals) files[`bips/${proposal.number}/index.html`] = detailPage(catalog, proposal, siteTitle, revisions);
   return files;
 }

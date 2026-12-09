@@ -18,6 +18,8 @@ Every request is an anonymous GET, with credentials omitted, no authorization he
 
 Delving coverage records the observed recent posts, known stream size and whether that visible stream fits the window. Every selected post must resolve with a matching ID, topic and valid timestamps before advancing the last successful check. Older saved events remain available after they fall outside the window. The GitHub window describes the current default branch's first page of commits; it does not claim complete repository history, pull requests, issues, all branches or Projects coverage. Even an empty page is only the observed commit window.
 
+Delving revision attribution uses the public revision endpoint, independently of the original post author. Each check inspects at most 12 visible revision candidates per discussion, starting with the latest revision of the opening and recent posts. The dossier lists saved attributed edits and the most recent verified edit time. Counts come from Markdown body lines marked in the published diff. Missing or hidden diffs leave line counts unavailable. Previously verified attribution and the current post observation survive a failed revision lookup. The snapshot stores public attribution, timestamps and counts.
+
 ## Mail evidence and configuration
 
 The supported public-inbox URLs are `https://gnusha.org/pi/bitcoindev/{message-id}/` and `https://gnusha.org/pi/bitcoin-dev/{message-id}/`. The reader appends `raw` and requires its single Message-ID header to match the URL's decoded ID. Folded headers are supported. Body text, subject, date, archive search results and Google Groups permalink tokens cannot prove identity. Missing, duplicate or mismatched IDs leave the record unverified and produce no message event.

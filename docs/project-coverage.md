@@ -78,10 +78,16 @@ Each request has a 10-second header/body deadline and 1 MiB maximum response.
 No pagination is followed. The saved first live window on 2026-12-08 contains
 20 public items and reports a next page; it is partial coverage.
 
-Only stable item IDs, titles, public Core links, up to 20 labels, upstream item
-timestamps and observed field changes are saved. Non-Core, draft, malformed or
-unverified items fail the window rather than entering the public snapshot.
-No creators, bodies, credentials or raw response payloads are persisted.
+Saved item fields include stable IDs, titles, public Core links, up to 20
+labels, item timestamps and observed field changes. The reader rejects a
+window containing non-Core, draft, malformed or unverified items.
+The view also retains the public GitHub account that opened each linked item and
+its opening time when supplied. It groups accounts by GitHub ID and can show a
+public profile name and handle together after an identity-matched profile read.
+Profile enrichment uses at most four additional anonymous requests per refresh.
+Counts cover only the saved window. The board feed does not attribute individual
+board edits or the changed lines of a PR to its opener. The reader persists no
+bodies, email fields, credentials or raw response payloads.
 The snapshot records collection time separately from the upstream item timestamp.
 An initial observation is a baseline, not a creation date; later changes describe
 observed titles, labels, links or upstream timestamps. A reversion is a new

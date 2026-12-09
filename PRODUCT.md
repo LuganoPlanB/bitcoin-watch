@@ -27,7 +27,7 @@ An importer can enrich an approved entry with source metadata. Give entries stab
 | [Design for a Bitcoin cryptography upgrade](https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338) | Discussion of a proposed upgrade. The public Discourse topic supports title and activity updates. |
 | [Commit-Reveal for PQ Migration](https://delvingbitcoin.org/t/commit-reveal-for-pq-migration/2419) | A separate migration proposal. Preserve the thread identity even when later replies link to related work. |
 | [Commit-Delay-Reveal — Lightweight PQ](https://groups.google.com/g/bitcoindev/c/252W5Cz6B6o/m/cl8Ng_3SCAAJ) | Keep the submitted message permalink. A [public mailing-list archive](https://gnusha.org/pi/bitcoindev/d7e18968-01c8-4005-bcb4-4c770e9f7f55n@googlegroups.com/) provides a candidate thread and raw mail. Match message IDs before treating two links as the same message. |
-| [Tadge Dryja’s post](https://x.com/tdryja/status/2128487425580105850) | Attribute the post and link to it. Editorial inclusion works without an X API dependency. |
+| [Post Quantum Recovery Framework](https://delvingbitcoin.org/t/post-quantum-recovery-framework/3099) | Link to Tadge Dryja’s recovery proposal and follow the Delving Bitcoin discussion. |
 | X article, ID `2128649777311064065` | Draft candidate. The supplied URL is an editor route. Publish the entry when the curator supplies a public permalink. |
 
 ## BIPs and Core projects

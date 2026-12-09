@@ -67,7 +67,7 @@ test('research routes preserve reading order, wrap, focus and direct links acros
     'https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338',
     'https://delvingbitcoin.org/t/commit-reveal-for-pq-migration/2419',
     'https://groups.google.com/g/bitcoindev/c/252W5Cz6B6o/m/cl8Ng_3SCAAJ',
-    'https://x.com/tdryja/status/2128487425580105850',
+    'https://delvingbitcoin.org/t/post-quantum-recovery-framework/3099',
   ];
   const activations = [];
   const activityUrls = new Set();

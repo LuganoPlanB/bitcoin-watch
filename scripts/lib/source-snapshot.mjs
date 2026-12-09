@@ -2,6 +2,7 @@ import * as filesystem from 'node:fs/promises';
 import { randomUUID } from 'node:crypto';
 import { basename, dirname, join, resolve } from 'node:path';
 import { mergeSourceEvents, readSource, SourceReadError } from './source-readers.mjs';
+import { validAccount, validLineCounts } from './contributions.mjs';
 
 const id = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const states = ['ok', 'stale', 'unavailable', 'unverified', 'link'];
@@ -31,10 +32,13 @@ export function validateSourceSnapshot(snapshot) {
     const events = new Set();
     for (const event of record.events) {
       if (!event || !['id', 'upstreamId', 'kind', 'summary'].every((name) => typeof event[name] === 'string') || !iso(event.eventTime) || !url(event.primaryUrl) || events.has(event.id)) invalid();
+      if (event.actor !== undefined && !validAccount(event.actor)) invalid();
+      if (event.revisionAt !== undefined && (event.kind !== 'post-edited' || !iso(event.revisionAt))) invalid();
+      if (event.lines !== undefined && (event.kind !== 'post-edited' || !validLineCounts(event.lines))) invalid();
       events.add(event.id);
     }
     if (record.newEventIds.some((eventId) => !events.has(eventId))) invalid();
-    for (const name of ['returned', 'totalKnown', 'limit']) {
+    for (const name of ['returned', 'totalKnown', 'limit', 'revisionRequests']) {
       if (record.coverage[name] !== undefined && (!Number.isSafeInteger(record.coverage[name]) || record.coverage[name] < 0)) invalid();
     }
     if (record.coverage.kind === 'topic-window' && (!Number.isSafeInteger(record.coverage.returned)

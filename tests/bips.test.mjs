@@ -180,6 +180,11 @@ test('a local Git-object import and CLI replay are deterministic, offline and fa
   const expected = importBipRepository({ repositoryPath: upstream, pin, snapshotCount: 3 });
   assert.deepEqual(importBipRepository({ repositoryPath: upstream, pin, snapshotCount: 3 }), expected);
   assert.equal(expected.coverage.history.baselineCommit, baseline);
+  assert.deepEqual(expected.proposals[0].history[1].lines, { added: 1, removed: 1 });
+  assert.equal(expected.revisions[1].author, 'Fixture');
+  assert.equal(expected.revisions[1].merge, false);
+  assert.equal(expected.revisions[0].author, undefined);
+  assert.doesNotMatch(JSON.stringify(expected), /fixture@example.org/);
   assert.equal(expected.proposals[0].history[2].changes.path, true);
   assert.equal(expected.coverage.history.snapshotCount, 3);
   await writeFile(join(upstream, 'bip-0042.md'), 'uncommitted corruption');

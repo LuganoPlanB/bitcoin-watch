@@ -36,7 +36,7 @@ test('successful source snapshots separate upstream events, newly observed IDs a
   assert.equal(upgrade(replay).lastGoodAt, times[1]);
   assert.equal(replay.records[2].state, 'unverified');
   assert.equal(replay.records[2].lastGoodAt, null);
-  assert.equal(replay.records[3].state, 'link');
+  assert.equal(replay.records[3].state, 'ok');
 });
 
 test('a reply beyond the Delving opening page reaches the dossier and a failed follow-up retains history', async () => {

@@ -70,6 +70,30 @@ test('malformed paths, identities, status values and source/diff URLs cannot cre
   assert.equal(validateBipCatalog(catalog), catalog);
 });
 
+test('BIP contributor totals count a shared commit once and credit only measured proposal lines', async () => {
+  const catalog = await syntheticBipCatalog();
+  const proposal = catalog.proposals[0];
+  const edit = proposal.history[1];
+  const revision = catalog.revisions.find((row) => row.commit === edit.commit);
+  Object.assign(revision, { author: 'A & B', authoredAt: revision.committedAt, merge: true });
+  edit.lines = { added: 5, removed: 2 };
+  const other = catalog.proposals[1];
+  other.history.push({
+    ...other.history[0], id: `bip-${other.number}:${edit.commit}`, kind: 'revision',
+    commit: edit.commit, parentCommit: edit.parentCommit, committedAt: edit.committedAt,
+    sourceUrl: `https://github.com/bitcoin/bips/blob/${edit.commit}/${other.path}`,
+    commitUrl: edit.commitUrl, compareUrl: edit.compareUrl,
+    changes: { status: null, metadata: [], header: false, body: true, path: false, adjuncts: [] },
+    lines: { added: 3, removed: 0 },
+  });
+  const pages = buildBipPages(catalog);
+  assert.match(pages['bips/index.html'], /BIP revision authors/);
+  assert.match(pages['bips/index.html'], /A &amp; B<\/strong>[\s\S]*?1 observed commit[\s\S]*?\+8 \/ −2 lines/);
+  assert.match(pages[`bips/${proposal.number}/index.html`], /Git merge author: A &amp; B · \+5 \/ −2 lines/);
+  edit.lines = { added: -1, removed: 2 };
+  assert.throws(() => buildBipPages(catalog), /Invalid BIP catalog/);
+});
+
 test('offline build validates BIP data/allowlist before replacement and preserves deterministic complete output', async (t) => {
   const directory = await mkdtemp(join(tmpdir(), 'bip-pages-build-'));
   t.after(() => rm(directory, { recursive: true, force: true }));
