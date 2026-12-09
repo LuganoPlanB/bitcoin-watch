@@ -1,13 +1,58 @@
 {
   "version": 1,
   "provenance": "live",
-  "checkedAt": "2026-12-09T17:36:27.549Z",
-  "lastGoodAt": "2026-12-09T17:36:27.549Z",
+  "checkedAt": "2026-12-09T17:48:58.404Z",
+  "lastGoodAt": "2026-12-09T17:48:58.404Z",
   "coverageSince": "2026-12-06T06:06:50.864Z",
   "categoriesAt": "2026-12-09T10:17:48.400Z",
-  "lastPostId": 9758,
+  "lastPostId": 9761,
   "error": null,
   "posts": [
+    {
+      "id": 9761,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 106,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-09T17:47:51.496Z",
+      "positive": 0
+    },
+    {
+      "id": 9760,
+      "topicId": 3451,
+      "categoryId": 7,
+      "slug": "roundtable-a-protocol-for-multisig-coordination-over-public-nostr-relays",
+      "title": "RoundTable: a protocol for multisig coordination over public Nostr relays",
+      "number": 1,
+      "author": {
+        "handle": "jarolrod",
+        "name": "jarolrod",
+        "id": 1079
+      },
+      "createdAt": "2026-12-09T17:44:55.802Z",
+      "positive": 0
+    },
+    {
+      "id": 9759,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 105,
+      "author": {
+        "handle": "reardencode",
+        "name": "Brandon Black",
+        "id": 30
+      },
+      "createdAt": "2026-12-09T17:41:16.499Z",
+      "positive": 1
+    },
     {
       "id": 9758,
       "topicId": 3338,
@@ -21,7 +66,7 @@
         "id": 860
       },
       "createdAt": "2026-12-09T17:34:55.670Z",
-      "positive": 0
+      "positive": 3
     },
     {
       "id": 9757,
@@ -366,7 +411,7 @@
         "id": 656
       },
       "createdAt": "2026-12-09T12:06:19.613Z",
-      "positive": 2
+      "positive": 3
     },
     {
       "id": 9718,
@@ -2937,6 +2982,31 @@
           "id": 39,
           "slug": "post-quantum",
           "name": "post-quantum"
+        }
+      ]
+    },
+    {
+      "id": 3451,
+      "tags": [
+        {
+          "id": 8,
+          "slug": "taproot",
+          "name": "taproot"
+        },
+        {
+          "id": 17,
+          "slug": "wallet",
+          "name": "wallet"
+        },
+        {
+          "id": 7,
+          "slug": "musig2",
+          "name": "musig2"
+        },
+        {
+          "id": 21,
+          "slug": "psbt",
+          "name": "psbt"
         }
       ]
     }
