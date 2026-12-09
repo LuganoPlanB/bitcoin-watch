@@ -8,6 +8,9 @@
       },
       "fireblocks-pqb-repository": {
         "repository": "fireblocks-labs/pqb"
+      },
+      "espresso-pqsb-repository": {
+        "repository": "EspressoSystems/PQSB"
       }
     }
   }

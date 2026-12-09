@@ -51,6 +51,30 @@ Importer: github
 
 Follow changes to the reference implementation and whitepaper through the repository’s default-branch commits.
 
+## espresso-pqsb
+[Espresso Systems’ SegWit PQSB](https://quantum.espressosys.com/bitcoin/)
+Attribution: Espresso Systems
+
+Read Espresso’s walkthrough of its Practical Quantum Safe Bitcoin construction for SegWit. Compare its use of existing Bitcoin Script rules with Fireblocks’ approach.
+
+## espresso-pqsb-repository
+[Espresso Systems PQSB repository](https://github.com/EspressoSystems/PQSB)
+Attribution: Espresso Systems and PQSB contributors
+Importer: github
+
+Follow changes to the research paper, implementation, benchmarks and Lean formalization through the repository’s default-branch commits.
+
+## espresso-pqsb-explorer
+[PQSB Explorer](https://quantum.espressosys.com/)
+Attribution: Espresso Systems
+
+Inspect the explorer’s indexed PQSB transactions on Bitcoin mainnet. It counts deposits into P2WSH locks once they are spent. These counts describe observed transactions and cannot identify distinct users or establish wallet support.
+
+## pqc-rocks
+[pqc.rocks — Post-Quantum Cryptography for Bitcoin](https://pqc.rocks/)
+
+Compare candidate post-quantum signature schemes and the tradeoffs in key sizes, signing and verification performance.
+
 ## x-article-candidate
 [X article candidate 2128649777311064065](https://x.com/i/articles/2128649777311064065)
 Status: draft
