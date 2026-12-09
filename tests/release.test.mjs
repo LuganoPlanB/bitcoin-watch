@@ -10,6 +10,8 @@ import { refreshSourceSnapshot } from '../scripts/lib/source-snapshot.mjs';
 import { refreshProjectSnapshot } from '../scripts/lib/projects.mjs';
 import { syntheticFetch, topic, config } from './snapshot-fixtures.mjs';
 import { projectTransport } from './project-fixtures.mjs';
+import { refreshForumSnapshot } from '../scripts/lib/forum.mjs';
+import { forumTransport } from './forum-fixtures.mjs';
 import { copyBuildSource, repo } from './helpers.mjs';
 import { verifySite } from '../scripts/verify-site.mjs';
 
@@ -33,7 +35,7 @@ test('release workflow isolates fork schedule, persistence, offline artifact and
   assert.match(collect, /env -i PATH="\$PATH" node --test tests\/isolation.test.mjs tests\/release.test.mjs/);
   assert.ok(collect.indexOf('node --test') < collect.indexOf('node scripts/collect-release.mjs'), 'Quarantine is verified before anonymous collection');
   assert.match(persist, /needs: collect/); assert.match(persist, /contents: write/);
-  assert.match(persist, /git add -f -- data\/source-observations.json data\/projects.json/);
+  assert.match(persist, /git add -f -- data\/source-observations.json data\/projects.json data\/forum.json/);
   assert.match(persist, /RELEASE_REF: \$\{\{ github.ref \}\}/);
   assert.match(persist, /git check-ref-format "\$RELEASE_REF"/);
   assert.match(persist, /git ls-remote origin "\$RELEASE_REF"/);
@@ -98,12 +100,16 @@ test('release retry preserves last-good files through failed sources and dedupli
   const runs = [];
   const run = async (executable, args, options) => {
     runs.push({ executable, args, options });
-    assert.deepEqual(options.env, {}, 'No parent credential/environment reaches either collector');
+    assert.deepEqual(options.env, {}, 'No parent credential/environment reaches any collector');
     assert.equal(options.timeout, 60000); assert.equal(options.maxBuffer, 16384);
     if (args[0].includes('sources')) {
       const transport = await syntheticFetch({ failures: failure ? { 'https://delvingbitcoin.org/t/3338.json': 'rate-limit' } : {} });
       await refreshSourceSnapshot({ topics: [topic], config, snapshotPath: join(cwd, 'data/source-observations.json'), provenance: 'live', checkedAt: now(), fetchImpl: transport.fetchImpl });
-    } else await refreshProjectSnapshot({ ...projectTransport({ status: failure ? 503 : 200 }), snapshotPath: join(cwd, 'data/projects.json'), checkedAt: now() });
+    } else if (args[0].includes('projects')) {
+      await refreshProjectSnapshot({ ...projectTransport({ status: failure ? 503 : 200 }), snapshotPath: join(cwd, 'data/projects.json'), checkedAt: now() });
+    } else {
+      await refreshForumSnapshot({ ...forumTransport({ status: failure ? 429 : 200 }), path: join(cwd, 'data/forum.json'), checkedAt: now() });
+    }
     return { status: failure ? 1 : 0 };
   };
   const first = await collectRelease({ cwd, run, now });
@@ -112,7 +118,10 @@ test('release retry preserves last-good files through failed sources and dedupli
   const failed = await collectRelease({ cwd, run, now });
   const stale = await validateReleaseSnapshots(cwd);
   assert.equal(first.degraded, false); assert.equal(failed.degraded, true);
-  assert.deepEqual(failed.attempts.map(attempt => attempt.exit), [1, 1]);
+  assert.deepEqual(failed.attempts.map(attempt => attempt.exit), [1, 1, 1]);
+  assert.equal(stale.forum.error, 'rate-limit');
+  assert.equal(stale.forum.lastGoodAt, good.forum.lastGoodAt);
+  assert.deepEqual(stale.forum.posts, good.forum.posts);
   assert.equal(stale.projects.state, 'stale'); assert.equal(stale.projects.lastGoodAt, good.projects.lastGoodAt);
   assert.deepEqual(stale.projects.events, good.projects.events);
   assert.deepEqual(stale.sources.records[0].events, good.sources.records[0].events);
@@ -122,7 +131,7 @@ test('release retry preserves last-good files through failed sources and dedupli
   const recovered = await validateReleaseSnapshots(cwd);
   assert.equal(retry.degraded, false); assert.equal(retry.sources.newEvents, 0);
   assert.deepEqual(recovered.projects.events, good.projects.events);
-  assert.equal(runs.length, 6, 'Exactly one attempt per collector per dispatch; no retry loop');
+  assert.equal(runs.length, 9, 'Exactly one attempt per collector per dispatch; no retry loop');
   assert.equal(JSON.stringify(recovered).includes('never persist'), false);
   await assert.rejects(collectRelease({ cwd, now, run: () => ({ status: 0 }) }), /did not save this attempt/);
   await assert.rejects(collectRelease({ cwd, now, run: () => ({ status: null, signal: 'SIGTERM' }) }), /bounded attempt/);
@@ -150,6 +159,7 @@ for (const branch of ['main', 'feat/bitcoin-watch']) test(`persistence on ${bran
   const source = await syntheticFetch();
   await refreshSourceSnapshot({ topics: [topic], config, snapshotPath: join(collected, 'source-observations.json'), provenance: 'live', checkedAt: '2026-12-12T00:00:00.000Z', fetchImpl: source.fetchImpl });
   await refreshProjectSnapshot({ ...projectTransport(), snapshotPath: join(collected, 'projects.json'), checkedAt: '2026-12-12T00:00:00.000Z' });
+  await refreshForumSnapshot({ ...forumTransport(), path: join(collected, 'forum.json'), checkedAt: '2026-12-12T00:00:00.000Z' });
   await writeFile(join(cwd, 'unrelated.txt'), 'must remain uncommitted');
   const block = workflow.match(/        run: \|\n([\s\S]*?)\n  build:/)[1].split('\n').map(line => line.slice(10)).join('\n');
   const execute = (revision, ref = `refs/heads/${branch}`) => spawnSync('bash', ['-c', block], { cwd, encoding: 'utf8', env: { ...process.env, BASE_REVISION: revision, RELEASE_REF: ref, RUNNER_TEMP: root, GITHUB_OUTPUT: join(root, 'outputs') } });
@@ -157,7 +167,7 @@ for (const branch of ['main', 'feat/bitcoin-watch']) test(`persistence on ${bran
   assert.notEqual(execute(base, 'refs/heads/invalid*ref').status, 0);
   const first = execute(base); assert.equal(first.status, 0, first.stderr);
   const saved = git('rev-parse', 'HEAD'); assert.notEqual(saved, base);
-  assert.deepEqual(git('diff-tree', '--no-commit-id', '--name-only', '-r', 'HEAD').split('\n'), ['data/projects.json', 'data/source-observations.json']);
+  assert.deepEqual(git('diff-tree', '--no-commit-id', '--name-only', '-r', 'HEAD').split('\n'), ['data/forum.json', 'data/projects.json', 'data/source-observations.json']);
   assert.equal(git('ls-remote', 'origin', `refs/heads/${branch}`).split(/\s/)[0], saved);
   assert.equal(execute(saved).status, 0); assert.equal(git('rev-parse', 'HEAD'), saved);
   assert.notEqual(execute(base).status, 0, 'Re-running an old collected base cannot overwrite newer persisted data');

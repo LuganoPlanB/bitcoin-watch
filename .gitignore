@@ -5,6 +5,9 @@ release-manifest.json
 /data/source-observations.json
 /data/source-observations.json.lock
 /data/source-observations.json.tmp-*
+/data/forum.json
+/data/forum.json.lock
+/data/forum.json.tmp-*
 .claude/settings.local.json
 .env.local
 .env

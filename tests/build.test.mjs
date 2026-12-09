@@ -10,6 +10,8 @@ import { createPreviewServer } from '../scripts/preview.mjs';
 import { copyBuildSource, outputFiles } from './helpers.mjs';
 import { parseTopicMarkdown } from '../scripts/lib/topics.mjs';
 import { buildTopicPreviews } from '../scripts/lib/topic-preview.mjs';
+import { collectForumSnapshot } from '../scripts/lib/forum.mjs';
+import { forumPost, forumTransport } from './forum-fixtures.mjs';
 
 const repo = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const fixture = JSON.parse(await readFile(join(repo, 'data/bitcoin-watch.json'), 'utf8'));
@@ -28,9 +30,44 @@ test('fixture builds in two fresh source trees with identical complete output', 
     outputs.push(await outputFiles(join(cwd, '_site')));
   }
   assert.deepEqual(outputs[0], outputs[1]);
-  assert.deepEqual(Object.keys(outputs[0]), ['assets/bip-search.js', 'assets/fonts/inter-latin.woff2', 'assets/fonts/OFL.txt', 'assets/research.css', 'index.html', 'projects/index.html', 'topics/post-quantum-security/index.html', 'bips/index.html', ...bips.proposals.map((proposal) => `bips/${proposal.number}/index.html`)].sort((a, b) => a.localeCompare(b, 'en')));
+  assert.deepEqual(Object.keys(outputs[0]), ['assets/bip-search.js', 'assets/fonts/inter-latin.woff2', 'assets/fonts/OFL.txt', 'assets/research.css', 'index.html', 'projects/index.html', 'forum/index.html', 'forum/categories/index.html', 'forum/tags/index.html', 'forum/people/index.html', 'forum/reactions/index.html', 'topics/post-quantum-security/index.html', 'bips/index.html', ...bips.proposals.map((proposal) => `bips/${proposal.number}/index.html`)].sort((a, b) => a.localeCompare(b, 'en')));
   assert.match(outputs[0]['index.html'], /<title>Bitcoin Watch<\/title>/);
   assert.match(outputs[0]['index.html'], /Post Quantum Security/);
+});
+
+test('offline dossier build reuses the saved Forum activity for its matching curated Delving topic', async t => {
+  const cwd = await mkdtemp(join(tmpdir(), 'bitcoin-forum-dossier-'));
+  t.after(() => rm(cwd, { recursive: true, force: true }));
+  await copyBuildSource(cwd);
+  const post = (id, count, options) => forumPost(id, {
+    topic_id: 3338, topic_slug: 'renamed-cryptography-topic', reactions: [{ id: '+1', count }], ...options,
+  });
+  const transport = forumTransport({ posts: [
+    post(1, 20), post(2, 1), post(3, 5, { user_id: 52, username: 'secondmember' }), post(4, 0),
+  ] });
+  const snapshot = await collectForumSnapshot({ ...transport, checkedAt: '2026-12-09T12:00:00.000Z' });
+  await writeFile(join(cwd, 'data/forum.json'), JSON.stringify(snapshot));
+
+  const denyFetch = 'data:text/javascript,' + encodeURIComponent('globalThis.fetch = () => { process.exit(53); };');
+  function build(...args) {
+    const result = spawnSync(process.execPath, ['--import', denyFetch, 'scripts/build-site.mjs', ...args], { cwd, encoding: 'utf8' });
+    assert.equal(result.status, 0, result.stderr);
+    return readFile(join(cwd, '_site/topics/post-quantum-security/index.html'), 'utf8');
+  }
+  const html = await build();
+  const summary = html.match(/<div class="forum-thread-summary">([\s\S]*?)<\/details>/)?.[1];
+  assert.ok(summary, 'The curated source received a Forum summary');
+  assert.match(summary, /3 replies · 2 participants observed in 7 days/);
+  assert.match(summary, /Latest sampled post <a href="https:\/\/delvingbitcoin\.org\/t\/renamed-cryptography-topic\/3338\/4"/);
+  assert.ok(summary.includes('Post #3 on Delving') && summary.indexOf('Post #3 on Delving') < summary.indexOf('Post #2 on Delving'));
+  assert.doesNotMatch(summary, /Opening post on Delving/);
+  assert.match(html, /href="\.\.\/\.\.\/forum\/topics\/3338\/">Open thread activity in Forum/);
+  assert.equal((html.match(/No posts from this thread in the saved Forum sample/g) ?? []).length, 2);
+  assert.doesNotMatch(html, /forum\/topics\/(2419|3099)\//);
+  assert.match(html, /id="_source-activity"/);
+
+  const fixture = await build('--fixture');
+  assert.doesNotMatch(fixture, /forum-thread-summary|forum-thread-unsampled/);
 });
 
 test('editorial fixture is validated and escaped', () => {

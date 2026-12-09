@@ -1,5 +1,6 @@
 import { escapeHtml, page, publicEntries } from './page.mjs';
 import { sourceActivity, sourceStatus, topicSourceRecords } from './source-presentation.mjs';
+import { curatedForumSummary } from './forum-threads.mjs';
 
 function sourceLabel(entry) {
   const host = new URL(entry.url).hostname.replace(/^www\./, '');
@@ -10,7 +11,7 @@ function sourceLabel(entry) {
 }
 
 /** Shared dossier and contributor preview. Draft entries never enter public output. */
-export function buildTopicPreviews(topics, site = { title: 'Bitcoin Watch' }, snapshot = null) {
+export function buildTopicPreviews(topics, site = { title: 'Bitcoin Watch' }, snapshot = null, forum = null) {
   return Object.fromEntries(topics.map((topic) => {
     const entries = publicEntries(topic);
     const records = topicSourceRecords(topic, snapshot);
@@ -43,6 +44,7 @@ ${entries.map((entry) => `          <li id="${entry.id}">
               <span class="source-date">${entry.date ? `Source date: <time datetime="${entry.date}">${entry.date}</time>` : 'Source date not recorded'}</span>
             </p>
             ${entry.notes.map((text) => `<p class="source-note">${escapeHtml(text)}</p>`).join('\n            ')}
+            ${curatedForumSummary(entry, forum, '../../forum/')}
             ${sourceStatus(entry, records.find((record) => record.entryId === entry.id))}
           </li>`).join('\n')}
         </ol>` : '<p>No published sources yet.</p>'}
