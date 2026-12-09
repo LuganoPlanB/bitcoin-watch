@@ -1,8 +1,8 @@
 {
   "version": 1,
   "provenance": "live",
-  "checkedAt": "2026-12-09T10:17:48.400Z",
-  "lastGoodAt": "2026-12-09T10:17:48.400Z",
+  "checkedAt": "2026-12-09T11:34:44.968Z",
+  "lastGoodAt": "2026-12-09T11:34:44.968Z",
   "coverageSince": "2026-12-06T06:06:50.864Z",
   "categoriesAt": "2026-12-09T10:17:48.400Z",
   "lastPostId": 9707,
@@ -36,7 +36,7 @@
         "id": 662
       },
       "createdAt": "2026-12-09T08:46:41.582Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 9699,
@@ -201,7 +201,7 @@
         "id": 178
       },
       "createdAt": "2026-12-09T04:55:24.183Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 9683,
@@ -246,7 +246,7 @@
         "id": 12
       },
       "createdAt": "2026-12-09T03:39:39.915Z",
-      "positive": 3
+      "positive": 4
     },
     {
       "id": 9679,
@@ -276,7 +276,7 @@
         "id": 1926
       },
       "createdAt": "2026-12-09T02:35:58.989Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 9672,
@@ -486,7 +486,7 @@
         "id": 267
       },
       "createdAt": "2026-12-08T19:27:51.097Z",
-      "positive": 3
+      "positive": 4
     },
     {
       "id": 9637,
@@ -651,7 +651,7 @@
         "id": 129
       },
       "createdAt": "2026-12-08T17:38:50.389Z",
-      "positive": 8
+      "positive": 9
     },
     {
       "id": 9621,
