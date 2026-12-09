@@ -35,7 +35,16 @@ export function sourceStatus(entry, record) {
     if (record.coverage.kind === 'topic-window' && !record.coverage.complete) text += ` Partial discussion window: ${record.coverage.returned} of ${record.coverage.totalKnown} known posts returned.`;
     if (record.coverage.kind === 'default-branch-commits-first-page') text += ' First page of default-branch commits; other repository activity is not covered.';
   }
-  return `<p class="source-status meta" data-source-state="${state}">${text}</p>`;
+  const status = `<p class="source-status meta" data-source-state="${state}">${text}</p>`;
+  if (entry.importer !== 'github' || !record?.events.length) return status;
+  const commits = record.events.filter(event => event.kind === 'repository-commit')
+    .sort((a, b) => b.eventTime.localeCompare(a.eventTime) || a.id.localeCompare(b.id)).slice(0, 5);
+  if (!commits.length) return status;
+  return `${status}<details class="contributions">
+    <summary>Recent repository commits</summary>
+    <ul class="contributor-list">${commits.map(commit => `<li><a href="${escapeHtml(commit.primaryUrl)}">${escapeHtml(commit.summary)}</a>
+      <span class="meta">${time(commit.eventTime)}</span></li>`).join('')}</ul>
+  </details>`;
 }
 
 export function sourceActivity(topic, records) {

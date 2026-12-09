@@ -39,6 +39,26 @@ test('successful source snapshots separate upstream events, newly observed IDs a
   assert.equal(replay.records[3].state, 'ok');
 });
 
+test('a watched repository stays visible when newer forum posts fill Source activity', async () => {
+  const { first } = await syntheticSnapshotCase();
+  const forum = upgrade(first);
+  const github = first.records.find(record => record.entryId === 'fireblocks-pqb-repository');
+  const crowded = {
+    ...first,
+    records: first.records.map(record => record === forum ? {
+      ...forum, events: Array.from({ length: 100 }, (_, index) => ({
+        ...forum.events[0], id: `forum-event-${index}`, eventTime: times[2],
+      })),
+    } : record),
+  };
+  const page = buildTopicPreviews([topic], { title: 'Bitcoin Watch' }, crowded)[`topics/${topic.id}/index.html`];
+  const [readingList, sourceActivity] = page.split('<section id="_source-activity"');
+  assert.match(readingList, /Recent repository commits/);
+  const href = `href="${github.events[0].primaryUrl}"`;
+  assert.ok(readingList.includes(href));
+  assert.ok(!sourceActivity.includes(href));
+});
+
 test('a reply beyond the Delving opening page reaches the dossier and a failed follow-up retains history', async () => {
   const [entry] = topic.entries;
   assert.equal(entry.id, 'cryptography-upgrade');
