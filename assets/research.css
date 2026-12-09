@@ -78,7 +78,7 @@ p { margin: 0 0 1rem; }
 .sources { margin: 0; padding-left: 1.75rem; }
 .sources > li { padding: 1.75rem 0 1.75rem 0.5rem; border-top: var(--planb-border-strong); scroll-margin-top: 2rem; }
 .sources > li::marker { color: var(--planb-color-text-soft); font-variant-numeric: tabular-nums; }
-.sources .meta { margin-bottom: 1rem; }
+.sources .meta { margin-bottom: 1rem; overflow-wrap: anywhere; }
 .source-note:last-child { margin-bottom: 0; }
 .source-attribution, .source-date { display: block; }
 .source-status { margin-top: 1rem; }

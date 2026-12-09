@@ -70,6 +70,10 @@ test('research routes preserve reading order, wrap, focus and direct links acros
     'https://delvingbitcoin.org/t/post-quantum-recovery-framework/3099',
     'https://www.fireblocks.com/blog/post-quantum-bitcoin-pqb-launch',
     'https://github.com/fireblocks-labs/pqb',
+    'https://quantum.espressosys.com/bitcoin/',
+    'https://github.com/EspressoSystems/PQSB',
+    'https://quantum.espressosys.com/',
+    'https://pqc.rocks/',
   ];
   const activations = [];
   const activityUrls = new Set();
@@ -113,7 +117,7 @@ test('research routes preserve reading order, wrap, focus and direct links acros
     return { file: name, bytes: bytes.length, sha256: createHash('sha256').update(bytes).digest('hex'), imageWidth: width, imageHeight: height };
   };
   const cells = [];
-  const expectedOrder = ['cryptography-upgrade', 'commit-reveal', 'commit-delay-reveal', 'tadge-dryja-post', 'fireblocks-pqb-announcement', 'fireblocks-pqb-repository'];
+  const expectedOrder = ['cryptography-upgrade', 'commit-reveal', 'commit-delay-reveal', 'tadge-dryja-post', 'fireblocks-pqb-announcement', 'fireblocks-pqb-repository', 'espresso-pqsb', 'espresso-pqsb-repository', 'espresso-pqsb-explorer', 'pqc-rocks'];
   try {
     for (const [route, path] of [['home', '/'], ['dossier', '/topics/post-quantum-security/']]) {
       for (const width of [390, 1440]) for (const textScale of [1, 2]) for (const theme of ['light', 'dark']) {
