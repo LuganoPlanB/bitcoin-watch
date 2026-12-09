@@ -1,14 +1,14 @@
 {
   "version": 1,
   "provenance": "live",
-  "checkedAt": "2026-12-09T08:36:34.327Z",
+  "checkedAt": "2026-12-09T10:17:44.100Z",
   "records": [
     {
       "topicId": "post-quantum-security",
       "entryId": "cryptography-upgrade",
       "importer": "discourse",
       "primaryUrl": "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338",
-      "checkedAt": "2026-12-09T08:36:34.327Z",
+      "checkedAt": "2026-12-09T10:17:44.100Z",
       "upstreamId": "discourse:delvingbitcoin.org:topic:3338",
       "events": [
         {
@@ -726,31 +726,37 @@
             "handle": "joostjager",
             "name": "Joost"
           }
+        },
+        {
+          "id": "discourse:delvingbitcoin.org:post:9701:created",
+          "upstreamId": "discourse:delvingbitcoin.org:post:9701",
+          "kind": "post-created",
+          "eventTime": "2026-12-09T08:46:41.582Z",
+          "primaryUrl": "https://delvingbitcoin.org/t/3338/78",
+          "summary": "Post 78 published",
+          "actor": {
+            "handle": "joostjager",
+            "name": "Joost"
+          }
+        },
+        {
+          "id": "discourse:delvingbitcoin.org:post:9707:created",
+          "upstreamId": "discourse:delvingbitcoin.org:post:9707",
+          "kind": "post-created",
+          "eventTime": "2026-12-09T10:14:30.804Z",
+          "primaryUrl": "https://delvingbitcoin.org/t/3338/79",
+          "summary": "Post 79 published",
+          "actor": {
+            "handle": "AdamISZ",
+            "name": "Adam Gibson"
+          }
         }
       ],
       "newEventIds": [
-        "discourse:delvingbitcoin.org:post:9658:created",
-        "discourse:delvingbitcoin.org:post:9659:created",
-        "discourse:delvingbitcoin.org:post:9672:created",
-        "discourse:delvingbitcoin.org:post:9677:created",
-        "discourse:delvingbitcoin.org:post:9679:created",
-        "discourse:delvingbitcoin.org:post:9507:revision:3",
-        "discourse:delvingbitcoin.org:post:9680:created",
-        "discourse:delvingbitcoin.org:post:9683:created",
-        "discourse:delvingbitcoin.org:post:9684:created",
-        "discourse:delvingbitcoin.org:post:9687:created",
-        "discourse:delvingbitcoin.org:post:9688:created",
-        "discourse:delvingbitcoin.org:post:9689:created",
-        "discourse:delvingbitcoin.org:post:9690:created",
-        "discourse:delvingbitcoin.org:post:9693:created",
-        "discourse:delvingbitcoin.org:post:9694:created",
-        "discourse:delvingbitcoin.org:post:9695:created",
-        "discourse:delvingbitcoin.org:post:9696:created",
-        "discourse:delvingbitcoin.org:post:9698:created",
-        "discourse:delvingbitcoin.org:post:9698:revision:2",
-        "discourse:delvingbitcoin.org:post:9699:created"
+        "discourse:delvingbitcoin.org:post:9701:created",
+        "discourse:delvingbitcoin.org:post:9707:created"
       ],
-      "lastGoodAt": "2026-12-09T08:36:34.327Z",
+      "lastGoodAt": "2026-12-09T10:17:44.100Z",
       "error": null,
       "coverage": {
         "kind": "topic-window",
@@ -758,10 +764,10 @@
         "requests": 2,
         "limit": 20,
         "returned": 20,
-        "totalKnown": 77,
+        "totalKnown": 79,
         "complete": false,
         "deletionsObserved": false,
-        "revisionRequests": 4
+        "revisionRequests": 3
       },
       "state": "ok",
       "title": "Design for a Bitcoin cryptography upgrade"
@@ -771,7 +777,7 @@
       "entryId": "commit-reveal",
       "importer": "discourse",
       "primaryUrl": "https://delvingbitcoin.org/t/commit-reveal-for-pq-migration/2419",
-      "checkedAt": "2026-12-09T08:36:34.327Z",
+      "checkedAt": "2026-12-09T10:17:44.100Z",
       "upstreamId": "discourse:delvingbitcoin.org:topic:2419",
       "events": [
         {
@@ -853,7 +859,7 @@
         }
       ],
       "newEventIds": [],
-      "lastGoodAt": "2026-12-09T08:36:34.327Z",
+      "lastGoodAt": "2026-12-09T10:17:44.100Z",
       "error": null,
       "coverage": {
         "kind": "topic-window",
@@ -874,7 +880,7 @@
       "entryId": "commit-delay-reveal",
       "importer": "mail",
       "primaryUrl": "https://groups.google.com/g/bitcoindev/c/252W5Cz6B6o/m/cl8Ng_3SCAAJ",
-      "checkedAt": "2026-12-09T08:36:34.327Z",
+      "checkedAt": "2026-12-09T10:17:44.100Z",
       "upstreamId": null,
       "events": [],
       "newEventIds": [],
@@ -900,7 +906,7 @@
       "entryId": "tadge-dryja-post",
       "importer": "discourse",
       "primaryUrl": "https://delvingbitcoin.org/t/post-quantum-recovery-framework/3099",
-      "checkedAt": "2026-12-09T08:36:34.327Z",
+      "checkedAt": "2026-12-09T10:17:44.100Z",
       "upstreamId": "discourse:delvingbitcoin.org:topic:3099",
       "events": [
         {
@@ -957,13 +963,8 @@
           }
         }
       ],
-      "newEventIds": [
-        "discourse:delvingbitcoin.org:post:9093:created",
-        "discourse:delvingbitcoin.org:post:9093:revision:2",
-        "discourse:delvingbitcoin.org:post:9126:created",
-        "discourse:delvingbitcoin.org:post:9352:created"
-      ],
-      "lastGoodAt": "2026-12-09T08:36:34.327Z",
+      "newEventIds": [],
+      "lastGoodAt": "2026-12-09T10:17:44.100Z",
       "error": null,
       "coverage": {
         "kind": "topic-window",

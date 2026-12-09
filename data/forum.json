@@ -1,0 +1,2496 @@
+{
+  "version": 1,
+  "provenance": "live",
+  "checkedAt": "2026-12-09T10:17:48.400Z",
+  "lastGoodAt": "2026-12-09T10:17:48.400Z",
+  "coverageSince": "2026-12-06T06:06:50.864Z",
+  "categoriesAt": "2026-12-09T10:17:48.400Z",
+  "lastPostId": 9707,
+  "error": null,
+  "posts": [
+    {
+      "id": 9707,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 79,
+      "author": {
+        "handle": "AdamISZ",
+        "name": "Adam Gibson",
+        "id": 343
+      },
+      "createdAt": "2026-12-09T10:14:30.804Z",
+      "positive": 0
+    },
+    {
+      "id": 9701,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 78,
+      "author": {
+        "handle": "joostjager",
+        "name": "Joost",
+        "id": 662
+      },
+      "createdAt": "2026-12-09T08:46:41.582Z",
+      "positive": 0
+    },
+    {
+      "id": 9699,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 77,
+      "author": {
+        "handle": "joostjager",
+        "name": "Joost",
+        "id": 662
+      },
+      "createdAt": "2026-12-09T08:26:22.375Z",
+      "positive": 1
+    },
+    {
+      "id": 9698,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 76,
+      "author": {
+        "handle": "jeffg",
+        "name": null,
+        "id": 1956
+      },
+      "createdAt": "2026-12-09T07:21:22.784Z",
+      "positive": 1
+    },
+    {
+      "id": 9696,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 75,
+      "author": {
+        "handle": "tobysharp",
+        "name": "Toby Sharp",
+        "id": 1037
+      },
+      "createdAt": "2026-12-09T07:09:53.077Z",
+      "positive": 0
+    },
+    {
+      "id": 9695,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 74,
+      "author": {
+        "handle": "Jane",
+        "name": null,
+        "id": 1928
+      },
+      "createdAt": "2026-12-09T07:08:02.058Z",
+      "positive": 0
+    },
+    {
+      "id": 9694,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 73,
+      "author": {
+        "handle": "kloaec",
+        "name": "Kevin Loaec",
+        "id": 754
+      },
+      "createdAt": "2026-12-09T06:32:09.857Z",
+      "positive": 2
+    },
+    {
+      "id": 9693,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 72,
+      "author": {
+        "handle": "ZmnSCPxj",
+        "name": "ZmnSCPxj jxPCSnmZ",
+        "id": 104
+      },
+      "createdAt": "2026-12-09T06:26:36.210Z",
+      "positive": 0
+    },
+    {
+      "id": 9690,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 71,
+      "author": {
+        "handle": "conduition",
+        "name": null,
+        "id": 129
+      },
+      "createdAt": "2026-12-09T06:13:41.500Z",
+      "positive": 0
+    },
+    {
+      "id": 9689,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 70,
+      "author": {
+        "handle": "ZmnSCPxj",
+        "name": "ZmnSCPxj jxPCSnmZ",
+        "id": 104
+      },
+      "createdAt": "2026-12-09T05:44:11.577Z",
+      "positive": 2
+    },
+    {
+      "id": 9688,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 69,
+      "author": {
+        "handle": "ZmnSCPxj",
+        "name": "ZmnSCPxj jxPCSnmZ",
+        "id": 104
+      },
+      "createdAt": "2026-12-09T05:36:12.290Z",
+      "positive": 0
+    },
+    {
+      "id": 9687,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 68,
+      "author": {
+        "handle": "ZmnSCPxj",
+        "name": "ZmnSCPxj jxPCSnmZ",
+        "id": 104
+      },
+      "createdAt": "2026-12-09T05:27:58.733Z",
+      "positive": 0
+    },
+    {
+      "id": 9684,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 67,
+      "author": {
+        "handle": "benthecarman",
+        "name": "benthecarman",
+        "id": 178
+      },
+      "createdAt": "2026-12-09T04:55:24.183Z",
+      "positive": 0
+    },
+    {
+      "id": 9683,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 66,
+      "author": {
+        "handle": "Jane",
+        "name": null,
+        "id": 1928
+      },
+      "createdAt": "2026-12-09T04:49:43.707Z",
+      "positive": 1
+    },
+    {
+      "id": 9681,
+      "topicId": 3228,
+      "categoryId": 7,
+      "slug": "practical-quantum-safe-bitcoin",
+      "title": "Practical Quantum Safe Bitcoin",
+      "number": 3,
+      "author": {
+        "handle": "benedikt",
+        "name": "Benedikt Bünz",
+        "id": 1851
+      },
+      "createdAt": "2026-12-09T03:45:52.109Z",
+      "positive": 0
+    },
+    {
+      "id": 9680,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 65,
+      "author": {
+        "handle": "AntoineP",
+        "name": "Antoine Poinsot",
+        "id": 12
+      },
+      "createdAt": "2026-12-09T03:39:39.915Z",
+      "positive": 3
+    },
+    {
+      "id": 9679,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 64,
+      "author": {
+        "handle": "onedigitmoney",
+        "name": null,
+        "id": 1713
+      },
+      "createdAt": "2026-12-09T03:00:27.718Z",
+      "positive": 0
+    },
+    {
+      "id": 9677,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 63,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-09T02:35:58.989Z",
+      "positive": 0
+    },
+    {
+      "id": 9672,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 62,
+      "author": {
+        "handle": "reardencode",
+        "name": "Brandon Black",
+        "id": 30
+      },
+      "createdAt": "2026-12-09T01:21:22.158Z",
+      "positive": 2
+    },
+    {
+      "id": 9671,
+      "topicId": 3186,
+      "categoryId": 5,
+      "slug": "on-muscling-the-crypto-agility-iq-of-the-community",
+      "title": "On muscling the crypto-agility IQ of the community",
+      "number": 7,
+      "author": {
+        "handle": "ariard",
+        "name": "Antoine Riard",
+        "id": 5
+      },
+      "createdAt": "2026-12-09T00:26:01.405Z",
+      "positive": 0
+    },
+    {
+      "id": 9670,
+      "topicId": 2749,
+      "categoryId": 7,
+      "slug": "pqc-output-type-discussion",
+      "title": "PQC output type discussion",
+      "number": 52,
+      "author": {
+        "handle": "gepittman",
+        "name": null,
+        "id": 1900
+      },
+      "createdAt": "2026-12-09T00:21:21.137Z",
+      "positive": 0
+    },
+    {
+      "id": 9659,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 61,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-08T23:35:40.058Z",
+      "positive": 0
+    },
+    {
+      "id": 9658,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 60,
+      "author": {
+        "handle": "conduition",
+        "name": null,
+        "id": 129
+      },
+      "createdAt": "2026-12-08T23:29:46.944Z",
+      "positive": 0
+    },
+    {
+      "id": 9653,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 59,
+      "author": {
+        "handle": "tony",
+        "name": "Tony",
+        "id": 362
+      },
+      "createdAt": "2026-12-08T22:00:03.012Z",
+      "positive": 0
+    },
+    {
+      "id": 9652,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 58,
+      "author": {
+        "handle": "shinobi",
+        "name": "Shinobi",
+        "id": 1153
+      },
+      "createdAt": "2026-12-08T21:38:10.626Z",
+      "positive": 0
+    },
+    {
+      "id": 9651,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 57,
+      "author": {
+        "handle": "knotkedding",
+        "name": null,
+        "id": 1990
+      },
+      "createdAt": "2026-12-08T21:31:50.181Z",
+      "positive": 0
+    },
+    {
+      "id": 9650,
+      "topicId": 2749,
+      "categoryId": 7,
+      "slug": "pqc-output-type-discussion",
+      "title": "PQC output type discussion",
+      "number": 51,
+      "author": {
+        "handle": "Danblitz",
+        "name": null,
+        "id": 1989
+      },
+      "createdAt": "2026-12-08T21:24:41.835Z",
+      "positive": 0
+    },
+    {
+      "id": 9647,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 56,
+      "author": {
+        "handle": "Danblitz",
+        "name": null,
+        "id": 1989
+      },
+      "createdAt": "2026-12-08T21:13:41.128Z",
+      "positive": 0
+    },
+    {
+      "id": 9645,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 55,
+      "author": {
+        "handle": "hoppsann",
+        "name": null,
+        "id": 1984
+      },
+      "createdAt": "2026-12-08T20:42:47.229Z",
+      "positive": 0
+    },
+    {
+      "id": 9643,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 54,
+      "author": {
+        "handle": "ZmnSCPxj",
+        "name": "ZmnSCPxj jxPCSnmZ",
+        "id": 104
+      },
+      "createdAt": "2026-12-08T20:18:53.354Z",
+      "positive": 1
+    },
+    {
+      "id": 9639,
+      "topicId": 3255,
+      "categoryId": 8,
+      "slug": "a-static-page-that-tells-if-an-addresss-key-is-already-public-and-about-130-000-btc-behind-keys-shown-only-on-bitcoin-cash-and-other-chains",
+      "title": "A static page that tells if an address's key is already public, and about 130,000 BTC behind keys shown only on Bitcoin Cash and other chains",
+      "number": 12,
+      "author": {
+        "handle": "shridlock",
+        "name": "Shridlock",
+        "id": 1824
+      },
+      "createdAt": "2026-12-08T19:42:36.757Z",
+      "positive": 1
+    },
+    {
+      "id": 9638,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 53,
+      "author": {
+        "handle": "EthanHeilman",
+        "name": "Ethan Heilman",
+        "id": 267
+      },
+      "createdAt": "2026-12-08T19:27:51.097Z",
+      "positive": 3
+    },
+    {
+      "id": 9637,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 52,
+      "author": {
+        "handle": "hoppsann",
+        "name": null,
+        "id": 1984
+      },
+      "createdAt": "2026-12-08T19:16:26.969Z",
+      "positive": 0
+    },
+    {
+      "id": 9636,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 51,
+      "author": {
+        "handle": "ZmnSCPxj",
+        "name": "ZmnSCPxj jxPCSnmZ",
+        "id": 104
+      },
+      "createdAt": "2026-12-08T19:02:30.755Z",
+      "positive": 2
+    },
+    {
+      "id": 9634,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 50,
+      "author": {
+        "handle": "zkchesterton",
+        "name": null,
+        "id": 1979
+      },
+      "createdAt": "2026-12-08T18:44:57.183Z",
+      "positive": 0
+    },
+    {
+      "id": 9633,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 49,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-08T18:44:47.460Z",
+      "positive": 1
+    },
+    {
+      "id": 9631,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 48,
+      "author": {
+        "handle": "Razor",
+        "name": "Razor",
+        "id": 1199
+      },
+      "createdAt": "2026-12-08T18:27:12.107Z",
+      "positive": 1
+    },
+    {
+      "id": 9629,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 47,
+      "author": {
+        "handle": "darioAnongba",
+        "name": "Dario Nakamoto",
+        "id": 1960
+      },
+      "createdAt": "2026-12-08T18:06:48.154Z",
+      "positive": 1
+    },
+    {
+      "id": 9628,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 46,
+      "author": {
+        "handle": "AdamISZ",
+        "name": "Adam Gibson",
+        "id": 343
+      },
+      "createdAt": "2026-12-08T17:59:41.471Z",
+      "positive": 7
+    },
+    {
+      "id": 9627,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 45,
+      "author": {
+        "handle": "reardencode",
+        "name": "Brandon Black",
+        "id": 30
+      },
+      "createdAt": "2026-12-08T17:52:41.124Z",
+      "positive": 5
+    },
+    {
+      "id": 9626,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 44,
+      "author": {
+        "handle": "shinobi",
+        "name": "Shinobi",
+        "id": 1153
+      },
+      "createdAt": "2026-12-08T17:50:47.247Z",
+      "positive": 1
+    },
+    {
+      "id": 9623,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 43,
+      "author": {
+        "handle": "shinobi",
+        "name": "Shinobi",
+        "id": 1153
+      },
+      "createdAt": "2026-12-08T17:41:23.065Z",
+      "positive": 0
+    },
+    {
+      "id": 9622,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 42,
+      "author": {
+        "handle": "conduition",
+        "name": null,
+        "id": 129
+      },
+      "createdAt": "2026-12-08T17:38:50.389Z",
+      "positive": 8
+    },
+    {
+      "id": 9621,
+      "topicId": 3288,
+      "categoryId": 7,
+      "slug": "separate-leaf-types-for-ecc-and-pqc-scripts",
+      "title": "Separate leaf types for ECC and PQC scripts",
+      "number": 17,
+      "author": {
+        "handle": "AdamISZ",
+        "name": "Adam Gibson",
+        "id": 343
+      },
+      "createdAt": "2026-12-08T17:22:29.214Z",
+      "positive": 0
+    },
+    {
+      "id": 9620,
+      "topicId": 2749,
+      "categoryId": 7,
+      "slug": "pqc-output-type-discussion",
+      "title": "PQC output type discussion",
+      "number": 50,
+      "author": {
+        "handle": "AntoineP",
+        "name": "Antoine Poinsot",
+        "id": 12
+      },
+      "createdAt": "2026-12-08T17:19:30.978Z",
+      "positive": 0
+    },
+    {
+      "id": 9619,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 41,
+      "author": {
+        "handle": "AdamISZ",
+        "name": "Adam Gibson",
+        "id": 343
+      },
+      "createdAt": "2026-12-08T17:10:17.727Z",
+      "positive": 4
+    },
+    {
+      "id": 9618,
+      "topicId": 3288,
+      "categoryId": 7,
+      "slug": "separate-leaf-types-for-ecc-and-pqc-scripts",
+      "title": "Separate leaf types for ECC and PQC scripts",
+      "number": 16,
+      "author": {
+        "handle": "niftynei",
+        "name": "nifty",
+        "id": 541
+      },
+      "createdAt": "2026-12-08T17:03:49.599Z",
+      "positive": 2
+    },
+    {
+      "id": 9617,
+      "topicId": 3255,
+      "categoryId": 8,
+      "slug": "a-static-page-that-tells-if-an-addresss-key-is-already-public-and-about-130-000-btc-behind-keys-shown-only-on-bitcoin-cash-and-other-chains",
+      "title": "A static page that tells if an address's key is already public, and about 130,000 BTC behind keys shown only on Bitcoin Cash and other chains",
+      "number": 11,
+      "author": {
+        "handle": "LearnBitcoin.com",
+        "name": null,
+        "id": 1532
+      },
+      "createdAt": "2026-12-08T17:02:14.662Z",
+      "positive": 0
+    },
+    {
+      "id": 9615,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 40,
+      "author": {
+        "handle": "ismaelsadeeq",
+        "name": "Abubakar Sadiq Ismail",
+        "id": 135
+      },
+      "createdAt": "2026-12-08T16:33:19.032Z",
+      "positive": 1
+    },
+    {
+      "id": 9614,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 39,
+      "author": {
+        "handle": "ZmnSCPxj",
+        "name": "ZmnSCPxj jxPCSnmZ",
+        "id": 104
+      },
+      "createdAt": "2026-12-08T16:26:59.775Z",
+      "positive": 0
+    },
+    {
+      "id": 9613,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 38,
+      "author": {
+        "handle": "ZmnSCPxj",
+        "name": "ZmnSCPxj jxPCSnmZ",
+        "id": 104
+      },
+      "createdAt": "2026-12-08T16:01:57.062Z",
+      "positive": 3
+    },
+    {
+      "id": 9612,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 37,
+      "author": {
+        "handle": "reardencode",
+        "name": "Brandon Black",
+        "id": 30
+      },
+      "createdAt": "2026-12-08T15:43:40.095Z",
+      "positive": 7
+    },
+    {
+      "id": 9611,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 36,
+      "author": {
+        "handle": "shinobi",
+        "name": "Shinobi",
+        "id": 1153
+      },
+      "createdAt": "2026-12-08T15:34:43.545Z",
+      "positive": 2
+    },
+    {
+      "id": 9610,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 35,
+      "author": {
+        "handle": "xstoicunicornx",
+        "name": null,
+        "id": 1156
+      },
+      "createdAt": "2026-12-08T15:33:55.975Z",
+      "positive": 2
+    },
+    {
+      "id": 9609,
+      "topicId": 3123,
+      "categoryId": 8,
+      "slug": "exploiting-wallet-rebroadcast-to-link-addresses-to-node-ips-and-more",
+      "title": "Exploiting Wallet Rebroadcast to Link Addresses to Node IPs and More",
+      "number": 6,
+      "author": {
+        "handle": "ismaelsadeeq",
+        "name": "Abubakar Sadiq Ismail",
+        "id": 135
+      },
+      "createdAt": "2026-12-08T15:31:43.840Z",
+      "positive": 0
+    },
+    {
+      "id": 9606,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 34,
+      "author": {
+        "handle": "weikengchen",
+        "name": "Weikeng Chen",
+        "id": 1936
+      },
+      "createdAt": "2026-12-08T15:15:49.123Z",
+      "positive": 0
+    },
+    {
+      "id": 9603,
+      "topicId": 3255,
+      "categoryId": 8,
+      "slug": "a-static-page-that-tells-if-an-addresss-key-is-already-public-and-about-130-000-btc-behind-keys-shown-only-on-bitcoin-cash-and-other-chains",
+      "title": "A static page that tells if an address's key is already public, and about 130,000 BTC behind keys shown only on Bitcoin Cash and other chains",
+      "number": 10,
+      "author": {
+        "handle": "shridlock",
+        "name": "Shridlock",
+        "id": 1824
+      },
+      "createdAt": "2026-12-08T14:58:10.155Z",
+      "positive": 0
+    },
+    {
+      "id": 9601,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 33,
+      "author": {
+        "handle": "Nuh",
+        "name": "Nuh",
+        "id": 758
+      },
+      "createdAt": "2026-12-08T14:45:20.145Z",
+      "positive": 0
+    },
+    {
+      "id": 9596,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 32,
+      "author": {
+        "handle": "shridlock",
+        "name": "Shridlock",
+        "id": 1824
+      },
+      "createdAt": "2026-12-08T14:23:43.359Z",
+      "positive": 0
+    },
+    {
+      "id": 9595,
+      "topicId": 3128,
+      "categoryId": 8,
+      "slug": "handling-pq-signatures-on-the-stack",
+      "title": "Handling PQ signatures on the stack",
+      "number": 17,
+      "author": {
+        "handle": "instagibbs",
+        "name": "Gregory Sanders",
+        "id": 31
+      },
+      "createdAt": "2026-12-08T13:44:26.364Z",
+      "positive": 0
+    },
+    {
+      "id": 9594,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 31,
+      "author": {
+        "handle": "joostjager",
+        "name": "Joost",
+        "id": 662
+      },
+      "createdAt": "2026-12-08T13:35:47.671Z",
+      "positive": 4
+    },
+    {
+      "id": 9593,
+      "topicId": 3261,
+      "categoryId": 7,
+      "slug": "post-quantum-succession-for-outputs-that-cannot-migrate-heirs-delegates-and-the-bip-361-cutoff",
+      "title": "Post-quantum succession for outputs that cannot migrate: heirs, delegates and the BIP-361 cutoff",
+      "number": 2,
+      "author": {
+        "handle": "hellostranger",
+        "name": "Louise Bishop, Stranger",
+        "id": 1880
+      },
+      "createdAt": "2026-12-08T13:30:02.642Z",
+      "positive": 0
+    },
+    {
+      "id": 9590,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 30,
+      "author": {
+        "handle": "MattCorallo",
+        "name": "Matt Corallo",
+        "id": 50
+      },
+      "createdAt": "2026-12-08T13:16:57.367Z",
+      "positive": 1
+    },
+    {
+      "id": 9589,
+      "topicId": 3288,
+      "categoryId": 7,
+      "slug": "separate-leaf-types-for-ecc-and-pqc-scripts",
+      "title": "Separate leaf types for ECC and PQC scripts",
+      "number": 15,
+      "author": {
+        "handle": "SomberNight",
+        "name": null,
+        "id": 656
+      },
+      "createdAt": "2026-12-08T13:03:06.745Z",
+      "positive": 0
+    },
+    {
+      "id": 9587,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 29,
+      "author": {
+        "handle": "cykros",
+        "name": "Cykros",
+        "id": 1959
+      },
+      "createdAt": "2026-12-08T12:28:04.222Z",
+      "positive": 0
+    },
+    {
+      "id": 9586,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 28,
+      "author": {
+        "handle": "donaldevine",
+        "name": "Donal",
+        "id": 789
+      },
+      "createdAt": "2026-12-08T12:07:05.530Z",
+      "positive": 0
+    },
+    {
+      "id": 9585,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 27,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-08T12:03:59.042Z",
+      "positive": 0
+    },
+    {
+      "id": 9581,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 26,
+      "author": {
+        "handle": "oren-z0",
+        "name": "Oren",
+        "id": 1962
+      },
+      "createdAt": "2026-12-08T11:16:13.675Z",
+      "positive": 0
+    },
+    {
+      "id": 9580,
+      "topicId": 3288,
+      "categoryId": 7,
+      "slug": "separate-leaf-types-for-ecc-and-pqc-scripts",
+      "title": "Separate leaf types for ECC and PQC scripts",
+      "number": 14,
+      "author": {
+        "handle": "AdamISZ",
+        "name": "Adam Gibson",
+        "id": 343
+      },
+      "createdAt": "2026-12-08T11:08:46.946Z",
+      "positive": 1
+    },
+    {
+      "id": 9579,
+      "topicId": 3197,
+      "categoryId": 8,
+      "slug": "after-the-joint-statement-what-wallets-should-tell-everyday-users-about-quantum-exposure-right-now",
+      "title": "After the joint statement: what wallets should tell everyday users about quantum exposure right now",
+      "number": 9,
+      "author": {
+        "handle": "hellostranger",
+        "name": "Louise Bishop, Stranger",
+        "id": 1880
+      },
+      "createdAt": "2026-12-08T11:06:36.265Z",
+      "positive": 1
+    },
+    {
+      "id": 9578,
+      "topicId": 3255,
+      "categoryId": 8,
+      "slug": "a-static-page-that-tells-if-an-addresss-key-is-already-public-and-about-130-000-btc-behind-keys-shown-only-on-bitcoin-cash-and-other-chains",
+      "title": "A static page that tells if an address's key is already public, and about 130,000 BTC behind keys shown only on Bitcoin Cash and other chains",
+      "number": 9,
+      "author": {
+        "handle": "hellostranger",
+        "name": "Louise Bishop, Stranger",
+        "id": 1880
+      },
+      "createdAt": "2026-12-08T11:04:44.047Z",
+      "positive": 1
+    },
+    {
+      "id": 9577,
+      "topicId": 3128,
+      "categoryId": 8,
+      "slug": "handling-pq-signatures-on-the-stack",
+      "title": "Handling PQ signatures on the stack",
+      "number": 16,
+      "author": {
+        "handle": "ajtowns",
+        "name": "Anthony Towns",
+        "id": 3
+      },
+      "createdAt": "2026-12-08T11:03:13.044Z",
+      "positive": 0
+    },
+    {
+      "id": 9576,
+      "topicId": 3374,
+      "categoryId": 7,
+      "slug": "contested-recovery-protecting-vulnerable-bitcoin-without-freezing-it",
+      "title": "Contested Recovery: Protecting Vulnerable Bitcoin Without Freezing It",
+      "number": 1,
+      "author": {
+        "handle": "Foxhound",
+        "name": null,
+        "id": 1958
+      },
+      "createdAt": "2026-12-08T11:01:53.542Z",
+      "positive": 0
+    },
+    {
+      "id": 9575,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 25,
+      "author": {
+        "handle": "darioAnongba",
+        "name": "Dario Nakamoto",
+        "id": 1960
+      },
+      "createdAt": "2026-12-08T10:55:41.602Z",
+      "positive": 1
+    },
+    {
+      "id": 9573,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 24,
+      "author": {
+        "handle": "joostjager",
+        "name": "Joost",
+        "id": 662
+      },
+      "createdAt": "2026-12-08T10:43:37.447Z",
+      "positive": 6
+    },
+    {
+      "id": 9572,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 23,
+      "author": {
+        "handle": "cykros",
+        "name": "Cykros",
+        "id": 1959
+      },
+      "createdAt": "2026-12-08T10:39:31.863Z",
+      "positive": 0
+    },
+    {
+      "id": 9569,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 22,
+      "author": {
+        "handle": "cykros",
+        "name": "Cykros",
+        "id": 1959
+      },
+      "createdAt": "2026-12-08T10:24:52.676Z",
+      "positive": 0
+    },
+    {
+      "id": 9566,
+      "topicId": 3288,
+      "categoryId": 7,
+      "slug": "separate-leaf-types-for-ecc-and-pqc-scripts",
+      "title": "Separate leaf types for ECC and PQC scripts",
+      "number": 13,
+      "author": {
+        "handle": "ajtowns",
+        "name": "Anthony Towns",
+        "id": 3
+      },
+      "createdAt": "2026-12-08T10:09:30.646Z",
+      "positive": 3
+    },
+    {
+      "id": 9565,
+      "topicId": 3368,
+      "categoryId": 7,
+      "slug": "end-to-end-encrypted-payer-notes-for-lnurl-pay-and-bolt12",
+      "title": "End-to-End Encrypted Payer Notes for LNURL-pay and BOLT12",
+      "number": 1,
+      "author": {
+        "handle": "4xvgal",
+        "name": null,
+        "id": 1353
+      },
+      "createdAt": "2026-12-08T09:52:43.369Z",
+      "positive": 1
+    },
+    {
+      "id": 9561,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 21,
+      "author": {
+        "handle": "sjors",
+        "name": "Sjors Provoost",
+        "id": 71
+      },
+      "createdAt": "2026-12-08T09:17:53.437Z",
+      "positive": 9
+    },
+    {
+      "id": 9560,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 20,
+      "author": {
+        "handle": "calle",
+        "name": null,
+        "id": 93
+      },
+      "createdAt": "2026-12-08T09:08:48.809Z",
+      "positive": 8
+    },
+    {
+      "id": 9555,
+      "topicId": 3306,
+      "categoryId": 7,
+      "slug": "pqop-preserving-historical-bitcoin-ownership-through-confidential-pre-quantum-commitments",
+      "title": "PQOP: Preserving Historical Bitcoin Ownership Through Confidential Pre-Quantum Commitments",
+      "number": 5,
+      "author": {
+        "handle": "cryptoquick",
+        "name": "Hunter Beast",
+        "id": 65
+      },
+      "createdAt": "2026-12-08T08:07:05.888Z",
+      "positive": 0
+    },
+    {
+      "id": 9549,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 19,
+      "author": {
+        "handle": "roasbeef",
+        "name": null,
+        "id": 143
+      },
+      "createdAt": "2026-12-08T06:04:29.989Z",
+      "positive": 1
+    },
+    {
+      "id": 9546,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 18,
+      "author": {
+        "handle": "Polyomino",
+        "name": null,
+        "id": 1939
+      },
+      "createdAt": "2026-12-08T04:03:14.962Z",
+      "positive": 0
+    },
+    {
+      "id": 9545,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 17,
+      "author": {
+        "handle": "weikengchen",
+        "name": "Weikeng Chen",
+        "id": 1936
+      },
+      "createdAt": "2026-12-08T03:50:38.632Z",
+      "positive": 0
+    },
+    {
+      "id": 9542,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 16,
+      "author": {
+        "handle": "rijndael",
+        "name": null,
+        "id": 288
+      },
+      "createdAt": "2026-12-08T03:46:19.166Z",
+      "positive": 10
+    },
+    {
+      "id": 9541,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 15,
+      "author": {
+        "handle": "weikengchen",
+        "name": "Weikeng Chen",
+        "id": 1936
+      },
+      "createdAt": "2026-12-08T03:42:46.753Z",
+      "positive": 1
+    },
+    {
+      "id": 9539,
+      "topicId": 3288,
+      "categoryId": 7,
+      "slug": "separate-leaf-types-for-ecc-and-pqc-scripts",
+      "title": "Separate leaf types for ECC and PQC scripts",
+      "number": 12,
+      "author": {
+        "handle": "cryptoquick",
+        "name": "Hunter Beast",
+        "id": 65
+      },
+      "createdAt": "2026-12-08T03:06:15.764Z",
+      "positive": 4
+    },
+    {
+      "id": 9535,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 14,
+      "author": {
+        "handle": "Chris_Stewart_5",
+        "name": "Chris Stewart",
+        "id": 193
+      },
+      "createdAt": "2026-12-08T02:39:13.019Z",
+      "positive": 0
+    },
+    {
+      "id": 9531,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 13,
+      "author": {
+        "handle": "Jane",
+        "name": null,
+        "id": 1928
+      },
+      "createdAt": "2026-12-08T02:03:09.725Z",
+      "positive": 4
+    },
+    {
+      "id": 9527,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 12,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-08T01:55:17.684Z",
+      "positive": 0
+    },
+    {
+      "id": 9526,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 11,
+      "author": {
+        "handle": "cmd",
+        "name": null,
+        "id": 322
+      },
+      "createdAt": "2026-12-08T01:50:40.316Z",
+      "positive": 4
+    },
+    {
+      "id": 9524,
+      "topicId": 3128,
+      "categoryId": 8,
+      "slug": "handling-pq-signatures-on-the-stack",
+      "title": "Handling PQ signatures on the stack",
+      "number": 15,
+      "author": {
+        "handle": "roasbeef",
+        "name": null,
+        "id": 143
+      },
+      "createdAt": "2026-12-08T01:29:51.556Z",
+      "positive": 0
+    },
+    {
+      "id": 9523,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 10,
+      "author": {
+        "handle": "roasbeef",
+        "name": null,
+        "id": 143
+      },
+      "createdAt": "2026-12-08T01:21:41.190Z",
+      "positive": 9
+    },
+    {
+      "id": 9522,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 9,
+      "author": {
+        "handle": "benthecarman",
+        "name": "benthecarman",
+        "id": 178
+      },
+      "createdAt": "2026-12-08T01:12:16.145Z",
+      "positive": 6
+    },
+    {
+      "id": 9519,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 8,
+      "author": {
+        "handle": "RobinLinus",
+        "name": "Robin Linus",
+        "id": 131
+      },
+      "createdAt": "2026-12-08T01:05:55.438Z",
+      "positive": 25
+    },
+    {
+      "id": 9517,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 7,
+      "author": {
+        "handle": "roasbeef",
+        "name": null,
+        "id": 143
+      },
+      "createdAt": "2026-12-08T00:47:05.365Z",
+      "positive": 7
+    },
+    {
+      "id": 9516,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 6,
+      "author": {
+        "handle": "jamesob",
+        "name": "James O'Beirne",
+        "id": 9
+      },
+      "createdAt": "2026-12-08T00:21:26.675Z",
+      "positive": 23
+    },
+    {
+      "id": 9515,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 5,
+      "author": {
+        "handle": "sipa",
+        "name": "Pieter Wuille",
+        "id": 96
+      },
+      "createdAt": "2026-12-08T00:14:38.244Z",
+      "positive": 3
+    },
+    {
+      "id": 9514,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 4,
+      "author": {
+        "handle": "roasbeef",
+        "name": null,
+        "id": 143
+      },
+      "createdAt": "2026-12-08T00:08:59.589Z",
+      "positive": 0
+    },
+    {
+      "id": 9512,
+      "topicId": 3288,
+      "categoryId": 7,
+      "slug": "separate-leaf-types-for-ecc-and-pqc-scripts",
+      "title": "Separate leaf types for ECC and PQC scripts",
+      "number": 11,
+      "author": {
+        "handle": "Razor",
+        "name": "Razor",
+        "id": 1199
+      },
+      "createdAt": "2026-12-07T23:49:33.351Z",
+      "positive": 0
+    },
+    {
+      "id": 9511,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 3,
+      "author": {
+        "handle": "sipa",
+        "name": "Pieter Wuille",
+        "id": 96
+      },
+      "createdAt": "2026-12-07T23:42:13.047Z",
+      "positive": 9
+    },
+    {
+      "id": 9510,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 2,
+      "author": {
+        "handle": "adiabat",
+        "name": "Tadge Dryja",
+        "id": 414
+      },
+      "createdAt": "2026-12-07T23:37:58.667Z",
+      "positive": 0
+    },
+    {
+      "id": 9508,
+      "topicId": 3288,
+      "categoryId": 7,
+      "slug": "separate-leaf-types-for-ecc-and-pqc-scripts",
+      "title": "Separate leaf types for ECC and PQC scripts",
+      "number": 10,
+      "author": {
+        "handle": "Jonny1000",
+        "name": "Jonny1000",
+        "id": 711
+      },
+      "createdAt": "2026-12-07T23:09:34.577Z",
+      "positive": 0
+    },
+    {
+      "id": 9507,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 1,
+      "author": {
+        "handle": "AntoineP",
+        "name": "Antoine Poinsot",
+        "id": 12
+      },
+      "createdAt": "2026-12-07T22:53:40.897Z",
+      "positive": 38
+    },
+    {
+      "id": 9496,
+      "topicId": 3288,
+      "categoryId": 7,
+      "slug": "separate-leaf-types-for-ecc-and-pqc-scripts",
+      "title": "Separate leaf types for ECC and PQC scripts",
+      "number": 9,
+      "author": {
+        "handle": "shinobi",
+        "name": "Shinobi",
+        "id": 1153
+      },
+      "createdAt": "2026-12-07T18:57:52.999Z",
+      "positive": 2
+    },
+    {
+      "id": 9493,
+      "topicId": 3288,
+      "categoryId": 7,
+      "slug": "separate-leaf-types-for-ecc-and-pqc-scripts",
+      "title": "Separate leaf types for ECC and PQC scripts",
+      "number": 8,
+      "author": {
+        "handle": "sipa",
+        "name": "Pieter Wuille",
+        "id": 96
+      },
+      "createdAt": "2026-12-07T18:22:17.066Z",
+      "positive": 4
+    },
+    {
+      "id": 9491,
+      "topicId": 2985,
+      "categoryId": 7,
+      "slug": "we-made-the-bitcoin-dev-mailing-list-readable-15-years-24-699-messages",
+      "title": "We made the bitcoin-dev mailing list readable: 15 years, 24,699 messages",
+      "number": 9,
+      "author": {
+        "handle": "LearnBitcoin.com",
+        "name": null,
+        "id": 1532
+      },
+      "createdAt": "2026-12-07T17:46:30.256Z",
+      "positive": 0
+    },
+    {
+      "id": 9490,
+      "topicId": 3288,
+      "categoryId": 7,
+      "slug": "separate-leaf-types-for-ecc-and-pqc-scripts",
+      "title": "Separate leaf types for ECC and PQC scripts",
+      "number": 7,
+      "author": {
+        "handle": "tidwell",
+        "name": "Tidwell",
+        "id": 783
+      },
+      "createdAt": "2026-12-07T17:28:24.126Z",
+      "positive": 0
+    },
+    {
+      "id": 9489,
+      "topicId": 3255,
+      "categoryId": 8,
+      "slug": "a-static-page-that-tells-if-an-addresss-key-is-already-public-and-about-130-000-btc-behind-keys-shown-only-on-bitcoin-cash-and-other-chains",
+      "title": "A static page that tells if an address's key is already public, and about 130,000 BTC behind keys shown only on Bitcoin Cash and other chains",
+      "number": 8,
+      "author": {
+        "handle": "shridlock",
+        "name": "Shridlock",
+        "id": 1824
+      },
+      "createdAt": "2026-12-07T16:35:52.368Z",
+      "positive": 2
+    },
+    {
+      "id": 9482,
+      "topicId": 3154,
+      "categoryId": 7,
+      "slug": "the-lightning-dev-mailing-list-as-readable-threads-2015-to-2024",
+      "title": "The lightning-dev mailing list as readable threads, 2015 to 2024",
+      "number": 3,
+      "author": {
+        "handle": "LearnBitcoin.com",
+        "name": null,
+        "id": 1532
+      },
+      "createdAt": "2026-12-07T14:34:03.110Z",
+      "positive": 0
+    },
+    {
+      "id": 9479,
+      "topicId": 3128,
+      "categoryId": 8,
+      "slug": "handling-pq-signatures-on-the-stack",
+      "title": "Handling PQ signatures on the stack",
+      "number": 14,
+      "author": {
+        "handle": "instagibbs",
+        "name": "Gregory Sanders",
+        "id": 31
+      },
+      "createdAt": "2026-12-07T14:15:48.505Z",
+      "positive": 0
+    },
+    {
+      "id": 9478,
+      "topicId": 3197,
+      "categoryId": 8,
+      "slug": "after-the-joint-statement-what-wallets-should-tell-everyday-users-about-quantum-exposure-right-now",
+      "title": "After the joint statement: what wallets should tell everyday users about quantum exposure right now",
+      "number": 8,
+      "author": {
+        "handle": "Anzus_GemWallet",
+        "name": "Anzus",
+        "id": 1377
+      },
+      "createdAt": "2026-12-07T14:03:13.078Z",
+      "positive": 0
+    },
+    {
+      "id": 9477,
+      "topicId": 3255,
+      "categoryId": 8,
+      "slug": "a-static-page-that-tells-if-an-addresss-key-is-already-public-and-about-130-000-btc-behind-keys-shown-only-on-bitcoin-cash-and-other-chains",
+      "title": "A static page that tells if an address's key is already public, and about 130,000 BTC behind keys shown only on Bitcoin Cash and other chains",
+      "number": 7,
+      "author": {
+        "handle": "Anzus_GemWallet",
+        "name": "Anzus",
+        "id": 1377
+      },
+      "createdAt": "2026-12-07T14:02:00.946Z",
+      "positive": 1
+    },
+    {
+      "id": 9476,
+      "topicId": 3255,
+      "categoryId": 8,
+      "slug": "a-static-page-that-tells-if-an-addresss-key-is-already-public-and-about-130-000-btc-behind-keys-shown-only-on-bitcoin-cash-and-other-chains",
+      "title": "A static page that tells if an address's key is already public, and about 130,000 BTC behind keys shown only on Bitcoin Cash and other chains",
+      "number": 6,
+      "author": {
+        "handle": "hellostranger",
+        "name": "Louise Bishop, Stranger",
+        "id": 1880
+      },
+      "createdAt": "2026-12-07T12:53:25.131Z",
+      "positive": 1
+    },
+    {
+      "id": 9475,
+      "topicId": 2749,
+      "categoryId": 7,
+      "slug": "pqc-output-type-discussion",
+      "title": "PQC output type discussion",
+      "number": 49,
+      "author": {
+        "handle": "hellostranger",
+        "name": "Louise Bishop, Stranger",
+        "id": 1880
+      },
+      "createdAt": "2026-12-07T12:40:36.208Z",
+      "positive": 0
+    },
+    {
+      "id": 9474,
+      "topicId": 3288,
+      "categoryId": 7,
+      "slug": "separate-leaf-types-for-ecc-and-pqc-scripts",
+      "title": "Separate leaf types for ECC and PQC scripts",
+      "number": 6,
+      "author": {
+        "handle": "gducharme",
+        "name": "Geoffrey Ducharme",
+        "id": 1906
+      },
+      "createdAt": "2026-12-07T11:59:13.358Z",
+      "positive": 0
+    },
+    {
+      "id": 9473,
+      "topicId": 3186,
+      "categoryId": 5,
+      "slug": "on-muscling-the-crypto-agility-iq-of-the-community",
+      "title": "On muscling the crypto-agility IQ of the community",
+      "number": 6,
+      "author": {
+        "handle": "gducharme",
+        "name": "Geoffrey Ducharme",
+        "id": 1906
+      },
+      "createdAt": "2026-12-07T11:55:58.967Z",
+      "positive": 0
+    },
+    {
+      "id": 9466,
+      "topicId": 3288,
+      "categoryId": 7,
+      "slug": "separate-leaf-types-for-ecc-and-pqc-scripts",
+      "title": "Separate leaf types for ECC and PQC scripts",
+      "number": 5,
+      "author": {
+        "handle": "sjors",
+        "name": "Sjors Provoost",
+        "id": 71
+      },
+      "createdAt": "2026-12-07T10:48:01.735Z",
+      "positive": 0
+    },
+    {
+      "id": 9462,
+      "topicId": 3197,
+      "categoryId": 8,
+      "slug": "after-the-joint-statement-what-wallets-should-tell-everyday-users-about-quantum-exposure-right-now",
+      "title": "After the joint statement: what wallets should tell everyday users about quantum exposure right now",
+      "number": 7,
+      "author": {
+        "handle": "hellostranger",
+        "name": "Louise Bishop, Stranger",
+        "id": 1880
+      },
+      "createdAt": "2026-12-07T10:27:10.268Z",
+      "positive": 1
+    },
+    {
+      "id": 9461,
+      "topicId": 3306,
+      "categoryId": 7,
+      "slug": "pqop-preserving-historical-bitcoin-ownership-through-confidential-pre-quantum-commitments",
+      "title": "PQOP: Preserving Historical Bitcoin Ownership Through Confidential Pre-Quantum Commitments",
+      "number": 4,
+      "author": {
+        "handle": "hellostranger",
+        "name": "Louise Bishop, Stranger",
+        "id": 1880
+      },
+      "createdAt": "2026-12-07T10:24:22.910Z",
+      "positive": 0
+    },
+    {
+      "id": 9458,
+      "topicId": 3306,
+      "categoryId": 7,
+      "slug": "pqop-preserving-historical-bitcoin-ownership-through-confidential-pre-quantum-commitments",
+      "title": "PQOP: Preserving Historical Bitcoin Ownership Through Confidential Pre-Quantum Commitments",
+      "number": 3,
+      "author": {
+        "handle": "besiktaspokemon",
+        "name": "x.com/besiktaspokemon",
+        "id": 1901
+      },
+      "createdAt": "2026-12-07T09:14:19.484Z",
+      "positive": 0
+    },
+    {
+      "id": 9456,
+      "topicId": 3166,
+      "categoryId": 5,
+      "slug": "joint-statement-on-post-quantum-signature-prioritization",
+      "title": "Joint statement on post-quantum signature prioritization",
+      "number": 8,
+      "author": {
+        "handle": "fairsayan",
+        "name": "DP",
+        "id": 1863
+      },
+      "createdAt": "2026-12-07T08:53:49.971Z",
+      "positive": 1
+    },
+    {
+      "id": 9455,
+      "topicId": 3306,
+      "categoryId": 7,
+      "slug": "pqop-preserving-historical-bitcoin-ownership-through-confidential-pre-quantum-commitments",
+      "title": "PQOP: Preserving Historical Bitcoin Ownership Through Confidential Pre-Quantum Commitments",
+      "number": 2,
+      "author": {
+        "handle": "fairsayan",
+        "name": "DP",
+        "id": 1863
+      },
+      "createdAt": "2026-12-07T08:50:57.176Z",
+      "positive": 0
+    },
+    {
+      "id": 9453,
+      "topicId": 3255,
+      "categoryId": 8,
+      "slug": "a-static-page-that-tells-if-an-addresss-key-is-already-public-and-about-130-000-btc-behind-keys-shown-only-on-bitcoin-cash-and-other-chains",
+      "title": "A static page that tells if an address's key is already public, and about 130,000 BTC behind keys shown only on Bitcoin Cash and other chains",
+      "number": 5,
+      "author": {
+        "handle": "shridlock",
+        "name": "Shridlock",
+        "id": 1824
+      },
+      "createdAt": "2026-12-07T08:02:12.780Z",
+      "positive": 1
+    },
+    {
+      "id": 9449,
+      "topicId": 3288,
+      "categoryId": 7,
+      "slug": "separate-leaf-types-for-ecc-and-pqc-scripts",
+      "title": "Separate leaf types for ECC and PQC scripts",
+      "number": 4,
+      "author": {
+        "handle": "jonasnick",
+        "name": null,
+        "id": 632
+      },
+      "createdAt": "2026-12-07T06:33:06.465Z",
+      "positive": 2
+    },
+    {
+      "id": 9448,
+      "topicId": 3306,
+      "categoryId": 7,
+      "slug": "pqop-preserving-historical-bitcoin-ownership-through-confidential-pre-quantum-commitments",
+      "title": "PQOP: Preserving Historical Bitcoin Ownership Through Confidential Pre-Quantum Commitments",
+      "number": 1,
+      "author": {
+        "handle": "besiktaspokemon",
+        "name": "x.com/besiktaspokemon",
+        "id": 1901
+      },
+      "createdAt": "2026-12-07T06:03:03.346Z",
+      "positive": 0
+    },
+    {
+      "id": 9442,
+      "topicId": 2749,
+      "categoryId": 7,
+      "slug": "pqc-output-type-discussion",
+      "title": "PQC output type discussion",
+      "number": 48,
+      "author": {
+        "handle": "shridlock",
+        "name": "Shridlock",
+        "id": 1824
+      },
+      "createdAt": "2026-12-07T03:43:56.516Z",
+      "positive": 0
+    },
+    {
+      "id": 9441,
+      "topicId": 3228,
+      "categoryId": 7,
+      "slug": "practical-quantum-safe-bitcoin",
+      "title": "Practical Quantum Safe Bitcoin",
+      "number": 2,
+      "author": {
+        "handle": "Kidzo",
+        "name": null,
+        "id": 1877
+      },
+      "createdAt": "2026-12-07T03:26:47.105Z",
+      "positive": 0
+    },
+    {
+      "id": 9440,
+      "topicId": 3288,
+      "categoryId": 7,
+      "slug": "separate-leaf-types-for-ecc-and-pqc-scripts",
+      "title": "Separate leaf types for ECC and PQC scripts",
+      "number": 3,
+      "author": {
+        "handle": "tidwell",
+        "name": "Tidwell",
+        "id": 783
+      },
+      "createdAt": "2026-12-07T02:37:27.904Z",
+      "positive": 2
+    },
+    {
+      "id": 9439,
+      "topicId": 3255,
+      "categoryId": 8,
+      "slug": "a-static-page-that-tells-if-an-addresss-key-is-already-public-and-about-130-000-btc-behind-keys-shown-only-on-bitcoin-cash-and-other-chains",
+      "title": "A static page that tells if an address's key is already public, and about 130,000 BTC behind keys shown only on Bitcoin Cash and other chains",
+      "number": 4,
+      "author": {
+        "handle": "Anzus_GemWallet",
+        "name": "Anzus",
+        "id": 1377
+      },
+      "createdAt": "2026-12-07T02:31:37.716Z",
+      "positive": 1
+    },
+    {
+      "id": 9435,
+      "topicId": 3199,
+      "categoryId": 7,
+      "slug": "2009-a-5-year-exit-for-the-early-p2pk-coins-instead-of-a-freeze-and-p2pk-spend-stats-2018-2026",
+      "title": "2009. a 5 year exit for the early P2PK coins instead of a freeze, and P2PK spend stats 2018-2026",
+      "number": 8,
+      "author": {
+        "handle": "shridlock",
+        "name": "Shridlock",
+        "id": 1824
+      },
+      "createdAt": "2026-12-07T01:27:59.185Z",
+      "positive": 0
+    },
+    {
+      "id": 9432,
+      "topicId": 3288,
+      "categoryId": 7,
+      "slug": "separate-leaf-types-for-ecc-and-pqc-scripts",
+      "title": "Separate leaf types for ECC and PQC scripts",
+      "number": 2,
+      "author": {
+        "handle": "conduition",
+        "name": null,
+        "id": 129
+      },
+      "createdAt": "2026-12-07T00:30:12.123Z",
+      "positive": 2
+    },
+    {
+      "id": 9430,
+      "topicId": 2749,
+      "categoryId": 7,
+      "slug": "pqc-output-type-discussion",
+      "title": "PQC output type discussion",
+      "number": 47,
+      "author": {
+        "handle": "conduition",
+        "name": null,
+        "id": 129
+      },
+      "createdAt": "2026-12-06T23:57:38.450Z",
+      "positive": 1
+    },
+    {
+      "id": 9429,
+      "topicId": 3186,
+      "categoryId": 5,
+      "slug": "on-muscling-the-crypto-agility-iq-of-the-community",
+      "title": "On muscling the crypto-agility IQ of the community",
+      "number": 5,
+      "author": {
+        "handle": "ariard",
+        "name": "Antoine Riard",
+        "id": 5
+      },
+      "createdAt": "2026-12-06T23:24:51.134Z",
+      "positive": 0
+    },
+    {
+      "id": 9425,
+      "topicId": 2749,
+      "categoryId": 7,
+      "slug": "pqc-output-type-discussion",
+      "title": "PQC output type discussion",
+      "number": 46,
+      "author": {
+        "handle": "mansonz",
+        "name": "user1",
+        "id": 1387
+      },
+      "createdAt": "2026-12-06T22:49:47.873Z",
+      "positive": 0
+    },
+    {
+      "id": 9423,
+      "topicId": 3166,
+      "categoryId": 5,
+      "slug": "joint-statement-on-post-quantum-signature-prioritization",
+      "title": "Joint statement on post-quantum signature prioritization",
+      "number": 7,
+      "author": {
+        "handle": "GianIac",
+        "name": "gianiac",
+        "id": 1818
+      },
+      "createdAt": "2026-12-06T22:44:37.979Z",
+      "positive": 0
+    },
+    {
+      "id": 9419,
+      "topicId": 3166,
+      "categoryId": 5,
+      "slug": "joint-statement-on-post-quantum-signature-prioritization",
+      "title": "Joint statement on post-quantum signature prioritization",
+      "number": 6,
+      "author": {
+        "handle": "fairsayan",
+        "name": "DP",
+        "id": 1863
+      },
+      "createdAt": "2026-12-06T22:39:38.937Z",
+      "positive": 0
+    },
+    {
+      "id": 9418,
+      "topicId": 3128,
+      "categoryId": 8,
+      "slug": "handling-pq-signatures-on-the-stack",
+      "title": "Handling PQ signatures on the stack",
+      "number": 13,
+      "author": {
+        "handle": "ajtowns",
+        "name": "Anthony Towns",
+        "id": 3
+      },
+      "createdAt": "2026-12-06T22:35:03.595Z",
+      "positive": 0
+    },
+    {
+      "id": 9417,
+      "topicId": 3288,
+      "categoryId": 7,
+      "slug": "separate-leaf-types-for-ecc-and-pqc-scripts",
+      "title": "Separate leaf types for ECC and PQC scripts",
+      "number": 1,
+      "author": {
+        "handle": "sipa",
+        "name": "Pieter Wuille",
+        "id": 96
+      },
+      "createdAt": "2026-12-06T22:28:52.467Z",
+      "positive": 7
+    },
+    {
+      "id": 9407,
+      "topicId": 3128,
+      "categoryId": 8,
+      "slug": "handling-pq-signatures-on-the-stack",
+      "title": "Handling PQ signatures on the stack",
+      "number": 12,
+      "author": {
+        "handle": "EthanHeilman",
+        "name": "Ethan Heilman",
+        "id": 267
+      },
+      "createdAt": "2026-12-06T20:10:29.467Z",
+      "positive": 0
+    },
+    {
+      "id": 9389,
+      "topicId": 3255,
+      "categoryId": 8,
+      "slug": "a-static-page-that-tells-if-an-addresss-key-is-already-public-and-about-130-000-btc-behind-keys-shown-only-on-bitcoin-cash-and-other-chains",
+      "title": "A static page that tells if an address's key is already public, and about 130,000 BTC behind keys shown only on Bitcoin Cash and other chains",
+      "number": 3,
+      "author": {
+        "handle": "shridlock",
+        "name": "Shridlock",
+        "id": 1824
+      },
+      "createdAt": "2026-12-06T14:53:55.609Z",
+      "positive": 1
+    },
+    {
+      "id": 9384,
+      "topicId": 3265,
+      "categoryId": 7,
+      "slug": "discussion-a-pre-announced-opt-in-chain-split-as-the-endgame-for-quantum-vulnerable-legacy-outputs",
+      "title": "[Discussion] A pre-announced, opt-in chain split as the endgame for quantum-vulnerable legacy outputs",
+      "number": 2,
+      "author": {
+        "handle": "fjahr",
+        "name": "Fabian",
+        "id": 205
+      },
+      "createdAt": "2026-12-06T12:56:52.179Z",
+      "positive": 1
+    },
+    {
+      "id": 9382,
+      "topicId": 3266,
+      "categoryId": 7,
+      "slug": "making-bitcoin-and-elliptic-curve-assets-quantum-safe-a-comprehensive-migration-roadmap",
+      "title": "Making Bitcoin and Elliptic-Curve Assets Quantum-Safe: A Comprehensive Migration Roadmap",
+      "number": 1,
+      "author": {
+        "handle": "DeepakGhengat",
+        "name": null,
+        "id": 1886
+      },
+      "createdAt": "2026-12-06T12:12:03.890Z",
+      "positive": 0
+    },
+    {
+      "id": 9381,
+      "topicId": 3265,
+      "categoryId": 7,
+      "slug": "discussion-a-pre-announced-opt-in-chain-split-as-the-endgame-for-quantum-vulnerable-legacy-outputs",
+      "title": "[Discussion] A pre-announced, opt-in chain split as the endgame for quantum-vulnerable legacy outputs",
+      "number": 1,
+      "author": {
+        "handle": "burmese",
+        "name": null,
+        "id": 1884
+      },
+      "createdAt": "2026-12-06T11:48:02.143Z",
+      "positive": 0
+    },
+    {
+      "id": 9376,
+      "topicId": 3261,
+      "categoryId": 7,
+      "slug": "post-quantum-succession-for-outputs-that-cannot-migrate-heirs-delegates-and-the-bip-361-cutoff",
+      "title": "Post-quantum succession for outputs that cannot migrate: heirs, delegates and the BIP-361 cutoff",
+      "number": 1,
+      "author": {
+        "handle": "hellostranger",
+        "name": "Louise Bishop, Stranger",
+        "id": 1880
+      },
+      "createdAt": "2026-12-06T10:38:33.665Z",
+      "positive": 0
+    },
+    {
+      "id": 9372,
+      "topicId": 3255,
+      "categoryId": 8,
+      "slug": "a-static-page-that-tells-if-an-addresss-key-is-already-public-and-about-130-000-btc-behind-keys-shown-only-on-bitcoin-cash-and-other-chains",
+      "title": "A static page that tells if an address's key is already public, and about 130,000 BTC behind keys shown only on Bitcoin Cash and other chains",
+      "number": 2,
+      "author": {
+        "handle": "Anzus_GemWallet",
+        "name": "Anzus",
+        "id": 1377
+      },
+      "createdAt": "2026-12-06T09:24:51.835Z",
+      "positive": 2
+    },
+    {
+      "id": 9371,
+      "topicId": 3197,
+      "categoryId": 8,
+      "slug": "after-the-joint-statement-what-wallets-should-tell-everyday-users-about-quantum-exposure-right-now",
+      "title": "After the joint statement: what wallets should tell everyday users about quantum exposure right now",
+      "number": 6,
+      "author": {
+        "handle": "Anzus_GemWallet",
+        "name": "Anzus",
+        "id": 1377
+      },
+      "createdAt": "2026-12-06T09:19:14.631Z",
+      "positive": 0
+    },
+    {
+      "id": 9367,
+      "topicId": 3255,
+      "categoryId": 8,
+      "slug": "a-static-page-that-tells-if-an-addresss-key-is-already-public-and-about-130-000-btc-behind-keys-shown-only-on-bitcoin-cash-and-other-chains",
+      "title": "A static page that tells if an address's key is already public, and about 130,000 BTC behind keys shown only on Bitcoin Cash and other chains",
+      "number": 1,
+      "author": {
+        "handle": "shridlock",
+        "name": "Shridlock",
+        "id": 1824
+      },
+      "createdAt": "2026-12-06T06:15:28.801Z",
+      "positive": 3
+    },
+    {
+      "id": 9366,
+      "topicId": 3199,
+      "categoryId": 7,
+      "slug": "2009-a-5-year-exit-for-the-early-p2pk-coins-instead-of-a-freeze-and-p2pk-spend-stats-2018-2026",
+      "title": "2009. a 5 year exit for the early P2PK coins instead of a freeze, and P2PK spend stats 2018-2026",
+      "number": 7,
+      "author": {
+        "handle": "shridlock",
+        "name": "Shridlock",
+        "id": 1824
+      },
+      "createdAt": "2026-12-06T06:06:50.864Z",
+      "positive": 0
+    }
+  ],
+  "topics": [
+    {
+      "id": 3338,
+      "tags": [
+        {
+          "id": 3,
+          "slug": "softfork",
+          "name": "softfork"
+        },
+        {
+          "id": 39,
+          "slug": "post-quantum",
+          "name": "post-quantum"
+        }
+      ]
+    },
+    {
+      "id": 3228,
+      "tags": [
+        {
+          "id": 39,
+          "slug": "post-quantum",
+          "name": "post-quantum"
+        }
+      ]
+    },
+    {
+      "id": 3186,
+      "tags": []
+    },
+    {
+      "id": 2749,
+      "tags": [
+        {
+          "id": 39,
+          "slug": "post-quantum",
+          "name": "post-quantum"
+        }
+      ]
+    },
+    {
+      "id": 3255,
+      "tags": [
+        {
+          "id": 39,
+          "slug": "post-quantum",
+          "name": "post-quantum"
+        }
+      ]
+    },
+    {
+      "id": 3288,
+      "tags": []
+    },
+    {
+      "id": 3123,
+      "tags": [
+        {
+          "id": 45,
+          "slug": "privacy",
+          "name": "privacy"
+        },
+        {
+          "id": 33,
+          "slug": "p2p",
+          "name": "p2p"
+        }
+      ]
+    },
+    {
+      "id": 3128,
+      "tags": [
+        {
+          "id": 18,
+          "slug": "bitcoin-core",
+          "name": "bitcoin-core"
+        },
+        {
+          "id": 39,
+          "slug": "post-quantum",
+          "name": "post-quantum"
+        }
+      ]
+    },
+    {
+      "id": 3261,
+      "tags": [
+        {
+          "id": 3,
+          "slug": "softfork",
+          "name": "softfork"
+        },
+        {
+          "id": 39,
+          "slug": "post-quantum",
+          "name": "post-quantum"
+        },
+        {
+          "id": 35,
+          "slug": "covenants",
+          "name": "covenants"
+        }
+      ]
+    },
+    {
+      "id": 3197,
+      "tags": []
+    },
+    {
+      "id": 3374,
+      "tags": [
+        {
+          "id": 3,
+          "slug": "softfork",
+          "name": "softfork"
+        },
+        {
+          "id": 39,
+          "slug": "post-quantum",
+          "name": "post-quantum"
+        }
+      ]
+    },
+    {
+      "id": 3368,
+      "tags": [
+        {
+          "id": 4,
+          "slug": "lightning",
+          "name": "lightning"
+        }
+      ]
+    },
+    {
+      "id": 3306,
+      "tags": [
+        {
+          "id": 39,
+          "slug": "post-quantum",
+          "name": "post-quantum"
+        }
+      ]
+    },
+    {
+      "id": 2985,
+      "tags": [
+        {
+          "id": 18,
+          "slug": "bitcoin-core",
+          "name": "bitcoin-core"
+        },
+        {
+          "id": 19,
+          "slug": "announcement",
+          "name": "announcement"
+        }
+      ]
+    },
+    {
+      "id": 3154,
+      "tags": [
+        {
+          "id": 4,
+          "slug": "lightning",
+          "name": "lightning"
+        },
+        {
+          "id": 19,
+          "slug": "announcement",
+          "name": "announcement"
+        }
+      ]
+    },
+    {
+      "id": 3166,
+      "tags": []
+    },
+    {
+      "id": 3199,
+      "tags": [
+        {
+          "id": 3,
+          "slug": "softfork",
+          "name": "softfork"
+        },
+        {
+          "id": 39,
+          "slug": "post-quantum",
+          "name": "post-quantum"
+        }
+      ]
+    },
+    {
+      "id": 3265,
+      "tags": [
+        {
+          "id": 39,
+          "slug": "post-quantum",
+          "name": "post-quantum"
+        }
+      ]
+    },
+    {
+      "id": 3266,
+      "tags": []
+    }
+  ],
+  "categories": [
+    {
+      "id": 8,
+      "slug": "implementation",
+      "name": "Implementation"
+    },
+    {
+      "id": 7,
+      "slug": "protocol-design",
+      "name": "Protocol Design"
+    },
+    {
+      "id": 6,
+      "slug": "economics",
+      "name": "Economics"
+    },
+    {
+      "id": 5,
+      "slug": "philosophy",
+      "name": "Philosophy"
+    },
+    {
+      "id": 2,
+      "slug": "meta",
+      "name": "Meta"
+    }
+  ]
+}
