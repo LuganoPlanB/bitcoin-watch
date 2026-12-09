@@ -21,6 +21,7 @@ export async function syntheticFetch({ failures = {}, edited = false } = {}) {
     'https://delvingbitcoin.org/t/3338.json': first,
     'https://delvingbitcoin.org/t/2419.json': JSON.stringify(second),
     'https://delvingbitcoin.org/t/3099.json': JSON.stringify(recovery),
+    'https://api.github.com/repos/fireblocks-labs/pqb/commits?per_page=30&page=1': await fixture('github-commits.json'),
     [`${candidate}raw`]: (await fixture('mail.eml')).replace('proposal@example.org', 'd7e18968-01c8-4005-bcb4-4c770e9f7f55n@googlegroups.com'),
   };
   const calls = [];
