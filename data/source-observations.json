@@ -1,14 +1,14 @@
 {
   "version": 1,
   "provenance": "live",
-  "checkedAt": "2026-12-09T17:33:05.892Z",
+  "checkedAt": "2026-12-09T17:36:24.151Z",
   "records": [
     {
       "topicId": "post-quantum-security",
       "entryId": "cryptography-upgrade",
       "importer": "discourse",
       "primaryUrl": "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338",
-      "checkedAt": "2026-12-09T17:33:05.892Z",
+      "checkedAt": "2026-12-09T17:36:24.151Z",
       "upstreamId": "discourse:delvingbitcoin.org:topic:3338",
       "events": [
         {
@@ -1109,38 +1109,37 @@
             "handle": "zipadoodlez",
             "name": "Khaled J"
           }
+        },
+        {
+          "id": "discourse:delvingbitcoin.org:post:9757:created",
+          "upstreamId": "discourse:delvingbitcoin.org:post:9757",
+          "kind": "post-created",
+          "eventTime": "2026-12-09T17:33:56.747Z",
+          "primaryUrl": "https://delvingbitcoin.org/t/3338/103",
+          "summary": "Post 103 published",
+          "actor": {
+            "handle": "Danblitz",
+            "name": null
+          }
+        },
+        {
+          "id": "discourse:delvingbitcoin.org:post:9758:created",
+          "upstreamId": "discourse:delvingbitcoin.org:post:9758",
+          "kind": "post-created",
+          "eventTime": "2026-12-09T17:34:55.670Z",
+          "primaryUrl": "https://delvingbitcoin.org/t/3338/104",
+          "summary": "Post 104 published",
+          "actor": {
+            "handle": "jesseposner",
+            "name": "Jesse Posner"
+          }
         }
       ],
       "newEventIds": [
-        "discourse:delvingbitcoin.org:post:9718:created",
-        "discourse:delvingbitcoin.org:post:9720:created",
-        "discourse:delvingbitcoin.org:post:9721:created",
-        "discourse:delvingbitcoin.org:post:9722:created",
-        "discourse:delvingbitcoin.org:post:9723:created",
-        "discourse:delvingbitcoin.org:post:9726:created",
-        "discourse:delvingbitcoin.org:post:9726:revision:2",
-        "discourse:delvingbitcoin.org:post:9727:created",
-        "discourse:delvingbitcoin.org:post:9728:created",
-        "discourse:delvingbitcoin.org:post:9729:created",
-        "discourse:delvingbitcoin.org:post:9728:revision:2",
-        "discourse:delvingbitcoin.org:post:9734:created",
-        "discourse:delvingbitcoin.org:post:9734:revision:2",
-        "discourse:delvingbitcoin.org:post:9735:created",
-        "discourse:delvingbitcoin.org:post:9736:created",
-        "discourse:delvingbitcoin.org:post:9737:created",
-        "discourse:delvingbitcoin.org:post:9734:revision:3",
-        "discourse:delvingbitcoin.org:post:9738:created",
-        "discourse:delvingbitcoin.org:post:9743:created",
-        "discourse:delvingbitcoin.org:post:9747:created",
-        "discourse:delvingbitcoin.org:post:9749:created",
-        "discourse:delvingbitcoin.org:post:9751:created",
-        "discourse:delvingbitcoin.org:post:9751:revision:2",
-        "discourse:delvingbitcoin.org:post:9751:revision:3",
-        "discourse:delvingbitcoin.org:post:9751:revision:4",
-        "discourse:delvingbitcoin.org:post:9754:created",
-        "discourse:delvingbitcoin.org:post:9755:created"
+        "discourse:delvingbitcoin.org:post:9757:created",
+        "discourse:delvingbitcoin.org:post:9758:created"
       ],
-      "lastGoodAt": "2026-12-09T17:33:05.892Z",
+      "lastGoodAt": "2026-12-09T17:36:24.151Z",
       "error": null,
       "coverage": {
         "kind": "topic-window",
@@ -1148,7 +1147,7 @@
         "requests": 2,
         "limit": 20,
         "returned": 20,
-        "totalKnown": 102,
+        "totalKnown": 104,
         "complete": false,
         "deletionsObserved": false,
         "revisionRequests": 9
@@ -1161,7 +1160,7 @@
       "entryId": "commit-reveal",
       "importer": "discourse",
       "primaryUrl": "https://delvingbitcoin.org/t/commit-reveal-for-pq-migration/2419",
-      "checkedAt": "2026-12-09T17:33:05.892Z",
+      "checkedAt": "2026-12-09T17:36:24.151Z",
       "upstreamId": "discourse:delvingbitcoin.org:topic:2419",
       "events": [
         {
@@ -1243,7 +1242,7 @@
         }
       ],
       "newEventIds": [],
-      "lastGoodAt": "2026-12-09T17:33:05.892Z",
+      "lastGoodAt": "2026-12-09T17:36:24.151Z",
       "error": null,
       "coverage": {
         "kind": "topic-window",
@@ -1264,7 +1263,7 @@
       "entryId": "commit-delay-reveal",
       "importer": "mail",
       "primaryUrl": "https://groups.google.com/g/bitcoindev/c/252W5Cz6B6o/m/cl8Ng_3SCAAJ",
-      "checkedAt": "2026-12-09T17:33:05.892Z",
+      "checkedAt": "2026-12-09T17:36:24.151Z",
       "upstreamId": null,
       "events": [],
       "newEventIds": [],
@@ -1290,7 +1289,7 @@
       "entryId": "tadge-dryja-post",
       "importer": "discourse",
       "primaryUrl": "https://delvingbitcoin.org/t/post-quantum-recovery-framework/3099",
-      "checkedAt": "2026-12-09T17:33:05.892Z",
+      "checkedAt": "2026-12-09T17:36:24.151Z",
       "upstreamId": "discourse:delvingbitcoin.org:topic:3099",
       "events": [
         {
@@ -1348,7 +1347,7 @@
         }
       ],
       "newEventIds": [],
-      "lastGoodAt": "2026-12-09T17:33:05.892Z",
+      "lastGoodAt": "2026-12-09T17:36:24.151Z",
       "error": null,
       "coverage": {
         "kind": "topic-window",
@@ -1369,7 +1368,7 @@
       "entryId": "fireblocks-pqb-announcement",
       "importer": null,
       "primaryUrl": "https://www.fireblocks.com/blog/post-quantum-bitcoin-pqb-launch",
-      "checkedAt": "2026-12-09T17:33:05.892Z",
+      "checkedAt": "2026-12-09T17:36:24.151Z",
       "upstreamId": null,
       "events": [],
       "newEventIds": [],
@@ -1387,7 +1386,7 @@
       "entryId": "fireblocks-pqb-repository",
       "importer": "github",
       "primaryUrl": "https://github.com/fireblocks-labs/pqb",
-      "checkedAt": "2026-12-09T17:33:05.892Z",
+      "checkedAt": "2026-12-09T17:36:24.151Z",
       "upstreamId": "github:fireblocks-labs/pqb",
       "events": [
         {
@@ -1399,10 +1398,8 @@
           "summary": "Repository commit e99da3d2ed5d"
         }
       ],
-      "newEventIds": [
-        "github:fireblocks-labs/pqb:commit:e99da3d2ed5d7e248bfdadb6f935ca837214572d"
-      ],
-      "lastGoodAt": "2026-12-09T17:33:05.892Z",
+      "newEventIds": [],
+      "lastGoodAt": "2026-12-09T17:36:24.151Z",
       "error": null,
       "coverage": {
         "kind": "default-branch-commits-first-page",

@@ -1,13 +1,43 @@
 {
   "version": 1,
   "provenance": "live",
-  "checkedAt": "2026-12-09T17:33:09.279Z",
-  "lastGoodAt": "2026-12-09T17:33:09.279Z",
+  "checkedAt": "2026-12-09T17:36:27.549Z",
+  "lastGoodAt": "2026-12-09T17:36:27.549Z",
   "coverageSince": "2026-12-06T06:06:50.864Z",
   "categoriesAt": "2026-12-09T10:17:48.400Z",
-  "lastPostId": 9756,
+  "lastPostId": 9758,
   "error": null,
   "posts": [
+    {
+      "id": 9758,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 104,
+      "author": {
+        "handle": "jesseposner",
+        "name": "Jesse Posner",
+        "id": 860
+      },
+      "createdAt": "2026-12-09T17:34:55.670Z",
+      "positive": 0
+    },
+    {
+      "id": 9757,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 103,
+      "author": {
+        "handle": "Danblitz",
+        "name": null,
+        "id": 1989
+      },
+      "createdAt": "2026-12-09T17:33:56.747Z",
+      "positive": 0
+    },
     {
       "id": 9756,
       "topicId": 3446,
