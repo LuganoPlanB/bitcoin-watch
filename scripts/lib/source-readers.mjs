@@ -1,6 +1,7 @@
 /** Anonymous, bounded readers. Importing this module never starts collection. */
 import { publicAccount } from './contributions.mjs';
 import { collectDiscourseEdits } from './discourse-revisions.mjs';
+import { delvingTopicId } from './delving.mjs';
 
 export const SOURCE_LIMITS = Object.freeze({ timeoutMs: 10_000, maxBytes: 1_048_576, discoursePosts: 20, githubCommits: 30, mailAliases: 3 });
 
@@ -78,7 +79,7 @@ async function request(url, { fetchImpl, limits }, accept = 'application/json', 
   } finally { clearTimeout(timer); }
 }
 
-async function json(url, context, headers) {
+export async function readSourceJson(url, context, headers) {
   const response = await request(url, context, 'application/json', headers);
   let value;
   try { value = JSON.parse(response.text); } catch { invalid('Source did not return valid JSON.'); }
@@ -87,11 +88,10 @@ async function json(url, context, headers) {
 
 async function discourse(entry, context) {
   const url = httpsUrl(entry.url);
-  const match = /^\/t\/(?:[^/]+\/)?([1-9]\d*)\/?$/.exec(url.pathname);
-  const topicId = Number(match?.[1]);
-  if (url.hostname !== 'delvingbitcoin.org' || !positiveInt(topicId)) invalid('Discourse reader accepts only a Delving topic permalink.');
+  const topicId = delvingTopicId(url);
+  if (!topicId) invalid('Discourse reader accepts only a Delving topic permalink.');
   const endpoint = `${url.origin}/t/${topicId}.json`;
-  const { value } = await json(endpoint, context);
+  const { value } = await readSourceJson(endpoint, context);
   if (value?.id !== topicId || typeof value.title !== 'string' || !Array.isArray(value.post_stream?.posts) || !Array.isArray(value.post_stream?.stream)) invalid('Malformed or mismatched Delving topic.');
 
   const stream = value.post_stream.stream;
@@ -109,7 +109,7 @@ async function discourse(entry, context) {
   if (missingIds.length) {
     const postEndpoint = new URL(`/t/${topicId}/posts.json`, url.origin);
     for (const id of missingIds) postEndpoint.searchParams.append('post_ids[]', String(id));
-    const { value: batch } = await json(postEndpoint.href, context);
+    const { value: batch } = await readSourceJson(postEndpoint.href, context);
     const requestedIds = new Set(missingIds);
     const posts = batch?.post_stream?.posts;
     if (!Array.isArray(posts) || posts.length !== requestedIds.size) invalid('Delving recent post response does not match the requested window.');
@@ -152,7 +152,7 @@ async function discourse(entry, context) {
     observedPosts.push({ post, upstreamId, primaryUrl, created, updated });
   }
   const revisionContext = { ...context, limits: { ...context.limits, timeoutMs: Math.min(context.limits.timeoutMs, 2000) } };
-  const { edits, requested } = await collectDiscourseEdits(observedPosts, url.origin, async (path) => (await json(path, revisionContext)).value);
+  const { edits, requested } = await collectDiscourseEdits(observedPosts, url.origin, async (path) => (await readSourceJson(path, revisionContext)).value);
   for (const { post, upstreamId, primaryUrl, updated } of observedPosts) {
     if (post.version < 2) continue;
     const verified = edits.get(post.id) ?? new Map();
@@ -234,7 +234,7 @@ async function github(entry, config, context) {
   const url = httpsUrl(entry.url);
   if (url.hostname !== 'github.com' || url.pathname.replace(/\/$/, '').toLowerCase() !== `/${repository}`) invalid('Configured repository must match the curated repository URL.');
   const endpoint = `https://api.github.com/repos/${repository}/commits?per_page=${context.limits.githubCommits}&page=1`;
-  const { value, headers } = await json(endpoint, context, { Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2026-03-10' });
+  const { value, headers } = await readSourceJson(endpoint, context, { Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2026-03-10' });
   if (!Array.isArray(value)) invalid('Malformed GitHub commit list.');
   const ids = new Set();
   const events = value.slice(0, context.limits.githubCommits).map((commit) => {

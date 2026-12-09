@@ -74,7 +74,7 @@ test('Markdown-only PR rehearsal adds a plain link, reorders sources, builds a s
   const result = build(root);
   assert.equal(result.status, 0, result.stderr);
   const files = await outputFiles(join(root, '_site'));
-  assert.deepEqual(Object.keys(files), ['assets/bip-search.js', 'assets/fonts/inter-latin.woff2', 'assets/fonts/OFL.txt', 'assets/research.css', 'index.html', 'projects/index.html', 'topics/example-research/index.html', 'topics/post-quantum-security/index.html', 'bips/index.html', ...bips.proposals.map((proposal) => `bips/${proposal.number}/index.html`)].sort((a, b) => a.localeCompare(b, 'en')));
+  assert.deepEqual(Object.keys(files), ['assets/bip-search.js', 'assets/fonts/inter-latin.woff2', 'assets/fonts/OFL.txt', 'assets/research.css', 'index.html', 'projects/index.html', 'forum/index.html', 'forum/categories/index.html', 'forum/tags/index.html', 'forum/people/index.html', 'forum/reactions/index.html', 'topics/example-research/index.html', 'topics/post-quantum-security/index.html', 'bips/index.html', ...bips.proposals.map((proposal) => `bips/${proposal.number}/index.html`)].sort((a, b) => a.localeCompare(b, 'en')));
   const html = files['topics/post-quantum-security/index.html'];
   assert.deepEqual([...html.matchAll(/<li id="([^"]+)"/g)].map((match) => match[1]), ['commit-reveal', 'cryptography-upgrade', 'commit-delay-reveal', 'tadge-dryja-post', 'additional-plain-link']);
   assert.match(html, /A plain link added in a Markdown-only contribution/);

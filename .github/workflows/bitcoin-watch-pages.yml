@@ -40,6 +40,7 @@ jobs:
           path: |
             data/source-observations.json
             data/projects.json
+            data/forum.json
             collection-report.json
           if-no-files-found: error
           retention-days: 7
@@ -77,10 +78,11 @@ jobs:
           test "${current_revision%%$'\t'*}" = "$BASE_REVISION"
           cp collected/data/source-observations.json data/source-observations.json
           cp collected/data/projects.json data/projects.json
+          cp collected/data/forum.json data/forum.json
           node scripts/collect-release.mjs --validate
-          git add -f -- data/source-observations.json data/projects.json
+          git add -f -- data/source-observations.json data/projects.json data/forum.json
           git diff --cached --name-only > "$RUNNER_TEMP/snapshot-paths"
-          if grep -Ev '^(data/source-observations\.json|data/projects\.json)$' "$RUNNER_TEMP/snapshot-paths"; then exit 1; fi
+          if grep -Ev '^(data/source-observations\.json|data/projects\.json|data/forum\.json)$' "$RUNNER_TEMP/snapshot-paths"; then exit 1; fi
           if ! git diff --cached --quiet; then
             git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'data: refresh public Bitcoin observations'
             git push origin "HEAD:$RELEASE_REF"

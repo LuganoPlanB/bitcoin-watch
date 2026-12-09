@@ -13,9 +13,9 @@ npm run preview
 
 Open <http://127.0.0.1:8080/>. Set `PORT=8081` to choose another local port. Stop the preview with Ctrl+C. You can also open `_site/index.html` directly in a browser.
 
-`npm run build` is offline too. It reads site metadata at `data/bitcoin-watch.json`, curated Markdown in `content/topics/`, an optional saved source snapshot at `data/source-observations.json`, and public Projects observations at `data/projects.json`. It emits the complete site into **`_site/`**, replacing any previous output after validation. Serve or publish only `_site/`, never the repository root. `npm run build:fixture` explicitly ignores collected source and Projects snapshots for a deterministic editorial preview. With no saved snapshot, the dossier says that updates have not been checked and Projects offers the public source link. The featured topic is selected by its stable `featuredTopicId` in the site metadata; its title, question and curator come from Markdown.
+`npm run build` is offline too. It reads site metadata at `data/bitcoin-watch.json`, curated Markdown in `content/topics/`, an optional saved source snapshot at `data/source-observations.json`, public Projects observations at `data/projects.json`, and an optional Delving Bitcoin snapshot at `data/forum.json`. It emits the complete site into **`_site/`**, replacing any previous output after validation. Serve or publish only `_site/`, never the repository root. `npm run build:fixture` explicitly ignores collected source, Projects, and Forum snapshots for a deterministic editorial preview. With no saved snapshot, the dossier says that updates have not been checked and Projects offers the public source link. The featured topic is selected by its stable `featuredTopicId` in the site metadata; its title, question and curator come from Markdown.
 
-Generated paths must match the explicit `publish-files.json` allowlist. The topic template, `topics/{topic-id}/index.html`, expands only to validated topic IDs from regular Markdown files in `content/topics/`. The BIP template, `bips/{bip-number}/index.html`, expands only to validated numeric catalog identities. Neither is a filesystem wildcard. A second dossier needs only a new Markdown file; it cannot add scripts, inherited assets or arbitrary output paths. The current dossier is <http://127.0.0.1:8080/topics/post-quantum-security/>. The stylesheet, local BIP search script and self-hosted Inter font/license are explicit static entries; [brand provenance](docs/brand-provenance.md) records the font and token source.
+Generated paths must match the explicit `publish-files.json` allowlist. The topic template, `topics/{topic-id}/index.html`, expands only to validated topic IDs from regular Markdown files in `content/topics/`. The BIP template, `bips/{bip-number}/index.html`, expands only to validated numeric catalog identities. Forum thread pages expand only to validated numeric Delving topic IDs in the saved observation. A second dossier needs only a new Markdown file; it cannot add scripts, inherited assets or arbitrary output paths. The current dossier is <http://127.0.0.1:8080/topics/post-quantum-security/>. The stylesheet, local BIP search script and self-hosted Inter font/license are explicit static entries; [brand provenance](docs/brand-provenance.md) records the font and token source.
 
 ```sh
 npm test
@@ -63,6 +63,32 @@ offline build separately to preview stale status. A lock excludes overlapping
 refreshes. `--snapshot PATH` selects a separate saved file for refresh tooling;
 the site build always reads its repository's `data/projects.json`. No schedule,
 credential installation, API mutation or deployment is included.
+
+## Delving Bitcoin forum
+
+Open <http://127.0.0.1:8080/forum/> to browse active discussions, Delving’s
+categories and tags, participant profiles, and the sampled posts with the most
+thumbs-ups and hearts. Thread pages link to the original topic and individual
+posts. Participant counts combine public display names and handles by Discourse
+account ID. Discussion activity uses a seven-day view; week-over-week increases
+are shown once the continuous sample spans both weeks. Add a Delving topic
+permalink with `Importer: discourse` to any dossier to include the same thread
+summary in its reading list. The summary uses the saved Forum snapshot and
+adds no API requests. The existing per-thread reader still collects replies
+and verified revisions for quiet threads outside that sample.
+
+```sh
+npm run refresh:forum
+npm run build
+```
+
+A refresh reads at most three pages of public posts, one page of topic
+metadata, and the category list when its seven-day cache expires. An
+incremental refresh stops paging posts as soon as it reaches a previous
+observation. It retains up to 30 days or 6,000 observed posts in `data/forum.json`
+and marks partial coverage. Reaction totals are the last counts seen on each
+post. The offline build serves these counts from the saved snapshot. It also
+shows when a refresh could only keep prior activity.
 
 ## Browser verification
 

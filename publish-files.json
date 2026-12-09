@@ -7,5 +7,11 @@
   "topics/{topic-id}/index.html",
   "bips/index.html",
   "bips/{bip-number}/index.html",
-  "projects/index.html"
+  "projects/index.html",
+  "forum/index.html",
+  "forum/categories/index.html",
+  "forum/tags/index.html",
+  "forum/people/index.html",
+  "forum/reactions/index.html",
+  "forum/topics/{forum-topic-id}/index.html"
 ]
