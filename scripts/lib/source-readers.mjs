@@ -1,4 +1,7 @@
 /** Anonymous, bounded readers. Importing this module never starts collection. */
+import { publicAccount } from './contributions.mjs';
+import { collectDiscourseEdits } from './discourse-revisions.mjs';
+
 export const SOURCE_LIMITS = Object.freeze({ timeoutMs: 10_000, maxBytes: 1_048_576, discoursePosts: 20, githubCommits: 30, mailAliases: 3 });
 
 export class SourceReadError extends Error {
@@ -118,22 +121,52 @@ async function discourse(entry, context) {
 
   const postNumbers = new Set();
   const events = [];
-  for (const id of recentIds) {
+  const observedPosts = [];
+  const recent = new Set(recentIds);
+  const opener = value.post_stream.posts.find((post) => post.post_number === 1);
+  const openingOutsideWindow = opener?.can_view_edit_history === true && !recent.has(opener.id);
+  const observedIds = openingOutsideWindow ? [...recentIds, opener.id] : recentIds;
+  for (const id of observedIds) {
     const post = postsById.get(id);
-    if (post.topic_id !== topicId || !positiveInt(post.post_number) || !positiveInt(post.version) || postNumbers.has(post.post_number)) invalid('Malformed or duplicate Delving post identity.');
+    const inWindow = recent.has(id);
+    if (post.topic_id !== topicId || !positiveInt(post.post_number) || !positiveInt(post.version) || postNumbers.has(post.post_number)) {
+      if (!inWindow) continue;
+      invalid('Malformed or duplicate Delving post identity.');
+    }
     postNumbers.add(post.post_number);
-    const created = timestamp(post.created_at);
-    const updated = timestamp(post.updated_at);
-    if (updated < created) invalid('Delving post update precedes creation.');
+    let created, updated;
+    try {
+      created = timestamp(post.created_at);
+      updated = timestamp(post.updated_at);
+      if (updated < created) invalid('Delving post update precedes creation.');
+    } catch (error) {
+      if (!inWindow) continue;
+      throw error;
+    }
     const upstreamId = `discourse:delvingbitcoin.org:post:${post.id}`;
     const primaryUrl = `${url.origin}/t/${topicId}/${post.post_number}`;
-    events.push({ id: `${upstreamId}:created`, upstreamId, kind: 'post-created', eventTime: created, primaryUrl, summary: `Post ${post.post_number} published` });
-    if (post.version > 1) events.push({ id: `${upstreamId}:revision:${post.version}`, upstreamId, kind: 'post-edited', eventTime: updated, primaryUrl, summary: `Post ${post.post_number} edited (revision ${post.version})` });
+    if (inWindow) {
+      const actor = publicAccount(post.username, post.name);
+      events.push({ id: `${upstreamId}:created`, upstreamId, kind: 'post-created', eventTime: created, primaryUrl, summary: `Post ${post.post_number} published`, ...(actor ? { actor } : {}) });
+    }
+    observedPosts.push({ post, upstreamId, primaryUrl, created, updated });
+  }
+  const revisionContext = { ...context, limits: { ...context.limits, timeoutMs: Math.min(context.limits.timeoutMs, 2000) } };
+  const { edits, requested } = await collectDiscourseEdits(observedPosts, url.origin, async (path) => (await json(path, revisionContext)).value);
+  for (const { post, upstreamId, primaryUrl, updated } of observedPosts) {
+    if (post.version < 2) continue;
+    const verified = edits.get(post.id) ?? new Map();
+    if (recent.has(post.id) && !verified.has(post.version)) verified.set(post.version, {});
+    for (const [version, edit] of verified) {
+      events.push({ id: `${upstreamId}:revision:${version}`, upstreamId, kind: 'post-edited', eventTime: edit.revisionAt ?? updated, primaryUrl,
+        summary: `Post ${post.post_number} edited (revision ${version})`, ...edit });
+    }
   }
   return {
     state: 'ok', upstreamId: `discourse:delvingbitcoin.org:topic:${topicId}`, title: value.title, events,
     coverage: { kind: 'topic-window', endpoint, requests: missingIds.length ? 2 : 1, limit: context.limits.discoursePosts,
-      returned: recentIds.length, totalKnown: stream.length, complete: recentIds.length === stream.length, deletionsObserved: false },
+      returned: recentIds.length, totalKnown: stream.length, complete: recentIds.length === stream.length, deletionsObserved: false,
+      ...(requested ? { revisionRequests: requested } : {}) },
   };
 }
 
@@ -240,6 +273,16 @@ export function mergeSourceEvents(previous, current) {
   const retained = previous?.upstreamId && previous.upstreamId === current.upstreamId ? previous.events : [];
   const events = new Map((retained ?? []).map((event) => [event.id, event]));
   // Rechecking an existing revision cannot turn collection time into event time.
-  for (const event of current.events) if (!events.has(event.id)) events.set(event.id, event);
+  for (const event of current.events) {
+    const prior = events.get(event.id);
+    if (!prior) events.set(event.id, event);
+    else if (event.actor) {
+      events.set(event.id, {
+        ...prior, actor: prior.actor ?? event.actor,
+        ...(event.revisionAt && !prior.revisionAt ? { revisionAt: event.revisionAt } : {}),
+        ...(event.lines && !prior.lines ? { lines: event.lines } : {}),
+      });
+    }
+  }
   return { ...current, events: [...events.values()].sort((a, b) => a.eventTime.localeCompare(b.eventTime) || a.id.localeCompare(b.id)) };
 }

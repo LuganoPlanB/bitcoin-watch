@@ -1,4 +1,7 @@
 import { escapeHtml } from './page.mjs';
+import { accountLabel, lineLabel, revisionContributors } from './contributions.mjs';
+
+const forumProfiles = 'https://delvingbitcoin.org/u/';
 
 const time = (value) => `<time datetime="${escapeHtml(value)}">${escapeHtml(value.slice(0, 16).replace('T', ' '))} UTC</time>`;
 const failures = {
@@ -41,12 +44,23 @@ export function sourceActivity(topic, records) {
     const entry = topic.entries.find((source) => source.id === record.entryId);
     for (const event of record.events) if (!events.has(event.id)) events.set(event.id, { ...event, sourceTitle: entry.title });
   }
-  const all = [...events.values()].sort((a, b) => b.eventTime.localeCompare(a.eventTime) || a.id.localeCompare(b.id));
+  const editTime = (event) => event.revisionAt ?? event.eventTime;
+  const all = [...events.values()].sort((a, b) => editTime(b).localeCompare(editTime(a)) || a.id.localeCompare(b.id));
+  const edits = all.filter((event) => event.kind === 'post-edited');
+  const unknown = edits.filter((event) => !event.actor).length;
+  const contributors = revisionContributors(edits.map((event) => ({
+    author: event.actor, at: editTime(event), revision: event.id, lines: event.lines,
+  })), {
+    heading: 'Delving Bitcoin revision authors', unit: 'observed edit', profileBase: forumProfiles,
+    coverage: `Public revisions observed for opening and recent posts. Line counts measure Markdown body lines marked in each available diff.${unknown ? ` ${unknown} saved edits have no verified editor.` : ''}`,
+  });
   return `<section id="_source-activity" class="source-activity" aria-labelledby="_source-activity-title">
     <h2 id="_source-activity-title">Source activity</h2>
     <p class="meta">Dates below come from the original sources. Check times are shown separately in the reading list.</p>
+    ${contributors || (edits.length ? '<p class="meta">Editor attribution is unavailable for saved revisions.</p>' : '')}
     ${all.length ? `${all.length > 100 ? '<p class="meta">Showing the latest 100 observed events.</p>' : ''}<ol class="activity-events">
-      ${all.slice(0, 100).map((event) => `<li>${time(event.eventTime)}<a href="${escapeHtml(event.primaryUrl)}">${escapeHtml(event.summary)} — ${escapeHtml(event.sourceTitle)}</a></li>`).join('\n      ')}
+      ${all.slice(0, 100).map((event) => `<li>${time(editTime(event))}<a href="${escapeHtml(event.primaryUrl)}">${escapeHtml(event.summary)} — ${escapeHtml(event.sourceTitle)}</a>
+        ${event.actor || event.kind === 'post-edited' ? `<span class="meta contribution-credit">${event.actor ? accountLabel(event.actor, forumProfiles) : 'Editor unavailable'}${event.lines ? ` · ${lineLabel(event.lines)}` : ''}</span>` : ''}</li>`).join('\n      ')}
     </ol>` : '<p>No imported activity yet. Open the sources above for the original discussion.</p>'}
   </section>`;
 }

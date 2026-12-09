@@ -30,10 +30,12 @@ Importer: mail
 Read the submitted message for another migration approach. This permalink is retained independently of archive aliases until the message identities are verified.
 
 ## tadge-dryja-post
-[Tadge Dryja's post on post-quantum security](https://x.com/tdryja/status/2128487425580105850)
-Attribution: Tadge Dryja
+[Post Quantum Recovery Framework](https://delvingbitcoin.org/t/post-quantum-recovery-framework/3099)
+Attribution: Tadge Dryja (adiabat)
+Importer: discourse
+Date: 2026-11-20
 
-Read Dryja's own post alongside the longer proposals. This is a direct source link and needs no X API to be included.
+Read Dryja's recovery framework alongside the migration proposals and follow its revisions and discussion on Delving Bitcoin.
 
 ## x-article-candidate
 [X article candidate 2128649777311064065](https://x.com/i/articles/2128649777311064065)

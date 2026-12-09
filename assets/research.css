@@ -94,13 +94,22 @@ p { margin: 0 0 1rem; }
 .site-footer p:last-child { margin-bottom: 0; }
 
 /* Projects remain a source reading list, with observation limits beside it. */
-.project-intro, .project-items, .project-changes { max-width: 72ch; }
+.project-intro, .project-items, .project-changes, .project-contributors { max-width: 72ch; }
 .project-intro h1 { font-size: 2.25rem; }
 .project-intro h2 { font-size: 1.5rem; line-height: 1.4; letter-spacing: 0; text-wrap: initial; }
 .project-coverage { border-block: var(--planb-border-strong); padding-block: 1.25rem; margin-block: 1.5rem 2.5rem; font-size: 0.875rem; }
 .project-coverage p:last-child { margin-bottom: 0; }
 .project-state { color: var(--planb-color-text); }
-.project-items > h2, .project-changes > h2 { font-size: 1.5rem; }
+.project-items > h2, .project-changes > h2, .project-contributors > h2 { font-size: 1.5rem; }
+.project-contributors { margin-bottom: 2rem; }
+.contributions { margin-block: 1rem 1.5rem; border-block: var(--planb-border-strong); padding-block: .75rem; }
+.contributions summary { cursor: pointer; font-weight: 650; }
+.contributions > p { margin-block: .75rem; }
+.contributor-list { list-style: none; padding: 0; margin: .75rem 0 0; }
+.contributor-list > li { display: grid; gap: .125rem; padding-block: .625rem; overflow-wrap: anywhere; }
+.contributor-list > li + li { border-top: var(--planb-border-strong); }
+.contributor-list .meta, .contribution-credit { font-variant-numeric: tabular-nums; }
+.contribution-credit { display: block; overflow-wrap: anywhere; }
 .project-item-list { list-style: none; padding: 0; margin: 0; }
 .project-item-list > li { border-top: var(--planb-border-strong); padding-block: 1.5rem; scroll-margin-top: 2rem; }
 .project-item-list h3 { font-size: 1.125rem; line-height: 1.5; letter-spacing: 0; text-wrap: initial; overflow-wrap: normal; }

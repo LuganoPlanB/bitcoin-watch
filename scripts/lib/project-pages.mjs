@@ -1,10 +1,36 @@
 import { page, escapeHtml as esc } from './page.mjs';
 import { PROJECT_URL, validateProjectSnapshot } from './projects.mjs';
+import { accountLabel, contributionDate, countLabel } from './contributions.mjs';
 
 const when = (value) => `<time datetime="${esc(value)}">${esc(value.replace('T',' ').replace('.000Z',' UTC'))}</time>`;
 // Let C++ scope names wrap at their separator while retaining source text and
 // intact identifiers, including at enlarged phone text sizes.
 const sourceTitle = (value) => esc(value).replaceAll('::', '::<wbr>');
+
+function projectContributors(items) {
+  const people = new Map();
+  for (const item of items) {
+    if (!item.author) continue;
+    const person = people.get(item.author.id) ?? { author: item.author, issues: 0, pulls: 0, latest: '' };
+    if (item.url.includes('/pull/')) person.pulls++;
+    else person.issues++;
+    if (item.openedAt && item.openedAt >= person.latest) {
+      person.author = { ...item.author, name: item.author.name ?? person.author.name };
+      person.latest = item.openedAt;
+    }
+    people.set(item.author.id, person);
+  }
+  const rows = [...people.values()].sort((a, b) => b.issues + b.pulls - a.issues - a.pulls
+    || a.author.handle.localeCompare(b.author.handle, 'en'));
+  const attributed = rows.reduce((total, person) => total + person.issues + person.pulls, 0);
+  return `<section class="project-contributors" aria-labelledby="project-contributors-heading">
+    <h2 id="project-contributors-heading">Contributors in this window</h2>
+    ${rows.length ? `<p class="meta">Counts reflect issues and pull requests opened by each account in the saved window. GitHub does not identify who changed the board item in this feed.${attributed < items.length ? ` Author unavailable for ${items.length - attributed} items.` : ''}</p>
+    <ul class="contributor-list">${rows.map((person) => `<li><strong>${accountLabel(person.author, 'https://github.com/')}</strong>
+      <span class="meta">${countLabel(person.issues + person.pulls, 'item')} · ${countLabel(person.pulls, 'PR')} · ${countLabel(person.issues, 'issue')}${person.latest ? ` · Last opened ${contributionDate(person.latest)}` : ''}</span></li>`).join('')}</ul>`
+    : '<p class="meta">Author attribution is unavailable in this saved observation.</p>'}
+  </section>`;
+}
 
 export function buildProjectPages(snapshot, siteTitle = 'Bitcoin Watch') {
   if (snapshot) validateProjectSnapshot(snapshot);
@@ -25,11 +51,13 @@ export function buildProjectPages(snapshot, siteTitle = 'Bitcoin Watch') {
         <p>One window of up to 20 items, filtered to bitcoin/bitcoin. ${coverage?.hasNextPage ? 'More pages exist; this is a partial view.' : coverage ? 'No further page was reported for this filtered window.' : 'Item coverage has not been established.'} This is not a progress measure. Missing items do not establish removal.</p>
       </div>
     </section>
+    ${snapshot?.items.length ? projectContributors(snapshot.items) : ''}
     <section class="project-items" aria-labelledby="project-items-heading">
       <h2 id="project-items-heading">Observed items</h2>
       ${snapshot?.items.length ? `<ul class="project-item-list">${snapshot.items.map((item) => `<li id="item-${item.id}">
         <h3><a href="${esc(item.url)}">${sourceTitle(item.title)}</a></h3>
         <p class="meta">Project item <code>${esc(item.id)}</code> · bitcoin/bitcoin</p>
+        ${item.author ? `<p class="meta contribution-credit">Opened by ${accountLabel(item.author, 'https://github.com/')}${item.openedAt ? ` · ${contributionDate(item.openedAt)}` : ''}</p>` : ''}
         <p><span class="project-field">Upstream labels:</span> ${item.labels.length ? item.labels.map(esc).join(' · ') : 'None returned'}</p>
         <p class="meta">Upstream item updated: ${when(item.updatedAt)}<br>Last observed: ${when(lastGood)}</p>
       </li>`).join('')}</ul>` : `<p>${snapshot?.state === 'ok' ? coverage.hasNextPage ? 'No items returned in this partial window. Further pages exist.' : 'No public bitcoin/bitcoin items were returned in the verified filtered window. This does not measure work elsewhere on the board.' : 'Items are unavailable in this observation. The public board remains the source.'}</p>`}

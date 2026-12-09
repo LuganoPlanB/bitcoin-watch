@@ -15,10 +15,12 @@ export async function syntheticFetch({ failures = {}, edited = false } = {}) {
   second.id = 2419;
   second.post_stream.posts.forEach((post) => { post.topic_id = 2419; post.id += 100; });
   second.post_stream.stream = second.post_stream.posts.map((post) => post.id);
+  const recovery = { id: 3099, title: 'Post Quantum Recovery Framework', post_stream: { posts: [], stream: [] } };
   const candidate = config.topics[topic.id]['commit-delay-reveal'].aliases[0];
   const bodies = {
     'https://delvingbitcoin.org/t/3338.json': first,
     'https://delvingbitcoin.org/t/2419.json': JSON.stringify(second),
+    'https://delvingbitcoin.org/t/3099.json': JSON.stringify(recovery),
     [`${candidate}raw`]: (await fixture('mail.eml')).replace('proposal@example.org', 'd7e18968-01c8-4005-bcb4-4c770e9f7f55n@googlegroups.com'),
   };
   const calls = [];

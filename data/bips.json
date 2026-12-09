@@ -48,162 +48,258 @@
     {
       "commit": "c9547b9dad4c347cfb1a5a88303d119f08546109",
       "parentCommit": "a50f8f8cb9c62969971f3bc72f7c831a7df2bb4a",
-      "committedAt": "2026-11-05T19:34:21-06:00"
+      "committedAt": "2026-11-05T19:34:21-06:00",
+      "author": "Jon Atack",
+      "authoredAt": "2026-11-05T19:34:21-06:00",
+      "merge": true
     },
     {
       "commit": "55916fd835fae2c57d2afedcc2ebea698e760361",
       "parentCommit": "c9547b9dad4c347cfb1a5a88303d119f08546109",
-      "committedAt": "2026-11-06T20:57:37+01:00"
+      "committedAt": "2026-11-06T20:57:37+01:00",
+      "author": "Murch",
+      "authoredAt": "2026-11-06T20:57:37+01:00",
+      "merge": true
     },
     {
       "commit": "f9cff97a6baa76ad213fbc4acfb286e016efdbef",
       "parentCommit": "55916fd835fae2c57d2afedcc2ebea698e760361",
-      "committedAt": "2026-11-06T21:00:44+01:00"
+      "committedAt": "2026-11-06T21:00:44+01:00",
+      "author": "Murch",
+      "authoredAt": "2026-11-06T21:00:44+01:00",
+      "merge": true
     },
     {
       "commit": "a34f044bb8d5cd684d7a742d2f6483c14b719046",
       "parentCommit": "f9cff97a6baa76ad213fbc4acfb286e016efdbef",
-      "committedAt": "2026-11-07T16:41:44+01:00"
+      "committedAt": "2026-11-07T16:41:44+01:00",
+      "author": "Murch",
+      "authoredAt": "2026-11-07T16:41:44+01:00",
+      "merge": true
     },
     {
       "commit": "99e21c81547bc14445d9a2083647f19621e3a840",
       "parentCommit": "a34f044bb8d5cd684d7a742d2f6483c14b719046",
-      "committedAt": "2026-11-09T09:55:18-06:00"
+      "committedAt": "2026-11-09T09:55:18-06:00",
+      "author": "Jon Atack",
+      "authoredAt": "2026-11-09T09:55:18-06:00",
+      "merge": true
     },
     {
       "commit": "d71d60687b4c250ae9c73c1cc29897dbd56e9903",
       "parentCommit": "99e21c81547bc14445d9a2083647f19621e3a840",
-      "committedAt": "2026-11-10T00:32:02+01:00"
+      "committedAt": "2026-11-10T00:32:02+01:00",
+      "author": "Murch",
+      "authoredAt": "2026-11-10T00:32:02+01:00",
+      "merge": true
     },
     {
       "commit": "b34d9f751791d4feb22feff4f2ed00bcac83961b",
       "parentCommit": "d71d60687b4c250ae9c73c1cc29897dbd56e9903",
-      "committedAt": "2026-11-10T16:50:28-06:00"
+      "committedAt": "2026-11-10T16:50:28-06:00",
+      "author": "Jon Atack",
+      "authoredAt": "2026-11-10T16:50:28-06:00",
+      "merge": true
     },
     {
       "commit": "c0614759ed8c878c7ff45a1d0326e88711bab13e",
       "parentCommit": "b34d9f751791d4feb22feff4f2ed00bcac83961b",
-      "committedAt": "2026-11-16T05:53:27-06:00"
+      "committedAt": "2026-11-16T05:53:27-06:00",
+      "author": "Jon Atack",
+      "authoredAt": "2026-11-16T05:53:27-06:00",
+      "merge": true
     },
     {
       "commit": "c1a652c7c6b6a93ff2a06a295d27cfb767294a63",
       "parentCommit": "c0614759ed8c878c7ff45a1d0326e88711bab13e",
-      "committedAt": "2026-11-17T00:06:11+01:00"
+      "committedAt": "2026-11-17T00:06:11+01:00",
+      "author": "Murch",
+      "authoredAt": "2026-11-17T00:06:11+01:00",
+      "merge": true
     },
     {
       "commit": "e373a69b96c03329cbf4196cb236a2dec4353154",
       "parentCommit": "c1a652c7c6b6a93ff2a06a295d27cfb767294a63",
-      "committedAt": "2026-11-17T04:19:27-06:00"
+      "committedAt": "2026-11-17T04:19:27-06:00",
+      "author": "Jon Atack",
+      "authoredAt": "2026-11-17T04:19:27-06:00",
+      "merge": true
     },
     {
       "commit": "a7f91321f25b5be8d93e901775621c21519e80b7",
       "parentCommit": "e373a69b96c03329cbf4196cb236a2dec4353154",
-      "committedAt": "2026-11-17T23:26:05+01:00"
+      "committedAt": "2026-11-17T23:26:05+01:00",
+      "author": "Murch",
+      "authoredAt": "2026-11-17T23:26:05+01:00",
+      "merge": true
     },
     {
       "commit": "fdcd8024595bc1e97db73883e716dbb91627c371",
       "parentCommit": "a7f91321f25b5be8d93e901775621c21519e80b7",
-      "committedAt": "2026-11-20T12:06:34-06:00"
+      "committedAt": "2026-11-20T12:06:34-06:00",
+      "author": "Jon Atack",
+      "authoredAt": "2026-11-20T12:06:34-06:00",
+      "merge": true
     },
     {
       "commit": "0d99ffd39fdaf75209c43b1f8ec3fbbc23f10814",
       "parentCommit": "fdcd8024595bc1e97db73883e716dbb91627c371",
-      "committedAt": "2026-11-23T16:51:16-06:00"
+      "committedAt": "2026-11-23T16:51:16-06:00",
+      "author": "Jon Atack",
+      "authoredAt": "2026-11-23T16:51:16-06:00",
+      "merge": true
     },
     {
       "commit": "9f3d3bc6a60db16efbdc71ac8f7ea30217fc0c39",
       "parentCommit": "0d99ffd39fdaf75209c43b1f8ec3fbbc23f10814",
-      "committedAt": "2026-11-25T08:24:35-06:00"
+      "committedAt": "2026-11-25T08:24:35-06:00",
+      "author": "Jon Atack",
+      "authoredAt": "2026-11-25T08:24:35-06:00",
+      "merge": true
     },
     {
       "commit": "a7de113e2c654b689d31b80c2cd5adeb8e665c9d",
       "parentCommit": "9f3d3bc6a60db16efbdc71ac8f7ea30217fc0c39",
-      "committedAt": "2026-11-30T13:27:51-08:00"
+      "committedAt": "2026-11-30T13:27:51-08:00",
+      "author": "Murch",
+      "authoredAt": "2026-11-30T13:27:51-08:00",
+      "merge": true
     },
     {
       "commit": "90ee142576127bb9b7eb184830d36459ff31e81a",
       "parentCommit": "a7de113e2c654b689d31b80c2cd5adeb8e665c9d",
-      "committedAt": "2026-11-30T13:28:39-08:00"
+      "committedAt": "2026-11-30T13:28:39-08:00",
+      "author": "Murch",
+      "authoredAt": "2026-11-30T13:28:39-08:00",
+      "merge": true
     },
     {
       "commit": "cada162a0a5dbc0361e5924be26952ee1b2d16b9",
       "parentCommit": "90ee142576127bb9b7eb184830d36459ff31e81a",
-      "committedAt": "2026-11-30T13:35:42-08:00"
+      "committedAt": "2026-11-30T13:35:42-08:00",
+      "author": "Murch",
+      "authoredAt": "2026-11-30T13:35:42-08:00",
+      "merge": true
     },
     {
       "commit": "8455d73ddfd763c1057e176d4919b0b061c786f6",
       "parentCommit": "cada162a0a5dbc0361e5924be26952ee1b2d16b9",
-      "committedAt": "2026-11-30T15:44:21-08:00"
+      "committedAt": "2026-11-30T15:44:21-08:00",
+      "author": "Murch",
+      "authoredAt": "2026-11-30T15:44:21-08:00",
+      "merge": true
     },
     {
       "commit": "032f4e1ecb2c62e2b5633d61f6144fb9811f9a49",
       "parentCommit": "8455d73ddfd763c1057e176d4919b0b061c786f6",
-      "committedAt": "2026-12-02T11:12:04-06:00"
+      "committedAt": "2026-12-02T11:12:04-06:00",
+      "author": "Jon Atack",
+      "authoredAt": "2026-12-02T11:12:04-06:00",
+      "merge": true
     },
     {
       "commit": "4b3f0cec30215d2fb7d71534237c4785093d6c9a",
       "parentCommit": "032f4e1ecb2c62e2b5633d61f6144fb9811f9a49",
-      "committedAt": "2026-12-02T16:38:20-06:00"
+      "committedAt": "2026-12-02T16:38:20-06:00",
+      "author": "Jon Atack",
+      "authoredAt": "2026-12-02T16:38:20-06:00",
+      "merge": true
     },
     {
       "commit": "eb74838c839085b4ea22bd9d7170e9b88f65ab5b",
       "parentCommit": "4b3f0cec30215d2fb7d71534237c4785093d6c9a",
-      "committedAt": "2026-12-02T17:45:32-06:00"
+      "committedAt": "2026-12-02T17:45:32-06:00",
+      "author": "Jon Atack",
+      "authoredAt": "2026-12-02T17:45:32-06:00",
+      "merge": true
     },
     {
       "commit": "13283d7a644ba8e98efe41b937e921aa25328352",
       "parentCommit": "eb74838c839085b4ea22bd9d7170e9b88f65ab5b",
-      "committedAt": "2026-12-02T20:16:50-06:00"
+      "committedAt": "2026-12-02T20:16:50-06:00",
+      "author": "Jon Atack",
+      "authoredAt": "2026-12-02T20:16:50-06:00",
+      "merge": true
     },
     {
       "commit": "78255e0eb44953ad8d2541b87e0e492a10b63e09",
       "parentCommit": "13283d7a644ba8e98efe41b937e921aa25328352",
-      "committedAt": "2026-12-03T12:45:06-06:00"
+      "committedAt": "2026-12-03T12:45:06-06:00",
+      "author": "Jon Atack",
+      "authoredAt": "2026-12-03T12:45:06-06:00",
+      "merge": true
     },
     {
       "commit": "1c7f8c0385d6984efd52e6e05f9cc087f9608b54",
       "parentCommit": "78255e0eb44953ad8d2541b87e0e492a10b63e09",
-      "committedAt": "2026-12-03T18:19:32-06:00"
+      "committedAt": "2026-12-03T18:19:32-06:00",
+      "author": "Jon Atack",
+      "authoredAt": "2026-12-03T18:19:32-06:00",
+      "merge": true
     },
     {
       "commit": "522de122b3c934039e19ff5936755b44a530d391",
       "parentCommit": "1c7f8c0385d6984efd52e6e05f9cc087f9608b54",
-      "committedAt": "2026-12-04T12:07:43-06:00"
+      "committedAt": "2026-12-04T12:07:43-06:00",
+      "author": "Jon Atack",
+      "authoredAt": "2026-12-04T12:07:43-06:00",
+      "merge": true
     },
     {
       "commit": "bddfb99100ea6c3320d392f71d3102c33c2e997c",
       "parentCommit": "522de122b3c934039e19ff5936755b44a530d391",
-      "committedAt": "2026-12-04T12:18:19-06:00"
+      "committedAt": "2026-12-04T12:18:19-06:00",
+      "author": "Jon Atack",
+      "authoredAt": "2026-12-04T12:18:19-06:00",
+      "merge": true
     },
     {
       "commit": "8d36efb3e056bce8ad90fa2e792645ac764e979e",
       "parentCommit": "bddfb99100ea6c3320d392f71d3102c33c2e997c",
-      "committedAt": "2026-12-04T12:33:48-06:00"
+      "committedAt": "2026-12-04T12:33:48-06:00",
+      "author": "Davi de Jesus",
+      "authoredAt": "2026-12-04T15:33:48-03:00",
+      "merge": false
     },
     {
       "commit": "3042727b17535e6040792fbb480eae40fa0274d5",
       "parentCommit": "8d36efb3e056bce8ad90fa2e792645ac764e979e",
-      "committedAt": "2026-12-04T12:43:08-06:00"
+      "committedAt": "2026-12-04T12:43:08-06:00",
+      "author": "Jon Atack",
+      "authoredAt": "2026-12-04T12:43:08-06:00",
+      "merge": true
     },
     {
       "commit": "7fe006f14ae9fc562fc30f61f7ff4f252e9ffb05",
       "parentCommit": "3042727b17535e6040792fbb480eae40fa0274d5",
-      "committedAt": "2026-12-04T12:51:43-06:00"
+      "committedAt": "2026-12-04T12:51:43-06:00",
+      "author": "Jon Atack",
+      "authoredAt": "2026-12-04T12:51:43-06:00",
+      "merge": true
     },
     {
       "commit": "c597d68e983096f623817c9feb1692d46722eb89",
       "parentCommit": "7fe006f14ae9fc562fc30f61f7ff4f252e9ffb05",
-      "committedAt": "2026-12-04T13:10:18-06:00"
+      "committedAt": "2026-12-04T13:10:18-06:00",
+      "author": "Jon Atack",
+      "authoredAt": "2026-12-04T13:10:18-06:00",
+      "merge": true
     },
     {
       "commit": "8a959f1c18583398b56f5e727c26ce2d2619020e",
       "parentCommit": "c597d68e983096f623817c9feb1692d46722eb89",
-      "committedAt": "2026-12-05T20:46:07-06:00"
+      "committedAt": "2026-12-05T20:46:07-06:00",
+      "author": "Aneesh Karve",
+      "authoredAt": "2026-12-05T19:46:07-07:00",
+      "merge": false
     },
     {
       "commit": "0eb2775bd8fffe05fabc61a6a263db0f9f503a1a",
       "parentCommit": "8a959f1c18583398b56f5e727c26ce2d2619020e",
-      "committedAt": "2026-12-07T14:22:33-06:00"
+      "committedAt": "2026-12-07T14:22:33-06:00",
+      "author": "Sivaram",
+      "authoredAt": "2026-12-08T01:52:33+05:30",
+      "merge": false
     }
   ],
   "proposals": [
@@ -415,6 +511,10 @@
             "body": true,
             "path": false,
             "adjuncts": []
+          },
+          "lines": {
+            "added": 2,
+            "removed": 0
           }
         }
       ],
@@ -1210,6 +1310,10 @@
             "body": true,
             "path": false,
             "adjuncts": []
+          },
+          "lines": {
+            "added": 2,
+            "removed": 2
           }
         }
       ],
@@ -1398,6 +1502,10 @@
             "body": true,
             "path": false,
             "adjuncts": []
+          },
+          "lines": {
+            "added": 1,
+            "removed": 1
           }
         }
       ],
@@ -1782,6 +1890,10 @@
             "body": true,
             "path": false,
             "adjuncts": []
+          },
+          "lines": {
+            "added": 4,
+            "removed": 4
           }
         }
       ],
@@ -2928,6 +3040,10 @@
             "body": true,
             "path": false,
             "adjuncts": []
+          },
+          "lines": {
+            "added": 11,
+            "removed": 1
           }
         },
         {
@@ -2966,6 +3082,10 @@
             "body": true,
             "path": false,
             "adjuncts": []
+          },
+          "lines": {
+            "added": 1,
+            "removed": 1
           }
         },
         {
@@ -3004,6 +3124,10 @@
             "body": true,
             "path": false,
             "adjuncts": []
+          },
+          "lines": {
+            "added": 1,
+            "removed": 1
           }
         }
       ],
@@ -3094,6 +3218,10 @@
             "body": true,
             "path": false,
             "adjuncts": []
+          },
+          "lines": {
+            "added": 1,
+            "removed": 1
           }
         }
       ],
@@ -3945,6 +4073,10 @@
             "body": true,
             "path": false,
             "adjuncts": []
+          },
+          "lines": {
+            "added": 3,
+            "removed": 3
           }
         }
       ],
@@ -4125,6 +4257,10 @@
             "body": true,
             "path": false,
             "adjuncts": []
+          },
+          "lines": {
+            "added": 0,
+            "removed": 1
           }
         }
       ],
@@ -4460,6 +4596,10 @@
             "body": true,
             "path": false,
             "adjuncts": []
+          },
+          "lines": {
+            "added": 9,
+            "removed": 2
           }
         }
       ],
@@ -4601,6 +4741,10 @@
             "body": false,
             "path": false,
             "adjuncts": []
+          },
+          "lines": {
+            "added": 1,
+            "removed": 1
           }
         }
       ],
@@ -5007,6 +5151,10 @@
             "body": true,
             "path": false,
             "adjuncts": []
+          },
+          "lines": {
+            "added": 32,
+            "removed": 30
           }
         },
         {
@@ -5049,6 +5197,10 @@
             "body": true,
             "path": false,
             "adjuncts": []
+          },
+          "lines": {
+            "added": 38,
+            "removed": 31
           }
         }
       ],
@@ -9837,6 +9989,10 @@
             "body": false,
             "path": false,
             "adjuncts": []
+          },
+          "lines": {
+            "added": 1,
+            "removed": 1
           }
         }
       ],
@@ -9998,6 +10154,10 @@
             "body": true,
             "path": false,
             "adjuncts": []
+          },
+          "lines": {
+            "added": 4,
+            "removed": 2
           }
         },
         {
@@ -10047,6 +10207,10 @@
             "body": true,
             "path": false,
             "adjuncts": []
+          },
+          "lines": {
+            "added": 2,
+            "removed": 2
           }
         }
       ],
@@ -10524,7 +10688,11 @@
             }
           ],
           "adjuncts": [],
-          "changes": null
+          "changes": null,
+          "lines": {
+            "added": 202,
+            "removed": 0
+          }
         }
       ],
       "lastObservedChange": {
@@ -11410,6 +11578,10 @@
             "body": true,
             "path": false,
             "adjuncts": []
+          },
+          "lines": {
+            "added": 1,
+            "removed": 1
           }
         }
       ],
@@ -11688,6 +11860,10 @@
             "adjuncts": [
               "bip-0352/send_and_receive_test_vectors.json"
             ]
+          },
+          "lines": {
+            "added": 3,
+            "removed": 1
           }
         }
       ],
@@ -11880,6 +12056,10 @@
             "body": true,
             "path": false,
             "adjuncts": []
+          },
+          "lines": {
+            "added": 5,
+            "removed": 5
           }
         }
       ],
@@ -12368,6 +12548,10 @@
               "bip-0375/bip375_test_vectors.json",
               "bip-0375/validator/validate_psbt.py"
             ]
+          },
+          "lines": {
+            "added": 3,
+            "removed": 0
           }
         },
         {
@@ -12453,6 +12637,10 @@
             "adjuncts": [
               "bip-0375/bip375_test_vectors.json"
             ]
+          },
+          "lines": {
+            "added": 6,
+            "removed": 1
           }
         }
       ],
@@ -12633,6 +12821,10 @@
             "body": true,
             "path": false,
             "adjuncts": []
+          },
+          "lines": {
+            "added": 110,
+            "removed": 1
           }
         },
         {
@@ -12675,6 +12867,10 @@
             "body": false,
             "path": false,
             "adjuncts": []
+          },
+          "lines": {
+            "added": 1,
+            "removed": 1
           }
         }
       ],
@@ -12765,6 +12961,10 @@
             "body": true,
             "path": false,
             "adjuncts": []
+          },
+          "lines": {
+            "added": 3,
+            "removed": 0
           }
         },
         {
@@ -12803,6 +13003,10 @@
             "body": true,
             "path": false,
             "adjuncts": []
+          },
+          "lines": {
+            "added": 14,
+            "removed": 8
           }
         }
       ],
@@ -13311,6 +13515,10 @@
             "body": false,
             "path": false,
             "adjuncts": []
+          },
+          "lines": {
+            "added": 1,
+            "removed": 1
           }
         }
       ],
@@ -13499,6 +13707,10 @@
             "body": true,
             "path": false,
             "adjuncts": []
+          },
+          "lines": {
+            "added": 2,
+            "removed": 2
           }
         }
       ],
@@ -13605,7 +13817,11 @@
             }
           ],
           "adjuncts": [],
-          "changes": null
+          "changes": null,
+          "lines": {
+            "added": 120,
+            "removed": 0
+          }
         },
         {
           "id": "bip-394:cada162a0a5dbc0361e5924be26952ee1b2d16b9",
@@ -13647,6 +13863,10 @@
             "body": false,
             "path": false,
             "adjuncts": []
+          },
+          "lines": {
+            "added": 1,
+            "removed": 1
           }
         }
       ],
@@ -13790,6 +14010,10 @@
             "body": false,
             "path": false,
             "adjuncts": []
+          },
+          "lines": {
+            "added": 1,
+            "removed": 1
           }
         }
       ],
@@ -14174,7 +14398,11 @@
             }
           ],
           "adjuncts": [],
-          "changes": null
+          "changes": null,
+          "lines": {
+            "added": 967,
+            "removed": 0
+          }
         }
       ],
       "lastObservedChange": {
@@ -14653,6 +14881,10 @@
             "body": true,
             "path": false,
             "adjuncts": []
+          },
+          "lines": {
+            "added": 4,
+            "removed": 0
           }
         }
       ],
@@ -15092,6 +15324,10 @@
             "body": false,
             "path": false,
             "adjuncts": []
+          },
+          "lines": {
+            "added": 1,
+            "removed": 1
           }
         }
       ],

@@ -15,9 +15,9 @@ export async function validateReleaseSnapshots(cwd = process.cwd()) {
   if (!sources || !projects || sources.provenance !== 'live' || projects.provenance !== 'live'
     || !only(sources, ['version', 'provenance', 'checkedAt', 'records'])
     || !sources.records.every(record => only(record, ['topicId', 'entryId', 'importer', 'primaryUrl', 'checkedAt', 'upstreamId', 'events', 'newEventIds', 'lastGoodAt', 'error', 'coverage', 'state', 'title', 'aliases'])
-      && record.events.every(event => only(event, ['id', 'upstreamId', 'kind', 'eventTime', 'primaryUrl', 'summary']))
+      && record.events.every(event => only(event, ['id', 'upstreamId', 'kind', 'eventTime', 'primaryUrl', 'summary', 'actor', 'revisionAt', 'lines']))
       && (record.error === null || only(record.error, ['code']))
-      && only(record.coverage, ['kind', 'endpoint', 'requests', 'limit', 'returned', 'totalKnown', 'complete', 'reason', 'deletionsObserved', 'hasNextPage'])
+      && only(record.coverage, ['kind', 'endpoint', 'requests', 'limit', 'returned', 'totalKnown', 'complete', 'reason', 'deletionsObserved', 'hasNextPage', 'revisionRequests'])
       && (record.aliases ?? []).every(alias => only(alias, ['url', 'messageId', 'state'])))) {
     throw new Error('Release requires validated live public snapshots with allowlisted fields.');
   }

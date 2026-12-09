@@ -47,6 +47,30 @@ test('public flags gate downstream requests; malformed/private/draft data never 
   }
 });
 
+test('Project contributors combine public names and handles by account ID, with item counts and opening dates', async () => {
+  const item = (id, type, login, accountId) => ({
+    ...rawItem, id, content_type: type,
+    content: { ...rawItem.content, html_url: `https://github.com/bitcoin/bitcoin/${type === 'Issue' ? 'issues' : 'pull'}/${id}`,
+      user: { id: accountId, login }, created_at: '2026-11-18T12:00:00Z' },
+  });
+  const items = [item(101,'PullRequest','old-handle',42), item(102,'Issue','actual-handle',42), item(103,'Issue','other-handle',43)];
+  const profiles = {
+    'actual-handle': { id: 42, login: 'actual-handle', name: 'Public Name', email: 'never persist' },
+    'other-handle': { id: 99, login: 'other-handle', name: 'Wrong account' },
+  };
+  const observed = await collectProjectSnapshot({ ...projectTransport({ items, profiles }), checkedAt: projectCheckedAt });
+  assert.equal(observed.items[0].author.name, 'Public Name');
+  assert.equal(observed.items[2].author.name, null);
+  const page = buildProjectPages(observed)['projects/index.html'];
+  assert.match(page, /Public Name \(@actual-handle\)/);
+  assert.match(page, /2 items · 1 PR · 1 issue · Last opened/);
+  assert.match(page, /1 item · 0 PRs · 1 issue/);
+  assert.doesNotMatch(JSON.stringify(observed), /never persist|Wrong account/);
+  const second = await collectProjectSnapshot({ ...projectTransport({ items }), previous: observed, checkedAt: projectLater });
+  assert.equal(second.items[1].author.name, 'Public Name');
+  assert.deepEqual(second.events, observed.events);
+});
+
 test('empty, partial, unavailable, stale and recovery remain distinct without deletion inference', async () => {
   const { current, empty, unavailable, stale } = await projectFixtures();
   assert.equal(empty.state, 'ok'); assert.equal(empty.coverage.hasNextPage, false); assert.deepEqual(empty.items, []);

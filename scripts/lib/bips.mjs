@@ -1,6 +1,7 @@
 import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import { posix } from 'node:path';
+import { publicName } from './contributions.mjs';
 
 export const BIP_REPOSITORY = 'https://github.com/bitcoin/bips';
 export const BIP_IMPORT_LIMITS = Object.freeze({ snapshots: 64, documents: 1024, documentBytes: 2 * 1024 * 1024 });
@@ -79,6 +80,35 @@ function changesBetween(previous, next) {
   };
 }
 
+function documentLineCounts(stats, before, after) {
+  if (!stats) return null;
+  const paths = new Set([before?.path, after?.path]);
+  const documentStats = stats.filter(({ path }) => paths.has(path));
+  if (!documentStats.length || documentStats.some((stat) => !stat.lines)) return null;
+  return documentStats.reduce((total, { lines }) => ({
+    added: total.added + lines.added, removed: total.removed + lines.removed,
+  }), { added: 0, removed: 0 });
+}
+
+function parseGitNumstat(output) {
+  const fields = output.split('\0');
+  fields.pop();
+  const rows = [];
+  for (let index = 0; index < fields.length; index++) {
+    const row = /^(\d+|-)\t(\d+|-)\t([\s\S]*)$/.exec(fields[index]);
+    if (!row) throw new Error('Invalid Git line counts');
+    let [, added, removed, path] = row;
+    if (!path) {
+      // -z emits separate old/new names for renames. Only count the destination once.
+      path = fields[index + 2];
+      index += 2;
+      if (!path) throw new Error('Missing Git rename destination');
+    }
+    if (numberedPath.test(path)) rows.push({ path, lines: added === '-' || removed === '-' ? null : { added: Number(added), removed: Number(removed) } });
+  }
+  return rows;
+}
+
 /** Snapshots are complete Git trees, oldest first; the first is observation, not creation. */
 export function buildBipCatalog(snapshots) {
   if (!Array.isArray(snapshots) || !snapshots.length || snapshots.length > BIP_IMPORT_LIMITS.snapshots) throw new Error('Provide 1–64 complete first-parent snapshots');
@@ -116,6 +146,7 @@ export function buildBipCatalog(snapshots) {
         const relatedPaths = new Set([...(before?.adjuncts ?? []), ...(after?.adjuncts ?? [])].map((file) => file.path));
         const changedAdjuncts = [...relatedPaths].filter((path) => previousTree.get(path)?.blob !== tree.get(path)?.blob || previousTree.get(path)?.mode !== tree.get(path)?.mode).sort();
         const diffPaths = [...(documentChanged ? [path] : []), ...changedAdjuncts];
+        const lines = index && documentChanged ? documentLineCounts(snapshot.stats, before, after) : null;
         record.history.push({
           id: `bip-${number}:${snapshot.commit}`, kind: index === 0 ? 'baseline' : !after ? 'absent' : !before ? records.has(number) ? 'reappeared' : 'first-seen' : 'revision',
           commit: snapshot.commit, parentCommit: index ? snapshot.parentCommit : null, committedAt: snapshot.committedAt,
@@ -127,7 +158,7 @@ export function buildBipCatalog(snapshots) {
           diffUrl: index && diffPaths.length ? diffUrl(snapshot.parentCommit, snapshot.commit, diffPaths[0]) : null,
           diffs: index ? diffPaths.map((path) => ({ path, url: diffUrl(snapshot.parentCommit, snapshot.commit, path) })) : [],
           adjuncts: after?.adjuncts ?? [],
-          changes,
+          changes, ...(lines ? { lines } : {}),
         });
         if (index) record.lastObservedChange = { commit: snapshot.commit, committedAt: snapshot.committedAt };
       }
@@ -156,7 +187,10 @@ export function buildBipCatalog(snapshots) {
       adjuncts: { numberedDirectoryFiles: adjunctCandidates.length, linkedFiles: associated.size, unassociatedFiles: adjunctCandidates.length - associated.size },
       history: { kind: 'bounded-first-parent-snapshots', baselineCommit: snapshots[0].commit, pin: pin.commit, snapshotCount: snapshots.length, transitionCount: snapshots.length - 1, parsedDocuments, complete: false, note: 'The baseline is an observation, not creation or last modification. Only changes between these consecutive first-parent snapshots are covered; side-branch commits and earlier history are not separately indexed.' },
     },
-    revisions: snapshots.map(({ commit, parentCommit, committedAt }, index) => ({ commit, parentCommit: index ? parentCommit : null, committedAt })),
+    revisions: snapshots.map(({ commit, parentCommit, committedAt, author, authoredAt, merge }, index) => ({
+      commit, parentCommit: index ? parentCommit : null, committedAt,
+      ...(index && author ? { author, authoredAt, merge } : {}),
+    })),
     proposals: [...records.values()].sort((a, b) => a.number - b.number),
   };
 }
@@ -171,8 +205,12 @@ export function importBipRepository({ repositoryPath, pin, snapshotCount = 33 })
   const commits = git('rev-list', '--first-parent', `--max-count=${snapshotCount}`, '--reverse', pin, '--').trim().split('\n');
   if (commits.length !== snapshotCount) throw new Error(`Requested ${snapshotCount} snapshots, found ${commits.length}; fetch sufficient history explicitly`);
   const contents = new Map();
-  const snapshots = commits.map((commit) => {
-    const [committedAt, parents] = git('show', '-s', '--format=%cI%n%P', commit, '--').trim().split('\n');
+  const snapshots = commits.map((commit, index) => {
+    const [committedAt, parents, authoredAt, shownAuthor] = git('show', '-s', '--format=%cI%x00%P%x00%aI%x00%an', commit, '--').trimEnd().split('\0');
+    const parentList = parents ? parents.split(' ') : [];
+    const parentCommit = parentList[0] ?? null;
+    const author = publicName(shownAuthor);
+    const stats = index ? parseGitNumstat(git('diff', '--numstat', '-z', '--find-renames=50%', '--no-ext-diff', '--no-textconv', parentCommit, commit, '--')) : null;
     const files = git('ls-tree', '-r', '-z', commit).split('\0').filter(Boolean).map((entry) => {
       const match = /^(\d+) (blob) ([a-f0-9]{40})\t([\s\S]+)$/.exec(entry);
       if (!match) throw new Error(`Unsupported Git tree entry at ${commit}`);
@@ -184,7 +222,7 @@ export function importBipRepository({ repositoryPath, pin, snapshotCount = 33 })
       }
       return file;
     });
-    return { commit, parentCommit: parents?.split(' ')[0] ?? null, committedAt, files };
+    return { commit, parentCommit, committedAt, author, authoredAt, merge: parentList.length > 1, stats, files };
   });
   return buildBipCatalog(snapshots);
 }

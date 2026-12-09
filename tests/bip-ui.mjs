@@ -157,7 +157,12 @@ test('BIP lookup and detail work under a deployment subpath across widths, enlar
           assert.equal(keyboard.statusLabelInAccessibilityTree, true);
           screenshot = await capture(`${name}-number-${selected.number}.png`);
           assert.equal((await layout()).horizontalOverflow, false);
-          await key('Tab', 'Tab', 9); await key('Tab', 'Tab', 9); await key('Tab', 'Tab', 9);
+          await key('Tab', 'Tab', 9); await key('Tab', 'Tab', 9);
+          if (await evaluate('Boolean(document.querySelector(".contributions summary"))')) {
+            await key('Tab', 'Tab', 9);
+            assert.match((await focus()).text, /BIP revision authors/);
+          }
+          await key('Tab', 'Tab', 9);
           keyboard.proposal = await focus(); assert.equal(keyboard.proposal.href, `./${selected.number}/`); assert.equal(keyboard.proposal.visible, true);
           const loaded = protocol.wait('Page.loadEventFired', sessionId); await key('Enter', 'Enter', 13); await loaded;
           assert.equal(await evaluate('location.pathname'), `${prefix}/bips/${selected.number}/`);

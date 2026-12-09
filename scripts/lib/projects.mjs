@@ -2,6 +2,7 @@ import * as fs from 'node:fs/promises';
 import { createHash, randomUUID } from 'node:crypto';
 import { dirname, basename, join, resolve } from 'node:path';
 import { inspectRestProject, inspectRestItems, PROJECT_REST_URL } from './project-probe.mjs';
+import { publicAccount, validAccount } from './contributions.mjs';
 
 export const PROJECT_URL = 'https://github.com/orgs/bitcoin/projects/8';
 export const PROJECT_REPOSITORY_URL = 'https://api.github.com/repos/bitcoin/bitcoin';
@@ -26,8 +27,10 @@ export function validateProjectSnapshot(snapshot) {
   if (snapshot.state === 'ok' && snapshot.error !== null) invalid();
   const ids = new Set();
   for (const item of snapshot.items) {
-    if (!only(item,['id','title','url','repository','repositoryPublic','labels','updatedAt']) || typeof item.id !== 'string' || !/^\d+$/.test(item.id) || ids.has(item.id) || !itemUrl(item.url) || item.repository !== 'bitcoin/bitcoin' || item.repositoryPublic !== true || typeof item.title !== 'string'
+    if (!only(item,['id','title','url','repository','repositoryPublic','labels','updatedAt','author','openedAt']) || typeof item.id !== 'string' || !/^\d+$/.test(item.id) || ids.has(item.id) || !itemUrl(item.url) || item.repository !== 'bitcoin/bitcoin' || item.repositoryPublic !== true || typeof item.title !== 'string'
       || !Array.isArray(item.labels) || item.labels.length > 20 || !item.labels.every((label) => typeof label === 'string') || !iso(item.updatedAt)) invalid();
+    if (item.author !== undefined && (!validAccount(item.author) || !item.author.id)) invalid();
+    if (item.openedAt !== undefined && !iso(item.openedAt)) invalid();
     ids.add(item.id);
   }
   const eventIds = new Set();
@@ -80,6 +83,23 @@ async function request(url, fetchImpl, { timeoutMs, maxBytes }) {
   finally { clearTimeout(timer); }
 }
 
+async function enrichAuthors(items, previous, fetchImpl, limits) {
+  const known = new Map((previous?.items ?? []).filter((item) => item.author?.name).map(({ author }) => [author.id, author]));
+  for (const { author } of items) if (author?.name) known.set(author.id, author);
+  const authors = new Map(items.filter((item) => item.author).map(({ author }) => [author.id, author]));
+  const lookup = [...authors.values()].filter((author) => !known.has(author.id)).slice(0, 4);
+  await Promise.allSettled(lookup.map(async (author) => {
+    const url = `https://api.github.com/users/${encodeURIComponent(author.handle)}`;
+    const { body } = await request(url, fetchImpl, { ...limits, timeoutMs: Math.min(limits.timeoutMs, 2000) });
+    const profile = publicAccount(body?.login, body?.name, body?.id);
+    if (profile?.id === author.id && profile.name) known.set(author.id, profile);
+  }));
+  // Profiles are optional public display labels. Source-authored item counts survive lookup failure.
+  for (const { author } of items) {
+    if (author && !author.name && known.has(author.id)) author.name = known.get(author.id).name;
+  }
+}
+
 /** Fixed public board and repository allowlist. No credentials or pagination. */
 export async function collectProjectSnapshot({ previous = null, checkedAt = new Date().toISOString(), provenance = 'live', fetchImpl = fetch, limits = {} } = {}) {
   const bounded = { timeoutMs: 10000, maxBytes: 1048576, ...limits };
@@ -97,8 +117,13 @@ export async function collectProjectSnapshot({ previous = null, checkedAt = new 
     const items = response.body.map((raw) => {
       const proof = inspectRestItems({ status: 200, body: [raw], projectPublic: true, repositoryPublic: true, hasNextPage: response.hasNextPage });
       if (!proof.linkedItem || !Number.isFinite(Date.parse(proof.linkedItem.updatedAt))) throw Object.assign(new Error('Public Core item unverified'), { code: 'invalid-data' });
-      return { ...proof.linkedItem, labels: [...proof.linkedItem.labels].sort(), updatedAt: new Date(proof.linkedItem.updatedAt).toISOString() };
+      const { user, created_at: opened } = raw.content;
+      const author = publicAccount(user?.login, user?.name, user?.id);
+      return { ...proof.linkedItem, labels: [...proof.linkedItem.labels].sort(), updatedAt: new Date(proof.linkedItem.updatedAt).toISOString(),
+        ...(author?.id ? { author } : {}),
+        ...(typeof opened === 'string' && Number.isFinite(Date.parse(opened)) ? { openedAt: new Date(opened).toISOString() } : {}) };
     });
+    await enrichAuthors(items, previous, fetchImpl, bounded);
     const events = [...(previous?.events ?? [])];
     for (const item of items) {
       const historical = [...events].reverse().find((event) => event.id.startsWith(`${item.id}:`));
