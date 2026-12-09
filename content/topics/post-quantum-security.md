@@ -37,6 +37,20 @@ Date: 2026-11-20
 
 Read Dryja's recovery framework alongside the migration proposals and follow its revisions and discussion on Delving Bitcoin.
 
+## fireblocks-pqb-announcement
+[Introducing Post-Quantum Bitcoin (PQB)](https://www.fireblocks.com/blog/post-quantum-bitcoin-pqb-launch)
+Attribution: Oren Yomtov, Fireblocks
+Date: 2026-12-01
+
+Compare Fireblocks’ hash-based transaction design under current Bitcoin consensus rules with proposals that require a protocol upgrade. The announcement also explains why ordinary relay policy requires direct miner submission.
+
+## fireblocks-pqb-repository
+[Fireblocks PQB repository](https://github.com/fireblocks-labs/pqb)
+Attribution: Fireblocks Labs and PQB contributors
+Importer: github
+
+Follow changes to the reference implementation and whitepaper through the repository’s default-branch commits.
+
 ## x-article-candidate
 [X article candidate 2128649777311064065](https://x.com/i/articles/2128649777311064065)
 Status: draft

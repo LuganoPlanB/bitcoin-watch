@@ -54,7 +54,7 @@ test('public preview escapes curator prose and excludes the entire draft entry',
   const html = buildTopicPreviews([topic])['topics/post-quantum-security/index.html'];
   assert.match(html, /&lt;script&gt;/);
   assert.match(html, /&lt;img/);
-  assert.equal((html.match(/<li id=/g) ?? []).length, 4);
+  assert.equal((html.match(/<li id=/g) ?? []).length, 6);
   assert.doesNotMatch(html, /<script|<img|2128649777311064065|x-article-candidate|i\/articles/);
   assert.match(html, /https:\/\/groups\.google\.com\/g\/bitcoindev\/c\/252W5Cz6B6o\/m\/cl8Ng_3SCAAJ/);
 });
@@ -76,7 +76,7 @@ test('Markdown-only PR rehearsal adds a plain link, reorders sources, builds a s
   const files = await outputFiles(join(root, '_site'));
   assert.deepEqual(Object.keys(files), ['assets/bip-search.js', 'assets/fonts/inter-latin.woff2', 'assets/fonts/OFL.txt', 'assets/research.css', 'index.html', 'projects/index.html', 'forum/index.html', 'forum/categories/index.html', 'forum/tags/index.html', 'forum/people/index.html', 'forum/reactions/index.html', 'topics/example-research/index.html', 'topics/post-quantum-security/index.html', 'bips/index.html', ...bips.proposals.map((proposal) => `bips/${proposal.number}/index.html`)].sort((a, b) => a.localeCompare(b, 'en')));
   const html = files['topics/post-quantum-security/index.html'];
-  assert.deepEqual([...html.matchAll(/<li id="([^"]+)"/g)].map((match) => match[1]), ['commit-reveal', 'cryptography-upgrade', 'commit-delay-reveal', 'tadge-dryja-post', 'additional-plain-link']);
+  assert.deepEqual([...html.matchAll(/<li id="([^"]+)"/g)].map((match) => match[1]), ['commit-reveal', 'cryptography-upgrade', 'commit-delay-reveal', 'tadge-dryja-post', 'fireblocks-pqb-announcement', 'fireblocks-pqb-repository', 'additional-plain-link']);
   assert.match(html, /A plain link added in a Markdown-only contribution/);
   assert.match(files['topics/example-research/index.html'], /Your name or editorial team/);
 

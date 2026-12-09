@@ -254,6 +254,7 @@ test('collection and replay preserve Markdown bytes, stable IDs, notes and curat
     'https://delvingbitcoin.org/t/3338.json': await fixture('delving-topic.json'),
     'https://delvingbitcoin.org/t/2419.json': JSON.stringify(secondTopic),
     'https://delvingbitcoin.org/t/3099.json': JSON.stringify({ id: 3099, title: 'Post Quantum Recovery Framework', post_stream: { posts: [], stream: [] } }),
+    'https://api.github.com/repos/fireblocks-labs/pqb/commits?per_page=30&page=1': await fixture('github-commits.json'),
     [`${candidate}raw`]: (await fixture('mail.eml')).replace('proposal@example.org', 'd7e18968-01c8-4005-bcb4-4c770e9f7f55n@googlegroups.com'),
   });
   const first = await readTopicSources([topic], { ...fake, config, checkedAt });
@@ -261,12 +262,12 @@ test('collection and replay preserve Markdown bytes, stable IDs, notes and curat
   assert.deepEqual(replay.map((source) => source.events), first.map((source) => source.events));
   assert.deepEqual(topic, before);
   assert.equal(await readFile(path, 'utf8'), markdown);
-  assert.deepEqual(replay.map((source) => source.entryId), ['cryptography-upgrade', 'commit-reveal', 'commit-delay-reveal', 'tadge-dryja-post']);
+  assert.deepEqual(replay.map((source) => source.entryId), ['cryptography-upgrade', 'commit-reveal', 'commit-delay-reveal', 'tadge-dryja-post', 'fireblocks-pqb-announcement', 'fireblocks-pqb-repository']);
   assert.ok(replay.every((source) => !Object.hasOwn(source, 'notes')));
   topic.entries.reverse();
   topic.entries.find((source) => source.id === 'cryptography-upgrade').notes = ['New editorial note'];
   const reordered = await readTopicSources([topic], { ...fake, config, checkedAt: later, previous: first });
-  assert.deepEqual(reordered.map((source) => source.entryId), ['tadge-dryja-post', 'commit-delay-reveal', 'commit-reveal', 'cryptography-upgrade']);
+  assert.deepEqual(reordered.map((source) => source.entryId), ['fireblocks-pqb-repository', 'fireblocks-pqb-announcement', 'tadge-dryja-post', 'commit-delay-reveal', 'commit-reveal', 'cryptography-upgrade']);
   assert.deepEqual(reordered.find((source) => source.entryId === 'cryptography-upgrade').events, first[0].events);
   assert.deepEqual(topic.entries.find((source) => source.id === 'cryptography-upgrade').notes, ['New editorial note']);
 });

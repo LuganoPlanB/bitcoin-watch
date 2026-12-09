@@ -26,7 +26,7 @@ async function scratch(t) {
 test('successful source snapshots separate upstream events, newly observed IDs and last-good checks', async () => {
   const { first } = await syntheticSnapshotCase();
   assert.equal(first.provenance, 'synthetic');
-  assert.equal(first.records.length, 4);
+  assert.equal(first.records.length, 6);
   assert.equal(upgrade(first).lastGoodAt, times[0]);
   assert.equal(upgrade(first).events[0].eventTime, '2026-12-07T10:00:00.000Z');
   assert.equal(upgrade(first).newEventIds.length, 2);
@@ -282,7 +282,7 @@ test('explicit refresh CLI persists partial outcomes and returns failure without
   const saved = await loadSourceSnapshot(path);
   assert.equal(upgrade(saved).state, 'unavailable');
   assert.equal(reveal(saved).state, 'ok');
-  assert.equal(saved.records.length, 4);
+  assert.equal(saved.records.length, 6);
   assert.equal(await fs.readFile(join(root, 'content/topics/post-quantum-security.md'), 'utf8'), seedMarkdown);
   await assert.rejects(fs.stat(`${path}.lock`), { code: 'ENOENT' });
 });

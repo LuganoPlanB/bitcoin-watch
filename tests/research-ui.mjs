@@ -68,6 +68,8 @@ test('research routes preserve reading order, wrap, focus and direct links acros
     'https://delvingbitcoin.org/t/commit-reveal-for-pq-migration/2419',
     'https://groups.google.com/g/bitcoindev/c/252W5Cz6B6o/m/cl8Ng_3SCAAJ',
     'https://delvingbitcoin.org/t/post-quantum-recovery-framework/3099',
+    'https://www.fireblocks.com/blog/post-quantum-bitcoin-pqb-launch',
+    'https://github.com/fireblocks-labs/pqb',
   ];
   const activations = [];
   const activityUrls = new Set();
@@ -111,7 +113,7 @@ test('research routes preserve reading order, wrap, focus and direct links acros
     return { file: name, bytes: bytes.length, sha256: createHash('sha256').update(bytes).digest('hex'), imageWidth: width, imageHeight: height };
   };
   const cells = [];
-  const expectedOrder = ['cryptography-upgrade', 'commit-reveal', 'commit-delay-reveal', 'tadge-dryja-post'];
+  const expectedOrder = ['cryptography-upgrade', 'commit-reveal', 'commit-delay-reveal', 'tadge-dryja-post', 'fireblocks-pqb-announcement', 'fireblocks-pqb-repository'];
   try {
     for (const [route, path] of [['home', '/'], ['dossier', '/topics/post-quantum-security/']]) {
       for (const width of [390, 1440]) for (const textScale of [1, 2]) for (const theme of ['light', 'dark']) {
@@ -200,5 +202,7 @@ test('research routes preserve reading order, wrap, focus and direct links acros
     await writeFile(join(evidence, 'matrix.json'), `${JSON.stringify({ browser, browserVersion: await protocol.send('Browser.getVersion'), arguments: args.map((arg) => arg.startsWith('--user-data-dir=') ? '--user-data-dir=<fresh owned profile>' : arg), sandboxDisabled: false, textMethod: 'root font-size 100%/200%, computed 16px/32px; viewport and device scale unchanged', externalLinks: 'Keyboard activation intercepted at request boundary with offline destination fixtures; no upstream content verification', servedFiles, cells, activations, errors }, null, 2)}\n`);
   }
   assert.equal(cells.length, 16);
-  assert.equal(activations.length, 32 + cells.filter((cell) => cell.route === 'dossier' && cell.observed.activity.length).length);
+  const dossierCells = cells.filter((cell) => cell.route === 'dossier');
+  const activityActivations = dossierCells.filter((cell) => cell.observed.activity.length).length;
+  assert.equal(activations.length, dossierCells.length * approvedUrls.length + activityActivations);
 });
