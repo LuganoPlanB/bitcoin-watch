@@ -1,13 +1,598 @@
 {
   "version": 1,
   "provenance": "live",
-  "checkedAt": "2026-12-09T17:48:58.404Z",
-  "lastGoodAt": "2026-12-09T17:48:58.404Z",
+  "checkedAt": "2026-12-10T03:13:10.894Z",
+  "lastGoodAt": "2026-12-10T03:13:10.894Z",
   "coverageSince": "2026-12-06T06:06:50.864Z",
   "categoriesAt": "2026-12-09T10:17:48.400Z",
-  "lastPostId": 9761,
+  "lastPostId": 9820,
   "error": null,
   "posts": [
+    {
+      "id": 9820,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 134,
+      "author": {
+        "handle": "Ajian",
+        "name": "Ajian",
+        "id": 56
+      },
+      "createdAt": "2026-12-10T03:10:14.728Z",
+      "positive": 0
+    },
+    {
+      "id": 9819,
+      "topicId": 3473,
+      "categoryId": 7,
+      "slug": "hybrid-post-quantum-onion-routing-for-lightning-network",
+      "title": "Hybrid Post Quantum Onion Routing for Lightning Network",
+      "number": 1,
+      "author": {
+        "handle": "roasbeef",
+        "name": null,
+        "id": 143
+      },
+      "createdAt": "2026-12-10T02:36:38.628Z",
+      "positive": 0
+    },
+    {
+      "id": 9818,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 133,
+      "author": {
+        "handle": "shinobi",
+        "name": "Shinobi",
+        "id": 1153
+      },
+      "createdAt": "2026-12-10T02:17:15.766Z",
+      "positive": 0
+    },
+    {
+      "id": 9814,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 132,
+      "author": {
+        "handle": "cora",
+        "name": null,
+        "id": 2025
+      },
+      "createdAt": "2026-12-10T01:47:01.014Z",
+      "positive": 0
+    },
+    {
+      "id": 9813,
+      "topicId": 3451,
+      "categoryId": 7,
+      "slug": "roundtable-a-protocol-for-multisig-coordination-over-public-nostr-relays",
+      "title": "RoundTable: a protocol for multisig coordination over public Nostr relays",
+      "number": 2,
+      "author": {
+        "handle": "Anzus_GemWallet",
+        "name": "Anzus",
+        "id": 1377
+      },
+      "createdAt": "2026-12-10T01:40:41.951Z",
+      "positive": 0
+    },
+    {
+      "id": 9811,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 131,
+      "author": {
+        "handle": "bruno",
+        "name": "Bruno Garcia",
+        "id": 72
+      },
+      "createdAt": "2026-12-10T01:36:37.458Z",
+      "positive": 0
+    },
+    {
+      "id": 9810,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 130,
+      "author": {
+        "handle": "cora",
+        "name": null,
+        "id": 2025
+      },
+      "createdAt": "2026-12-10T01:35:14.865Z",
+      "positive": 2
+    },
+    {
+      "id": 9808,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 129,
+      "author": {
+        "handle": "reiartur",
+        "name": null,
+        "id": 1954
+      },
+      "createdAt": "2026-12-10T01:29:27.593Z",
+      "positive": 0
+    },
+    {
+      "id": 9807,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 128,
+      "author": {
+        "handle": "pyth",
+        "name": null,
+        "id": 834
+      },
+      "createdAt": "2026-12-10T01:29:06.792Z",
+      "positive": 1
+    },
+    {
+      "id": 9805,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 127,
+      "author": {
+        "handle": "leoxbt",
+        "name": "LEO",
+        "id": 1973
+      },
+      "createdAt": "2026-12-10T01:28:56.210Z",
+      "positive": 1
+    },
+    {
+      "id": 9803,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 126,
+      "author": {
+        "handle": "fmg75",
+        "name": "fmg75",
+        "id": 1933
+      },
+      "createdAt": "2026-12-10T01:28:36.149Z",
+      "positive": 0
+    },
+    {
+      "id": 9802,
+      "topicId": 3459,
+      "categoryId": 7,
+      "slug": "simply-modernized-bitcoin-cryptography",
+      "title": "Simply Modernized Bitcoin Cryptography",
+      "number": 3,
+      "author": {
+        "handle": "cykros",
+        "name": "Cykros",
+        "id": 1959
+      },
+      "createdAt": "2026-12-10T00:42:10.261Z",
+      "positive": 0
+    },
+    {
+      "id": 9801,
+      "topicId": 3288,
+      "categoryId": 7,
+      "slug": "separate-leaf-types-for-ecc-and-pqc-scripts",
+      "title": "Separate leaf types for ECC and PQC scripts",
+      "number": 20,
+      "author": {
+        "handle": "cykros",
+        "name": "Cykros",
+        "id": 1959
+      },
+      "createdAt": "2026-12-10T00:17:22.914Z",
+      "positive": 0
+    },
+    {
+      "id": 9800,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 125,
+      "author": {
+        "handle": "real-or-random",
+        "name": "Tim Ruffing",
+        "id": 340
+      },
+      "createdAt": "2026-12-10T00:03:32.344Z",
+      "positive": 3
+    },
+    {
+      "id": 9793,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 124,
+      "author": {
+        "handle": "davidgumberg",
+        "name": "David Gumberg",
+        "id": 315
+      },
+      "createdAt": "2026-12-09T22:52:06.931Z",
+      "positive": 0
+    },
+    {
+      "id": 9792,
+      "topicId": 3459,
+      "categoryId": 7,
+      "slug": "simply-modernized-bitcoin-cryptography",
+      "title": "Simply Modernized Bitcoin Cryptography",
+      "number": 2,
+      "author": {
+        "handle": "moonsettler",
+        "name": "moonsettler",
+        "id": 48
+      },
+      "createdAt": "2026-12-09T22:35:15.945Z",
+      "positive": 0
+    },
+    {
+      "id": 9791,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 123,
+      "author": {
+        "handle": "Faycal",
+        "name": null,
+        "id": 2026
+      },
+      "createdAt": "2026-12-09T22:26:44.727Z",
+      "positive": 1
+    },
+    {
+      "id": 9790,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 122,
+      "author": {
+        "handle": "erickcestari",
+        "name": "erickcestari",
+        "id": 868
+      },
+      "createdAt": "2026-12-09T22:19:36.585Z",
+      "positive": 2
+    },
+    {
+      "id": 9789,
+      "topicId": 3288,
+      "categoryId": 7,
+      "slug": "separate-leaf-types-for-ecc-and-pqc-scripts",
+      "title": "Separate leaf types for ECC and PQC scripts",
+      "number": 19,
+      "author": {
+        "handle": "seduless",
+        "name": "seduless",
+        "id": 2029
+      },
+      "createdAt": "2026-12-09T21:58:08.509Z",
+      "positive": 0
+    },
+    {
+      "id": 9788,
+      "topicId": 3459,
+      "categoryId": 7,
+      "slug": "simply-modernized-bitcoin-cryptography",
+      "title": "Simply Modernized Bitcoin Cryptography",
+      "number": 1,
+      "author": {
+        "handle": "dr-orlovsky",
+        "name": "Dr. Maxim Orlovsky",
+        "id": 482
+      },
+      "createdAt": "2026-12-09T21:41:56.278Z",
+      "positive": 2
+    },
+    {
+      "id": 9786,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 121,
+      "author": {
+        "handle": "dr-orlovsky",
+        "name": "Dr. Maxim Orlovsky",
+        "id": 482
+      },
+      "createdAt": "2026-12-09T21:33:14.634Z",
+      "positive": 0
+    },
+    {
+      "id": 9783,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 120,
+      "author": {
+        "handle": "shinobi",
+        "name": "Shinobi",
+        "id": 1153
+      },
+      "createdAt": "2026-12-09T20:41:19.784Z",
+      "positive": 0
+    },
+    {
+      "id": 9782,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 119,
+      "author": {
+        "handle": "kdmukai",
+        "name": "Keith Mukai",
+        "id": 1739
+      },
+      "createdAt": "2026-12-09T20:19:50.733Z",
+      "positive": 0
+    },
+    {
+      "id": 9781,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 118,
+      "author": {
+        "handle": "janb84",
+        "name": null,
+        "id": 686
+      },
+      "createdAt": "2026-12-09T20:16:05.041Z",
+      "positive": 1
+    },
+    {
+      "id": 9780,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 117,
+      "author": {
+        "handle": "jamesob",
+        "name": "James O'Beirne",
+        "id": 9
+      },
+      "createdAt": "2026-12-09T20:09:29.122Z",
+      "positive": 4
+    },
+    {
+      "id": 9779,
+      "topicId": 3446,
+      "categoryId": 7,
+      "slug": "empirical-block-space-latency-benchmarks-for-post-quantum-signatures-under-bip-360-depth-1-p2mr-reproducible-offline-rust-cli",
+      "title": "Empirical Block-Space & Latency Benchmarks for Post-Quantum Signatures Under BIP-360 Depth-1 P2MR (Reproducible Offline Rust CLI)",
+      "number": 4,
+      "author": {
+        "handle": "Faycal",
+        "name": null,
+        "id": 2026
+      },
+      "createdAt": "2026-12-09T20:04:15.176Z",
+      "positive": 0
+    },
+    {
+      "id": 9778,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 116,
+      "author": {
+        "handle": "jonasnick",
+        "name": null,
+        "id": 632
+      },
+      "createdAt": "2026-12-09T19:54:16.741Z",
+      "positive": 0
+    },
+    {
+      "id": 9777,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 115,
+      "author": {
+        "handle": "zipadoodlez",
+        "name": "Khaled J",
+        "id": 2027
+      },
+      "createdAt": "2026-12-09T19:40:19.791Z",
+      "positive": 0
+    },
+    {
+      "id": 9776,
+      "topicId": 3446,
+      "categoryId": 7,
+      "slug": "empirical-block-space-latency-benchmarks-for-post-quantum-signatures-under-bip-360-depth-1-p2mr-reproducible-offline-rust-cli",
+      "title": "Empirical Block-Space & Latency Benchmarks for Post-Quantum Signatures Under BIP-360 Depth-1 P2MR (Reproducible Offline Rust CLI)",
+      "number": 3,
+      "author": {
+        "handle": "mansonz",
+        "name": "user1",
+        "id": 1387
+      },
+      "createdAt": "2026-12-09T19:33:40.896Z",
+      "positive": 0
+    },
+    {
+      "id": 9775,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 114,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-09T19:26:00.387Z",
+      "positive": 0
+    },
+    {
+      "id": 9773,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 113,
+      "author": {
+        "handle": "achow101",
+        "name": "Ava Chow",
+        "id": 165
+      },
+      "createdAt": "2026-12-09T19:05:13.327Z",
+      "positive": 4
+    },
+    {
+      "id": 9772,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 112,
+      "author": {
+        "handle": "vostrnad",
+        "name": "Vojtěch Strnad",
+        "id": 227
+      },
+      "createdAt": "2026-12-09T18:55:12.624Z",
+      "positive": 1
+    },
+    {
+      "id": 9771,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 111,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-09T18:50:29.982Z",
+      "positive": 3
+    },
+    {
+      "id": 9770,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 110,
+      "author": {
+        "handle": "pzafonte",
+        "name": null,
+        "id": 1805
+      },
+      "createdAt": "2026-12-09T18:50:16.527Z",
+      "positive": 0
+    },
+    {
+      "id": 9769,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 109,
+      "author": {
+        "handle": "jesseposner",
+        "name": "Jesse Posner",
+        "id": 860
+      },
+      "createdAt": "2026-12-09T18:29:46.194Z",
+      "positive": 4
+    },
+    {
+      "id": 9767,
+      "topicId": 3454,
+      "categoryId": 7,
+      "slug": "reducing-the-stateless-shrincs-signature-size-constructions-trade-offs-and-open-research",
+      "title": "Reducing the stateless SHRINCS signature size: constructions, trade-offs, and open research",
+      "number": 1,
+      "author": {
+        "handle": "Faycal",
+        "name": null,
+        "id": 2026
+      },
+      "createdAt": "2026-12-09T18:28:04.819Z",
+      "positive": 0
+    },
+    {
+      "id": 9765,
+      "topicId": 3228,
+      "categoryId": 7,
+      "slug": "practical-quantum-safe-bitcoin",
+      "title": "Practical Quantum Safe Bitcoin",
+      "number": 4,
+      "author": {
+        "handle": "sorukumar",
+        "name": "Saurabh Kumar",
+        "id": 270
+      },
+      "createdAt": "2026-12-09T18:15:37.100Z",
+      "positive": 1
+    },
+    {
+      "id": 9764,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 108,
+      "author": {
+        "handle": "Kev",
+        "name": null,
+        "id": 2028
+      },
+      "createdAt": "2026-12-09T18:12:10.852Z",
+      "positive": 2
+    },
+    {
+      "id": 9763,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 107,
+      "author": {
+        "handle": "jesseposner",
+        "name": "Jesse Posner",
+        "id": 860
+      },
+      "createdAt": "2026-12-09T18:11:02.583Z",
+      "positive": 0
+    },
     {
       "id": 9761,
       "topicId": 3338,
@@ -21,7 +606,7 @@
         "id": 1926
       },
       "createdAt": "2026-12-09T17:47:51.496Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 9760,
@@ -36,7 +621,7 @@
         "id": 1079
       },
       "createdAt": "2026-12-09T17:44:55.802Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 9759,
@@ -66,7 +651,7 @@
         "id": 860
       },
       "createdAt": "2026-12-09T17:34:55.670Z",
-      "positive": 3
+      "positive": 4
     },
     {
       "id": 9757,
@@ -111,7 +696,7 @@
         "id": 2027
       },
       "createdAt": "2026-12-09T17:02:21.139Z",
-      "positive": 1
+      "positive": 2
     },
     {
       "id": 9754,
@@ -126,7 +711,7 @@
         "id": 343
       },
       "createdAt": "2026-12-09T16:58:58.608Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 9751,
@@ -141,7 +726,7 @@
         "id": 2025
       },
       "createdAt": "2026-12-09T16:31:56.872Z",
-      "positive": 0
+      "positive": 2
     },
     {
       "id": 9749,
@@ -156,7 +741,7 @@
         "id": 754
       },
       "createdAt": "2026-12-09T15:43:04.304Z",
-      "positive": 4
+      "positive": 6
     },
     {
       "id": 9747,
@@ -3007,6 +3592,40 @@
           "id": 21,
           "slug": "psbt",
           "name": "psbt"
+        }
+      ]
+    },
+    {
+      "id": 3473,
+      "tags": []
+    },
+    {
+      "id": 3459,
+      "tags": [
+        {
+          "id": 3,
+          "slug": "softfork",
+          "name": "softfork"
+        },
+        {
+          "id": 39,
+          "slug": "post-quantum",
+          "name": "post-quantum"
+        }
+      ]
+    },
+    {
+      "id": 3454,
+      "tags": [
+        {
+          "id": 3,
+          "slug": "softfork",
+          "name": "softfork"
+        },
+        {
+          "id": 39,
+          "slug": "post-quantum",
+          "name": "post-quantum"
         }
       ]
     }
