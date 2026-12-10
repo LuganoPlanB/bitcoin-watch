@@ -2,8 +2,8 @@
   "version": 1,
   "projectUrl": "https://github.com/orgs/bitcoin/projects/8",
   "provenance": "live",
-  "checkedAt": "2026-12-10T03:13:09.741Z",
-  "lastGoodAt": "2026-12-10T03:13:09.741Z",
+  "checkedAt": "2026-12-10T22:55:26.193Z",
+  "lastGoodAt": "2026-12-10T22:55:26.193Z",
   "board": {
     "public": true,
     "number": 8,
@@ -36,10 +36,9 @@
       "repositoryPublic": true,
       "labels": [
         "CI failed",
-        "IPC",
-        "Needs rebase"
+        "IPC"
       ],
-      "updatedAt": "2026-12-08T17:17:14.000Z",
+      "updatedAt": "2026-12-10T17:55:24.000Z",
       "author": {
         "handle": "ryanofsky",
         "name": "Ryan Ofsky",
@@ -573,6 +572,22 @@
       "observedAt": "2026-12-08T22:39:43.983Z",
       "upstreamUpdatedAt": "2026-12-08T22:29:41.000Z",
       "changes": [
+        "Upstream item timestamp"
+      ]
+    },
+    {
+      "id": "109981376:9e8a3600e43b705cfe8c7b281dc4226a2d38cee0dad986518b1bab54632ef8d9",
+      "kind": "change-observed",
+      "title": "ipc: add windows support",
+      "url": "https://github.com/bitcoin/bitcoin/pull/32387",
+      "labels": [
+        "CI failed",
+        "IPC"
+      ],
+      "observedAt": "2026-12-10T22:55:26.193Z",
+      "upstreamUpdatedAt": "2026-12-10T17:55:24.000Z",
+      "changes": [
+        "Labels",
         "Upstream item timestamp"
       ]
     }

@@ -1,13 +1,1993 @@
 {
   "version": 1,
   "provenance": "live",
-  "checkedAt": "2026-12-10T03:13:10.894Z",
-  "lastGoodAt": "2026-12-10T03:13:10.894Z",
+  "checkedAt": "2026-12-10T22:55:27.304Z",
+  "lastGoodAt": "2026-12-10T22:55:27.304Z",
   "coverageSince": "2026-12-06T06:06:50.864Z",
   "categoriesAt": "2026-12-09T10:17:48.400Z",
-  "lastPostId": 9820,
+  "lastPostId": 10007,
   "error": null,
   "posts": [
+    {
+      "id": 10007,
+      "topicId": 2158,
+      "categoryId": 7,
+      "slug": "shrincs-324-byte-stateful-post-quantum-signatures-with-static-backups",
+      "title": "SHRINCS: 324-byte stateful post-quantum signatures with static backups",
+      "number": 28,
+      "author": {
+        "handle": "moonsettler",
+        "name": "moonsettler",
+        "id": 48
+      },
+      "createdAt": "2026-12-10T22:49:23.323Z",
+      "positive": 0
+    },
+    {
+      "id": 10003,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 182,
+      "author": {
+        "handle": "21Fruits",
+        "name": "21 Fruits",
+        "id": 2071
+      },
+      "createdAt": "2026-12-10T22:14:37.807Z",
+      "positive": 0
+    },
+    {
+      "id": 9999,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 55,
+      "author": {
+        "handle": "rajwinder",
+        "name": null,
+        "id": 2068
+      },
+      "createdAt": "2026-12-10T21:54:49.792Z",
+      "positive": 0
+    },
+    {
+      "id": 9998,
+      "topicId": 3514,
+      "categoryId": 6,
+      "slug": "why-users-won-t-migrate-from-secp256k1",
+      "title": "Why users won’t migrate from secp256k1",
+      "number": 1,
+      "author": {
+        "handle": "seed-cat",
+        "name": "Seed Cat",
+        "id": 1365
+      },
+      "createdAt": "2026-12-10T21:38:24.990Z",
+      "positive": 0
+    },
+    {
+      "id": 9996,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 181,
+      "author": {
+        "handle": "21Fruits",
+        "name": "21 Fruits",
+        "id": 2071
+      },
+      "createdAt": "2026-12-10T21:35:26.640Z",
+      "positive": 0
+    },
+    {
+      "id": 9992,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 180,
+      "author": {
+        "handle": "21Fruits",
+        "name": "21 Fruits",
+        "id": 2071
+      },
+      "createdAt": "2026-12-10T21:08:53.783Z",
+      "positive": 0
+    },
+    {
+      "id": 9991,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 54,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-10T21:00:32.321Z",
+      "positive": 0
+    },
+    {
+      "id": 9990,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 179,
+      "author": {
+        "handle": "Phlebas",
+        "name": null,
+        "id": 1842
+      },
+      "createdAt": "2026-12-10T20:59:28.702Z",
+      "positive": 0
+    },
+    {
+      "id": 9987,
+      "topicId": 3508,
+      "categoryId": 7,
+      "slug": "back-of-the-clanker-math-attacking-eec-takes-how-long-and-costs-how-much",
+      "title": "Back of the Clanker Math: Attacking EEC takes how long and costs how much?",
+      "number": 1,
+      "author": {
+        "handle": "028559d218",
+        "name": null,
+        "id": 2069
+      },
+      "createdAt": "2026-12-10T20:40:57.838Z",
+      "positive": 0
+    },
+    {
+      "id": 9986,
+      "topicId": 3495,
+      "categoryId": 7,
+      "slug": "a-two-phases-approach-to-the-potential-cryptography-upgrade",
+      "title": "A two phases approach to the potential cryptography upgrade",
+      "number": 2,
+      "author": {
+        "handle": "Sosthene",
+        "name": null,
+        "id": 375
+      },
+      "createdAt": "2026-12-10T20:37:10.366Z",
+      "positive": 0
+    },
+    {
+      "id": 9985,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 52,
+      "author": {
+        "handle": "ChiefOfTheStack",
+        "name": "Chief Of The Stack",
+        "id": 2061
+      },
+      "createdAt": "2026-12-10T20:36:02.657Z",
+      "positive": 0
+    },
+    {
+      "id": 9981,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 178,
+      "author": {
+        "handle": "tobysharp",
+        "name": "Toby Sharp",
+        "id": 1037
+      },
+      "createdAt": "2026-12-10T20:13:34.101Z",
+      "positive": 0
+    },
+    {
+      "id": 9978,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 177,
+      "author": {
+        "handle": "erickcestari",
+        "name": "erickcestari",
+        "id": 868
+      },
+      "createdAt": "2026-12-10T19:58:41.030Z",
+      "positive": 0
+    },
+    {
+      "id": 9976,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 176,
+      "author": {
+        "handle": "davidgumberg",
+        "name": "David Gumberg",
+        "id": 315
+      },
+      "createdAt": "2026-12-10T19:45:35.603Z",
+      "positive": 0
+    },
+    {
+      "id": 9975,
+      "topicId": 2158,
+      "categoryId": 7,
+      "slug": "shrincs-324-byte-stateful-post-quantum-signatures-with-static-backups",
+      "title": "SHRINCS: 324-byte stateful post-quantum signatures with static backups",
+      "number": 27,
+      "author": {
+        "handle": "conduition",
+        "name": null,
+        "id": 129
+      },
+      "createdAt": "2026-12-10T19:45:06.283Z",
+      "positive": 0
+    },
+    {
+      "id": 9973,
+      "topicId": 3454,
+      "categoryId": 7,
+      "slug": "reducing-the-stateless-shrincs-signature-size-constructions-trade-offs-and-open-research",
+      "title": "Reducing the stateless SHRINCS signature size: constructions, trade-offs, and open research",
+      "number": 2,
+      "author": {
+        "handle": "Faycal",
+        "name": null,
+        "id": 2026
+      },
+      "createdAt": "2026-12-10T19:41:37.713Z",
+      "positive": 0
+    },
+    {
+      "id": 9972,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 50,
+      "author": {
+        "handle": "Jonny1000",
+        "name": "Jonny1000",
+        "id": 711
+      },
+      "createdAt": "2026-12-10T19:38:39.890Z",
+      "positive": 0
+    },
+    {
+      "id": 9971,
+      "topicId": 3446,
+      "categoryId": 7,
+      "slug": "empirical-block-space-latency-benchmarks-for-post-quantum-signatures-under-bip-360-depth-1-p2mr-reproducible-offline-rust-cli",
+      "title": "Empirical Block-Space & Latency Benchmarks for Post-Quantum Signatures Under BIP-360 Depth-1 P2MR (Reproducible Offline Rust CLI)",
+      "number": 8,
+      "author": {
+        "handle": "Faycal",
+        "name": null,
+        "id": 2026
+      },
+      "createdAt": "2026-12-10T19:36:33.778Z",
+      "positive": 0
+    },
+    {
+      "id": 9970,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 175,
+      "author": {
+        "handle": "deuteragenie",
+        "name": "Deuteragenie",
+        "id": 2045
+      },
+      "createdAt": "2026-12-10T19:24:54.010Z",
+      "positive": 0
+    },
+    {
+      "id": 9967,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 49,
+      "author": {
+        "handle": "ArmchairCryptologist",
+        "name": null,
+        "id": 888
+      },
+      "createdAt": "2026-12-10T19:20:33.339Z",
+      "positive": 1
+    },
+    {
+      "id": 9966,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 174,
+      "author": {
+        "handle": "davidgumberg",
+        "name": "David Gumberg",
+        "id": 315
+      },
+      "createdAt": "2026-12-10T19:15:05.449Z",
+      "positive": 1
+    },
+    {
+      "id": 9965,
+      "topicId": 3255,
+      "categoryId": 8,
+      "slug": "a-static-page-that-tells-if-an-addresss-key-is-already-public-and-about-130-000-btc-behind-keys-shown-only-on-bitcoin-cash-and-other-chains",
+      "title": "A static page that tells if an address's key is already public, and about 130,000 BTC behind keys shown only on Bitcoin Cash and other chains",
+      "number": 13,
+      "author": {
+        "handle": "sorukumar",
+        "name": "Saurabh Kumar",
+        "id": 270
+      },
+      "createdAt": "2026-12-10T19:06:08.566Z",
+      "positive": 0
+    },
+    {
+      "id": 9964,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 173,
+      "author": {
+        "handle": "erickcestari",
+        "name": "erickcestari",
+        "id": 868
+      },
+      "createdAt": "2026-12-10T19:03:21.518Z",
+      "positive": 0
+    },
+    {
+      "id": 9963,
+      "topicId": 2158,
+      "categoryId": 7,
+      "slug": "shrincs-324-byte-stateful-post-quantum-signatures-with-static-backups",
+      "title": "SHRINCS: 324-byte stateful post-quantum signatures with static backups",
+      "number": 26,
+      "author": {
+        "handle": "moonsettler",
+        "name": "moonsettler",
+        "id": 48
+      },
+      "createdAt": "2026-12-10T18:54:03.806Z",
+      "positive": 0
+    },
+    {
+      "id": 9962,
+      "topicId": 3493,
+      "categoryId": 7,
+      "slug": "shorter-combined-secp256k1-p-521-signatures",
+      "title": "Shorter combined secp256k1+p-521 signatures",
+      "number": 4,
+      "author": {
+        "handle": "adiabat",
+        "name": "Tadge Dryja",
+        "id": 414
+      },
+      "createdAt": "2026-12-10T18:46:54.326Z",
+      "positive": 0
+    },
+    {
+      "id": 9961,
+      "topicId": 3493,
+      "categoryId": 7,
+      "slug": "shorter-combined-secp256k1-p-521-signatures",
+      "title": "Shorter combined secp256k1+p-521 signatures",
+      "number": 3,
+      "author": {
+        "handle": "sipa",
+        "name": "Pieter Wuille",
+        "id": 96
+      },
+      "createdAt": "2026-12-10T18:39:54.292Z",
+      "positive": 0
+    },
+    {
+      "id": 9957,
+      "topicId": 3088,
+      "categoryId": 7,
+      "slug": "how-much-btc-sits-behind-keys-or-scripts-already-on-chain-block-975-019",
+      "title": "How much BTC sits behind keys or scripts already on chain (block 975,019)",
+      "number": 5,
+      "author": {
+        "handle": "sorukumar",
+        "name": "Saurabh Kumar",
+        "id": 270
+      },
+      "createdAt": "2026-12-10T18:36:09.643Z",
+      "positive": 0
+    },
+    {
+      "id": 9956,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 171,
+      "author": {
+        "handle": "martinus",
+        "name": "Martin Leitner-Ankerl",
+        "id": 200
+      },
+      "createdAt": "2026-12-10T18:35:47.562Z",
+      "positive": 1
+    },
+    {
+      "id": 9955,
+      "topicId": 2158,
+      "categoryId": 7,
+      "slug": "shrincs-324-byte-stateful-post-quantum-signatures-with-static-backups",
+      "title": "SHRINCS: 324-byte stateful post-quantum signatures with static backups",
+      "number": 25,
+      "author": {
+        "handle": "conduition",
+        "name": null,
+        "id": 129
+      },
+      "createdAt": "2026-12-10T18:19:39.255Z",
+      "positive": 0
+    },
+    {
+      "id": 9954,
+      "topicId": 3493,
+      "categoryId": 7,
+      "slug": "shorter-combined-secp256k1-p-521-signatures",
+      "title": "Shorter combined secp256k1+p-521 signatures",
+      "number": 2,
+      "author": {
+        "handle": "adiabat",
+        "name": "Tadge Dryja",
+        "id": 414
+      },
+      "createdAt": "2026-12-10T18:18:51.081Z",
+      "positive": 3
+    },
+    {
+      "id": 9953,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 170,
+      "author": {
+        "handle": "Lord_Adamus",
+        "name": null,
+        "id": 2058
+      },
+      "createdAt": "2026-12-10T18:13:16.294Z",
+      "positive": 0
+    },
+    {
+      "id": 9952,
+      "topicId": 3288,
+      "categoryId": 7,
+      "slug": "separate-leaf-types-for-ecc-and-pqc-scripts",
+      "title": "Separate leaf types for ECC and PQC scripts",
+      "number": 22,
+      "author": {
+        "handle": "sipa",
+        "name": "Pieter Wuille",
+        "id": 96
+      },
+      "createdAt": "2026-12-10T18:09:07.504Z",
+      "positive": 1
+    },
+    {
+      "id": 9951,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 48,
+      "author": {
+        "handle": "Nuh",
+        "name": "Nuh",
+        "id": 758
+      },
+      "createdAt": "2026-12-10T17:51:21.372Z",
+      "positive": 0
+    },
+    {
+      "id": 9950,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 47,
+      "author": {
+        "handle": "Nuh",
+        "name": "Nuh",
+        "id": 758
+      },
+      "createdAt": "2026-12-10T17:47:31.487Z",
+      "positive": 0
+    },
+    {
+      "id": 9949,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 46,
+      "author": {
+        "handle": "jesseposner",
+        "name": "Jesse Posner",
+        "id": 860
+      },
+      "createdAt": "2026-12-10T17:41:47.569Z",
+      "positive": 4
+    },
+    {
+      "id": 9948,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 45,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-10T17:39:16.994Z",
+      "positive": 3
+    },
+    {
+      "id": 9946,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 44,
+      "author": {
+        "handle": "Nuh",
+        "name": "Nuh",
+        "id": 758
+      },
+      "createdAt": "2026-12-10T17:30:57.092Z",
+      "positive": 0
+    },
+    {
+      "id": 9943,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 169,
+      "author": {
+        "handle": "ZmnSCPxj",
+        "name": "ZmnSCPxj jxPCSnmZ",
+        "id": 104
+      },
+      "createdAt": "2026-12-10T17:23:17.507Z",
+      "positive": 1
+    },
+    {
+      "id": 9942,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 168,
+      "author": {
+        "handle": "Lord_Adamus",
+        "name": null,
+        "id": 2058
+      },
+      "createdAt": "2026-12-10T17:21:02.159Z",
+      "positive": 0
+    },
+    {
+      "id": 9941,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 43,
+      "author": {
+        "handle": "Ozi",
+        "name": null,
+        "id": 2063
+      },
+      "createdAt": "2026-12-10T17:17:54.266Z",
+      "positive": 0
+    },
+    {
+      "id": 9940,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 42,
+      "author": {
+        "handle": "shinobi",
+        "name": "Shinobi",
+        "id": 1153
+      },
+      "createdAt": "2026-12-10T17:16:25.892Z",
+      "positive": 1
+    },
+    {
+      "id": 9939,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 41,
+      "author": {
+        "handle": "sipa",
+        "name": "Pieter Wuille",
+        "id": 96
+      },
+      "createdAt": "2026-12-10T17:14:41.539Z",
+      "positive": 0
+    },
+    {
+      "id": 9938,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 40,
+      "author": {
+        "handle": "Nuh",
+        "name": "Nuh",
+        "id": 758
+      },
+      "createdAt": "2026-12-10T17:14:39.941Z",
+      "positive": 1
+    },
+    {
+      "id": 9937,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 39,
+      "author": {
+        "handle": "shinobi",
+        "name": "Shinobi",
+        "id": 1153
+      },
+      "createdAt": "2026-12-10T17:12:59.057Z",
+      "positive": 0
+    },
+    {
+      "id": 9936,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 38,
+      "author": {
+        "handle": "Nuh",
+        "name": "Nuh",
+        "id": 758
+      },
+      "createdAt": "2026-12-10T17:12:37.016Z",
+      "positive": 1
+    },
+    {
+      "id": 9935,
+      "topicId": 3495,
+      "categoryId": 7,
+      "slug": "a-two-phases-approach-to-the-potential-cryptography-upgrade",
+      "title": "A two phases approach to the potential cryptography upgrade",
+      "number": 1,
+      "author": {
+        "handle": "pyth",
+        "name": null,
+        "id": 834
+      },
+      "createdAt": "2026-12-10T17:11:44.517Z",
+      "positive": 2
+    },
+    {
+      "id": 9934,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 37,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-10T17:06:49.819Z",
+      "positive": 1
+    },
+    {
+      "id": 9932,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 36,
+      "author": {
+        "handle": "Ozi",
+        "name": null,
+        "id": 2063
+      },
+      "createdAt": "2026-12-10T17:01:19.193Z",
+      "positive": 0
+    },
+    {
+      "id": 9931,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 167,
+      "author": {
+        "handle": "ZmnSCPxj",
+        "name": "ZmnSCPxj jxPCSnmZ",
+        "id": 104
+      },
+      "createdAt": "2026-12-10T17:01:16.479Z",
+      "positive": 0
+    },
+    {
+      "id": 9929,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 34,
+      "author": {
+        "handle": "shinobi",
+        "name": "Shinobi",
+        "id": 1153
+      },
+      "createdAt": "2026-12-10T16:57:44.850Z",
+      "positive": 1
+    },
+    {
+      "id": 9928,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 33,
+      "author": {
+        "handle": "shinobi",
+        "name": "Shinobi",
+        "id": 1153
+      },
+      "createdAt": "2026-12-10T16:54:57.870Z",
+      "positive": 0
+    },
+    {
+      "id": 9927,
+      "topicId": 3493,
+      "categoryId": 7,
+      "slug": "shorter-combined-secp256k1-p-521-signatures",
+      "title": "Shorter combined secp256k1+p-521 signatures",
+      "number": 1,
+      "author": {
+        "handle": "adiabat",
+        "name": "Tadge Dryja",
+        "id": 414
+      },
+      "createdAt": "2026-12-10T16:52:05.838Z",
+      "positive": 2
+    },
+    {
+      "id": 9926,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 32,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-10T16:48:18.048Z",
+      "positive": 1
+    },
+    {
+      "id": 9925,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 31,
+      "author": {
+        "handle": "sipa",
+        "name": "Pieter Wuille",
+        "id": 96
+      },
+      "createdAt": "2026-12-10T16:47:41.811Z",
+      "positive": 0
+    },
+    {
+      "id": 9924,
+      "topicId": 3459,
+      "categoryId": 7,
+      "slug": "simply-modernized-bitcoin-cryptography",
+      "title": "Simply Modernized Bitcoin Cryptography",
+      "number": 13,
+      "author": {
+        "handle": "moonsettler",
+        "name": "moonsettler",
+        "id": 48
+      },
+      "createdAt": "2026-12-10T16:47:34.652Z",
+      "positive": 0
+    },
+    {
+      "id": 9923,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 30,
+      "author": {
+        "handle": "AntoineP",
+        "name": "Antoine Poinsot",
+        "id": 12
+      },
+      "createdAt": "2026-12-10T16:46:10.981Z",
+      "positive": 1
+    },
+    {
+      "id": 9922,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 29,
+      "author": {
+        "handle": "fjahr",
+        "name": "Fabian",
+        "id": 205
+      },
+      "createdAt": "2026-12-10T16:43:02.070Z",
+      "positive": 2
+    },
+    {
+      "id": 9921,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 28,
+      "author": {
+        "handle": "ChiefOfTheStack",
+        "name": "Chief Of The Stack",
+        "id": 2061
+      },
+      "createdAt": "2026-12-10T16:41:25.186Z",
+      "positive": 0
+    },
+    {
+      "id": 9920,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 166,
+      "author": {
+        "handle": "deuteragenie",
+        "name": "Deuteragenie",
+        "id": 2045
+      },
+      "createdAt": "2026-12-10T16:34:34.738Z",
+      "positive": 1
+    },
+    {
+      "id": 9919,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 27,
+      "author": {
+        "handle": "jamesob",
+        "name": "James O'Beirne",
+        "id": 9
+      },
+      "createdAt": "2026-12-10T16:29:44.984Z",
+      "positive": 5
+    },
+    {
+      "id": 9918,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 26,
+      "author": {
+        "handle": "Nuh",
+        "name": "Nuh",
+        "id": 758
+      },
+      "createdAt": "2026-12-10T16:25:42.775Z",
+      "positive": 0
+    },
+    {
+      "id": 9917,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 25,
+      "author": {
+        "handle": "ChiefOfTheStack",
+        "name": "Chief Of The Stack",
+        "id": 2061
+      },
+      "createdAt": "2026-12-10T16:25:14.422Z",
+      "positive": 1
+    },
+    {
+      "id": 9915,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 24,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-10T16:24:18.418Z",
+      "positive": 1
+    },
+    {
+      "id": 9914,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 23,
+      "author": {
+        "handle": "sipa",
+        "name": "Pieter Wuille",
+        "id": 96
+      },
+      "createdAt": "2026-12-10T16:22:57.017Z",
+      "positive": 6
+    },
+    {
+      "id": 9913,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 22,
+      "author": {
+        "handle": "shinobi",
+        "name": "Shinobi",
+        "id": 1153
+      },
+      "createdAt": "2026-12-10T16:20:26.308Z",
+      "positive": 1
+    },
+    {
+      "id": 9912,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 21,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-10T16:16:34.871Z",
+      "positive": 0
+    },
+    {
+      "id": 9911,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 20,
+      "author": {
+        "handle": "sipa",
+        "name": "Pieter Wuille",
+        "id": 96
+      },
+      "createdAt": "2026-12-10T16:11:41.541Z",
+      "positive": 0
+    },
+    {
+      "id": 9910,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 19,
+      "author": {
+        "handle": "Nuh",
+        "name": "Nuh",
+        "id": 758
+      },
+      "createdAt": "2026-12-10T16:08:27.733Z",
+      "positive": 0
+    },
+    {
+      "id": 9909,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 165,
+      "author": {
+        "handle": "Lord_Adamus",
+        "name": null,
+        "id": 2058
+      },
+      "createdAt": "2026-12-10T16:05:13.549Z",
+      "positive": 1
+    },
+    {
+      "id": 9908,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 18,
+      "author": {
+        "handle": "shinobi",
+        "name": "Shinobi",
+        "id": 1153
+      },
+      "createdAt": "2026-12-10T16:05:11.148Z",
+      "positive": 2
+    },
+    {
+      "id": 9907,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 17,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-10T16:03:25.016Z",
+      "positive": 2
+    },
+    {
+      "id": 9906,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 16,
+      "author": {
+        "handle": "shinobi",
+        "name": "Shinobi",
+        "id": 1153
+      },
+      "createdAt": "2026-12-10T16:02:59.908Z",
+      "positive": 2
+    },
+    {
+      "id": 9905,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 15,
+      "author": {
+        "handle": "Danblitz",
+        "name": null,
+        "id": 1989
+      },
+      "createdAt": "2026-12-10T15:57:00.740Z",
+      "positive": 0
+    },
+    {
+      "id": 9904,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 14,
+      "author": {
+        "handle": "jamesob",
+        "name": "James O'Beirne",
+        "id": 9
+      },
+      "createdAt": "2026-12-10T15:53:23.835Z",
+      "positive": 1
+    },
+    {
+      "id": 9901,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 164,
+      "author": {
+        "handle": "Danblitz",
+        "name": null,
+        "id": 1989
+      },
+      "createdAt": "2026-12-10T15:50:27.964Z",
+      "positive": 1
+    },
+    {
+      "id": 9900,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 163,
+      "author": {
+        "handle": "shinobi",
+        "name": "Shinobi",
+        "id": 1153
+      },
+      "createdAt": "2026-12-10T15:49:30.834Z",
+      "positive": 1
+    },
+    {
+      "id": 9899,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 13,
+      "author": {
+        "handle": "sipa",
+        "name": "Pieter Wuille",
+        "id": 96
+      },
+      "createdAt": "2026-12-10T15:42:24.561Z",
+      "positive": 1
+    },
+    {
+      "id": 9898,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 162,
+      "author": {
+        "handle": "Lord_Adamus",
+        "name": null,
+        "id": 2058
+      },
+      "createdAt": "2026-12-10T15:38:33.043Z",
+      "positive": 2
+    },
+    {
+      "id": 9897,
+      "topicId": 3489,
+      "categoryId": 7,
+      "slug": "covenants-can-smooth-a-pq-migration-but-cannot-make-it-cheap",
+      "title": "Covenants can smooth a PQ migration, but cannot make it cheap",
+      "number": 1,
+      "author": {
+        "handle": "vnprc",
+        "name": "Evan",
+        "id": 503
+      },
+      "createdAt": "2026-12-10T15:38:19.888Z",
+      "positive": 0
+    },
+    {
+      "id": 9896,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 12,
+      "author": {
+        "handle": "Danblitz",
+        "name": null,
+        "id": 1989
+      },
+      "createdAt": "2026-12-10T15:37:27.507Z",
+      "positive": 2
+    },
+    {
+      "id": 9895,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 11,
+      "author": {
+        "handle": "kloaec",
+        "name": "Kevin Loaec",
+        "id": 754
+      },
+      "createdAt": "2026-12-10T15:30:34.769Z",
+      "positive": 3
+    },
+    {
+      "id": 9894,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 10,
+      "author": {
+        "handle": "shinobi",
+        "name": "Shinobi",
+        "id": 1153
+      },
+      "createdAt": "2026-12-10T15:20:42.658Z",
+      "positive": 2
+    },
+    {
+      "id": 9893,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 161,
+      "author": {
+        "handle": "pinheadmz",
+        "name": "Matthew Zipkin",
+        "id": 120
+      },
+      "createdAt": "2026-12-10T15:18:21.365Z",
+      "positive": 2
+    },
+    {
+      "id": 9892,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 9,
+      "author": {
+        "handle": "sipa",
+        "name": "Pieter Wuille",
+        "id": 96
+      },
+      "createdAt": "2026-12-10T15:15:08.948Z",
+      "positive": 11
+    },
+    {
+      "id": 9890,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 160,
+      "author": {
+        "handle": "shinobi",
+        "name": "Shinobi",
+        "id": 1153
+      },
+      "createdAt": "2026-12-10T15:14:42.948Z",
+      "positive": 1
+    },
+    {
+      "id": 9889,
+      "topicId": 3459,
+      "categoryId": 7,
+      "slug": "simply-modernized-bitcoin-cryptography",
+      "title": "Simply Modernized Bitcoin Cryptography",
+      "number": 12,
+      "author": {
+        "handle": "dr-orlovsky",
+        "name": "Dr. Maxim Orlovsky",
+        "id": 482
+      },
+      "createdAt": "2026-12-10T15:12:46.420Z",
+      "positive": 0
+    },
+    {
+      "id": 9888,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 159,
+      "author": {
+        "handle": "dr-orlovsky",
+        "name": "Dr. Maxim Orlovsky",
+        "id": 482
+      },
+      "createdAt": "2026-12-10T15:11:47.050Z",
+      "positive": 0
+    },
+    {
+      "id": 9886,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 158,
+      "author": {
+        "handle": "pinheadmz",
+        "name": "Matthew Zipkin",
+        "id": 120
+      },
+      "createdAt": "2026-12-10T15:07:52.709Z",
+      "positive": 1
+    },
+    {
+      "id": 9885,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 8,
+      "author": {
+        "handle": "darioAnongba",
+        "name": "Dario Nakamoto",
+        "id": 1960
+      },
+      "createdAt": "2026-12-10T15:03:03.444Z",
+      "positive": 5
+    },
+    {
+      "id": 9884,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 7,
+      "author": {
+        "handle": "shinobi",
+        "name": "Shinobi",
+        "id": 1153
+      },
+      "createdAt": "2026-12-10T15:03:01.267Z",
+      "positive": 0
+    },
+    {
+      "id": 9883,
+      "topicId": 3459,
+      "categoryId": 7,
+      "slug": "simply-modernized-bitcoin-cryptography",
+      "title": "Simply Modernized Bitcoin Cryptography",
+      "number": 11,
+      "author": {
+        "handle": "moonsettler",
+        "name": "moonsettler",
+        "id": 48
+      },
+      "createdAt": "2026-12-10T15:00:45.007Z",
+      "positive": 0
+    },
+    {
+      "id": 9882,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 157,
+      "author": {
+        "handle": "ajtowns",
+        "name": "Anthony Towns",
+        "id": 3
+      },
+      "createdAt": "2026-12-10T14:59:20.500Z",
+      "positive": 0
+    },
+    {
+      "id": 9881,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 6,
+      "author": {
+        "handle": "kloaec",
+        "name": "Kevin Loaec",
+        "id": 754
+      },
+      "createdAt": "2026-12-10T14:50:55.623Z",
+      "positive": 5
+    },
+    {
+      "id": 9880,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 5,
+      "author": {
+        "handle": "shinobi",
+        "name": "Shinobi",
+        "id": 1153
+      },
+      "createdAt": "2026-12-10T14:45:00.090Z",
+      "positive": 5
+    },
+    {
+      "id": 9879,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 4,
+      "author": {
+        "handle": "fjahr",
+        "name": "Fabian",
+        "id": 205
+      },
+      "createdAt": "2026-12-10T14:42:37.540Z",
+      "positive": 0
+    },
+    {
+      "id": 9877,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 156,
+      "author": {
+        "handle": "Wired4ncer",
+        "name": null,
+        "id": 2053
+      },
+      "createdAt": "2026-12-10T14:35:17.751Z",
+      "positive": 2
+    },
+    {
+      "id": 9876,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 155,
+      "author": {
+        "handle": "fjahr",
+        "name": "Fabian",
+        "id": 205
+      },
+      "createdAt": "2026-12-10T14:27:37.734Z",
+      "positive": 0
+    },
+    {
+      "id": 9875,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 3,
+      "author": {
+        "handle": "sipa",
+        "name": "Pieter Wuille",
+        "id": 96
+      },
+      "createdAt": "2026-12-10T14:27:09.281Z",
+      "positive": 0
+    },
+    {
+      "id": 9874,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 154,
+      "author": {
+        "handle": "cora",
+        "name": null,
+        "id": 2025
+      },
+      "createdAt": "2026-12-10T14:06:32.907Z",
+      "positive": 1
+    },
+    {
+      "id": 9873,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 2,
+      "author": {
+        "handle": "salvatoshi",
+        "name": "salvatoshi",
+        "id": 81
+      },
+      "createdAt": "2026-12-10T14:02:51.831Z",
+      "positive": 2
+    },
+    {
+      "id": 9872,
+      "topicId": 3459,
+      "categoryId": 7,
+      "slug": "simply-modernized-bitcoin-cryptography",
+      "title": "Simply Modernized Bitcoin Cryptography",
+      "number": 10,
+      "author": {
+        "handle": "dr-orlovsky",
+        "name": "Dr. Maxim Orlovsky",
+        "id": 482
+      },
+      "createdAt": "2026-12-10T13:59:00.504Z",
+      "positive": 1
+    },
+    {
+      "id": 9871,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 153,
+      "author": {
+        "handle": "dr-orlovsky",
+        "name": "Dr. Maxim Orlovsky",
+        "id": 482
+      },
+      "createdAt": "2026-12-10T13:57:31.991Z",
+      "positive": 0
+    },
+    {
+      "id": 9870,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 152,
+      "author": {
+        "handle": "ajtowns",
+        "name": "Anthony Towns",
+        "id": 3
+      },
+      "createdAt": "2026-12-10T13:52:18.576Z",
+      "positive": 0
+    },
+    {
+      "id": 9869,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 1,
+      "author": {
+        "handle": "sipa",
+        "name": "Pieter Wuille",
+        "id": 96
+      },
+      "createdAt": "2026-12-10T13:35:50.417Z",
+      "positive": 18
+    },
+    {
+      "id": 9868,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 151,
+      "author": {
+        "handle": "moonsettler",
+        "name": "moonsettler",
+        "id": 48
+      },
+      "createdAt": "2026-12-10T13:24:54.009Z",
+      "positive": 1
+    },
+    {
+      "id": 9865,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 149,
+      "author": {
+        "handle": "deuteragenie",
+        "name": "Deuteragenie",
+        "id": 2045
+      },
+      "createdAt": "2026-12-10T13:21:03.984Z",
+      "positive": 0
+    },
+    {
+      "id": 9864,
+      "topicId": 3451,
+      "categoryId": 7,
+      "slug": "roundtable-a-protocol-for-multisig-coordination-over-public-nostr-relays",
+      "title": "RoundTable: a protocol for multisig coordination over public Nostr relays",
+      "number": 3,
+      "author": {
+        "handle": "rafaelturon",
+        "name": "Rafael Turon",
+        "id": 1408
+      },
+      "createdAt": "2026-12-10T13:16:14.995Z",
+      "positive": 0
+    },
+    {
+      "id": 9863,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 148,
+      "author": {
+        "handle": "cora",
+        "name": null,
+        "id": 2025
+      },
+      "createdAt": "2026-12-10T13:14:27.943Z",
+      "positive": 0
+    },
+    {
+      "id": 9861,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 147,
+      "author": {
+        "handle": "fjahr",
+        "name": "Fabian",
+        "id": 205
+      },
+      "createdAt": "2026-12-10T11:42:15.845Z",
+      "positive": 1
+    },
+    {
+      "id": 9860,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 146,
+      "author": {
+        "handle": "darioAnongba",
+        "name": "Dario Nakamoto",
+        "id": 1960
+      },
+      "createdAt": "2026-12-10T11:40:38.564Z",
+      "positive": 0
+    },
+    {
+      "id": 9859,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 145,
+      "author": {
+        "handle": "fjahr",
+        "name": "Fabian",
+        "id": 205
+      },
+      "createdAt": "2026-12-10T11:36:04.930Z",
+      "positive": 1
+    },
+    {
+      "id": 9858,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 144,
+      "author": {
+        "handle": "fjahr",
+        "name": "Fabian",
+        "id": 205
+      },
+      "createdAt": "2026-12-10T11:27:44.349Z",
+      "positive": 1
+    },
+    {
+      "id": 9856,
+      "topicId": 3446,
+      "categoryId": 7,
+      "slug": "empirical-block-space-latency-benchmarks-for-post-quantum-signatures-under-bip-360-depth-1-p2mr-reproducible-offline-rust-cli",
+      "title": "Empirical Block-Space & Latency Benchmarks for Post-Quantum Signatures Under BIP-360 Depth-1 P2MR (Reproducible Offline Rust CLI)",
+      "number": 7,
+      "author": {
+        "handle": "AntPower",
+        "name": "antPower",
+        "id": 1974
+      },
+      "createdAt": "2026-12-10T11:18:04.477Z",
+      "positive": 0
+    },
+    {
+      "id": 9855,
+      "topicId": 3446,
+      "categoryId": 7,
+      "slug": "empirical-block-space-latency-benchmarks-for-post-quantum-signatures-under-bip-360-depth-1-p2mr-reproducible-offline-rust-cli",
+      "title": "Empirical Block-Space & Latency Benchmarks for Post-Quantum Signatures Under BIP-360 Depth-1 P2MR (Reproducible Offline Rust CLI)",
+      "number": 6,
+      "author": {
+        "handle": "AntPower",
+        "name": "antPower",
+        "id": 1974
+      },
+      "createdAt": "2026-12-10T11:05:34.161Z",
+      "positive": 0
+    },
+    {
+      "id": 9854,
+      "topicId": 3446,
+      "categoryId": 7,
+      "slug": "empirical-block-space-latency-benchmarks-for-post-quantum-signatures-under-bip-360-depth-1-p2mr-reproducible-offline-rust-cli",
+      "title": "Empirical Block-Space & Latency Benchmarks for Post-Quantum Signatures Under BIP-360 Depth-1 P2MR (Reproducible Offline Rust CLI)",
+      "number": 5,
+      "author": {
+        "handle": "AntPower",
+        "name": "antPower",
+        "id": 1974
+      },
+      "createdAt": "2026-12-10T10:54:27.223Z",
+      "positive": 0
+    },
+    {
+      "id": 9853,
+      "topicId": 3288,
+      "categoryId": 7,
+      "slug": "separate-leaf-types-for-ecc-and-pqc-scripts",
+      "title": "Separate leaf types for ECC and PQC scripts",
+      "number": 21,
+      "author": {
+        "handle": "salvatoshi",
+        "name": "salvatoshi",
+        "id": 81
+      },
+      "createdAt": "2026-12-10T10:43:10.820Z",
+      "positive": 0
+    },
+    {
+      "id": 9852,
+      "topicId": 3459,
+      "categoryId": 7,
+      "slug": "simply-modernized-bitcoin-cryptography",
+      "title": "Simply Modernized Bitcoin Cryptography",
+      "number": 9,
+      "author": {
+        "handle": "moonsettler",
+        "name": "moonsettler",
+        "id": 48
+      },
+      "createdAt": "2026-12-10T10:42:51.580Z",
+      "positive": 0
+    },
+    {
+      "id": 9851,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 143,
+      "author": {
+        "handle": "kant",
+        "name": null,
+        "id": 2044
+      },
+      "createdAt": "2026-12-10T10:41:07.273Z",
+      "positive": 0
+    },
+    {
+      "id": 9850,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 142,
+      "author": {
+        "handle": "AdamISZ",
+        "name": "Adam Gibson",
+        "id": 343
+      },
+      "createdAt": "2026-12-10T10:38:26.363Z",
+      "positive": 1
+    },
+    {
+      "id": 9849,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 141,
+      "author": {
+        "handle": "kant",
+        "name": null,
+        "id": 2044
+      },
+      "createdAt": "2026-12-10T10:28:22.866Z",
+      "positive": 0
+    },
+    {
+      "id": 9846,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 140,
+      "author": {
+        "handle": "joostjager",
+        "name": "Joost",
+        "id": 662
+      },
+      "createdAt": "2026-12-10T10:26:20.389Z",
+      "positive": 3
+    },
+    {
+      "id": 9845,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 139,
+      "author": {
+        "handle": "kant",
+        "name": null,
+        "id": 2044
+      },
+      "createdAt": "2026-12-10T10:26:16.851Z",
+      "positive": 0
+    },
+    {
+      "id": 9844,
+      "topicId": 3459,
+      "categoryId": 7,
+      "slug": "simply-modernized-bitcoin-cryptography",
+      "title": "Simply Modernized Bitcoin Cryptography",
+      "number": 8,
+      "author": {
+        "handle": "dr-orlovsky",
+        "name": "Dr. Maxim Orlovsky",
+        "id": 482
+      },
+      "createdAt": "2026-12-10T09:52:17.006Z",
+      "positive": 1
+    },
+    {
+      "id": 9843,
+      "topicId": 3459,
+      "categoryId": 7,
+      "slug": "simply-modernized-bitcoin-cryptography",
+      "title": "Simply Modernized Bitcoin Cryptography",
+      "number": 7,
+      "author": {
+        "handle": "dr-orlovsky",
+        "name": "Dr. Maxim Orlovsky",
+        "id": 482
+      },
+      "createdAt": "2026-12-10T09:50:47.319Z",
+      "positive": 0
+    },
+    {
+      "id": 9842,
+      "topicId": 3480,
+      "categoryId": 7,
+      "slug": "a-system-overview-for-near-term-proof-of-inference-for-bitcoin",
+      "title": "A system overview for near-term proof of inference for Bitcoin",
+      "number": 1,
+      "author": {
+        "handle": "sha512rma",
+        "name": null,
+        "id": 1761
+      },
+      "createdAt": "2026-12-10T09:49:41.799Z",
+      "positive": 0
+    },
+    {
+      "id": 9841,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 138,
+      "author": {
+        "handle": "dr-orlovsky",
+        "name": "Dr. Maxim Orlovsky",
+        "id": 482
+      },
+      "createdAt": "2026-12-10T09:44:14.163Z",
+      "positive": 1
+    },
+    {
+      "id": 9839,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 137,
+      "author": {
+        "handle": "optout",
+        "name": "Opt Out",
+        "id": 1001
+      },
+      "createdAt": "2026-12-10T08:59:17.114Z",
+      "positive": 0
+    },
+    {
+      "id": 9838,
+      "topicId": 3459,
+      "categoryId": 7,
+      "slug": "simply-modernized-bitcoin-cryptography",
+      "title": "Simply Modernized Bitcoin Cryptography",
+      "number": 6,
+      "author": {
+        "handle": "moonsettler",
+        "name": "moonsettler",
+        "id": 48
+      },
+      "createdAt": "2026-12-10T08:58:58.797Z",
+      "positive": 0
+    },
+    {
+      "id": 9835,
+      "topicId": 3459,
+      "categoryId": 7,
+      "slug": "simply-modernized-bitcoin-cryptography",
+      "title": "Simply Modernized Bitcoin Cryptography",
+      "number": 5,
+      "author": {
+        "handle": "dr-orlovsky",
+        "name": "Dr. Maxim Orlovsky",
+        "id": 482
+      },
+      "createdAt": "2026-12-10T07:31:48.146Z",
+      "positive": 0
+    },
+    {
+      "id": 9833,
+      "topicId": 3459,
+      "categoryId": 7,
+      "slug": "simply-modernized-bitcoin-cryptography",
+      "title": "Simply Modernized Bitcoin Cryptography",
+      "number": 4,
+      "author": {
+        "handle": "iamveritas",
+        "name": "iamveritas",
+        "id": 2041
+      },
+      "createdAt": "2026-12-10T07:08:09.440Z",
+      "positive": 1
+    },
+    {
+      "id": 9832,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 136,
+      "author": {
+        "handle": "iamveritas",
+        "name": "iamveritas",
+        "id": 2041
+      },
+      "createdAt": "2026-12-10T07:04:41.952Z",
+      "positive": 2
+    },
+    {
+      "id": 9829,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 135,
+      "author": {
+        "handle": "reardencode",
+        "name": "Brandon Black",
+        "id": 30
+      },
+      "createdAt": "2026-12-10T05:56:44.069Z",
+      "positive": 0
+    },
     {
       "id": 9820,
       "topicId": 3338,
@@ -96,7 +2076,7 @@
         "id": 72
       },
       "createdAt": "2026-12-10T01:36:37.458Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 9810,
@@ -111,7 +2091,7 @@
         "id": 2025
       },
       "createdAt": "2026-12-10T01:35:14.865Z",
-      "positive": 2
+      "positive": 3
     },
     {
       "id": 9808,
@@ -141,7 +2121,7 @@
         "id": 834
       },
       "createdAt": "2026-12-10T01:29:06.792Z",
-      "positive": 1
+      "positive": 4
     },
     {
       "id": 9805,
@@ -156,7 +2136,7 @@
         "id": 1973
       },
       "createdAt": "2026-12-10T01:28:56.210Z",
-      "positive": 1
+      "positive": 2
     },
     {
       "id": 9803,
@@ -186,7 +2166,7 @@
         "id": 1959
       },
       "createdAt": "2026-12-10T00:42:10.261Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 9801,
@@ -3626,6 +5606,96 @@
           "id": 39,
           "slug": "post-quantum",
           "name": "post-quantum"
+        }
+      ]
+    },
+    {
+      "id": 2158,
+      "tags": [
+        {
+          "id": 39,
+          "slug": "post-quantum",
+          "name": "post-quantum"
+        },
+        {
+          "id": 25,
+          "slug": "cryptography",
+          "name": "cryptography"
+        }
+      ]
+    },
+    {
+      "id": 3485,
+      "tags": []
+    },
+    {
+      "id": 3514,
+      "tags": []
+    },
+    {
+      "id": 3508,
+      "tags": [
+        {
+          "id": 25,
+          "slug": "cryptography",
+          "name": "cryptography"
+        }
+      ]
+    },
+    {
+      "id": 3495,
+      "tags": []
+    },
+    {
+      "id": 3493,
+      "tags": []
+    },
+    {
+      "id": 3088,
+      "tags": []
+    },
+    {
+      "id": 3489,
+      "tags": [
+        {
+          "id": 39,
+          "slug": "post-quantum",
+          "name": "post-quantum"
+        },
+        {
+          "id": 35,
+          "slug": "covenants",
+          "name": "covenants"
+        }
+      ]
+    },
+    {
+      "id": 3480,
+      "tags": [
+        {
+          "id": 4,
+          "slug": "lightning",
+          "name": "lightning"
+        },
+        {
+          "id": 25,
+          "slug": "cryptography",
+          "name": "cryptography"
+        },
+        {
+          "id": 31,
+          "slug": "zkp",
+          "name": "zkp"
+        },
+        {
+          "id": 69,
+          "slug": "payments",
+          "name": "payments"
+        },
+        {
+          "id": 62,
+          "slug": "htlc",
+          "name": "htlc"
         }
       ]
     }
