@@ -1,13 +1,538 @@
 {
   "version": 1,
   "provenance": "live",
-  "checkedAt": "2026-12-10T22:55:27.304Z",
-  "lastGoodAt": "2026-12-10T22:55:27.304Z",
+  "checkedAt": "2026-12-11T15:16:12.791Z",
+  "lastGoodAt": "2026-12-11T15:16:12.791Z",
   "coverageSince": "2026-12-06T06:06:50.864Z",
   "categoriesAt": "2026-12-09T10:17:48.400Z",
-  "lastPostId": 10007,
+  "lastPostId": 10067,
   "error": null,
   "posts": [
+    {
+      "id": 10067,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 194,
+      "author": {
+        "handle": "sipa",
+        "name": "Pieter Wuille",
+        "id": 96
+      },
+      "createdAt": "2026-12-11T14:09:45.527Z",
+      "positive": 0
+    },
+    {
+      "id": 10064,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 193,
+      "author": {
+        "handle": "sipa",
+        "name": "Pieter Wuille",
+        "id": 96
+      },
+      "createdAt": "2026-12-11T14:04:48.380Z",
+      "positive": 1
+    },
+    {
+      "id": 10063,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 192,
+      "author": {
+        "handle": "heavilyarmedclown",
+        "name": null,
+        "id": 2088
+      },
+      "createdAt": "2026-12-11T13:51:27.717Z",
+      "positive": 0
+    },
+    {
+      "id": 10062,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 191,
+      "author": {
+        "handle": "SomberNight",
+        "name": null,
+        "id": 656
+      },
+      "createdAt": "2026-12-11T13:49:56.990Z",
+      "positive": 1
+    },
+    {
+      "id": 10061,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 190,
+      "author": {
+        "handle": "sipa",
+        "name": "Pieter Wuille",
+        "id": 96
+      },
+      "createdAt": "2026-12-11T13:43:52.024Z",
+      "positive": 1
+    },
+    {
+      "id": 10060,
+      "topicId": 3544,
+      "categoryId": 7,
+      "slug": "quhash-an-efficient-hash-based-utxo-commitment",
+      "title": "QuHash: An efficient hash-based UTXO commitment",
+      "number": 1,
+      "author": {
+        "handle": "someone235",
+        "name": "Ori Newman",
+        "id": 2086
+      },
+      "createdAt": "2026-12-11T13:41:53.520Z",
+      "positive": 0
+    },
+    {
+      "id": 10059,
+      "topicId": 3527,
+      "categoryId": 7,
+      "slug": "some-thoughts-on-tripwire",
+      "title": "Some thoughts on Tripwire",
+      "number": 4,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-11T13:20:38.857Z",
+      "positive": 0
+    },
+    {
+      "id": 10058,
+      "topicId": 3288,
+      "categoryId": 7,
+      "slug": "separate-leaf-types-for-ecc-and-pqc-scripts",
+      "title": "Separate leaf types for ECC and PQC scripts",
+      "number": 23,
+      "author": {
+        "handle": "SomberNight",
+        "name": null,
+        "id": 656
+      },
+      "createdAt": "2026-12-11T13:10:23.172Z",
+      "positive": 0
+    },
+    {
+      "id": 10057,
+      "topicId": 3527,
+      "categoryId": 7,
+      "slug": "some-thoughts-on-tripwire",
+      "title": "Some thoughts on Tripwire",
+      "number": 3,
+      "author": {
+        "handle": "0300dbdd1b",
+        "name": "LesLie",
+        "id": 1151
+      },
+      "createdAt": "2026-12-11T12:57:37.131Z",
+      "positive": 0
+    },
+    {
+      "id": 10056,
+      "topicId": 3454,
+      "categoryId": 7,
+      "slug": "reducing-the-stateless-shrincs-signature-size-constructions-trade-offs-and-open-research",
+      "title": "Reducing the stateless SHRINCS signature size: constructions, trade-offs, and open research",
+      "number": 3,
+      "author": {
+        "handle": "moonsettler",
+        "name": "moonsettler",
+        "id": 48
+      },
+      "createdAt": "2026-12-11T12:14:35.045Z",
+      "positive": 0
+    },
+    {
+      "id": 10054,
+      "topicId": 3493,
+      "categoryId": 7,
+      "slug": "shorter-combined-secp256k1-p-521-signatures",
+      "title": "Shorter combined secp256k1+p-521 signatures",
+      "number": 5,
+      "author": {
+        "handle": "AdamISZ",
+        "name": "Adam Gibson",
+        "id": 343
+      },
+      "createdAt": "2026-12-11T11:56:59.827Z",
+      "positive": 0
+    },
+    {
+      "id": 10053,
+      "topicId": 3514,
+      "categoryId": 6,
+      "slug": "why-users-won-t-migrate-from-secp256k1",
+      "title": "Why users won’t migrate from secp256k1",
+      "number": 3,
+      "author": {
+        "handle": "seed-cat",
+        "name": "Seed Cat",
+        "id": 1365
+      },
+      "createdAt": "2026-12-11T11:48:32.932Z",
+      "positive": 0
+    },
+    {
+      "id": 10052,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 189,
+      "author": {
+        "handle": "RaoulMartyn",
+        "name": null,
+        "id": 2085
+      },
+      "createdAt": "2026-12-11T11:46:47.623Z",
+      "positive": 0
+    },
+    {
+      "id": 10050,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 188,
+      "author": {
+        "handle": "misa",
+        "name": null,
+        "id": 2048
+      },
+      "createdAt": "2026-12-11T11:24:24.275Z",
+      "positive": 0
+    },
+    {
+      "id": 10049,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 59,
+      "author": {
+        "handle": "btchodler",
+        "name": null,
+        "id": 2065
+      },
+      "createdAt": "2026-12-11T10:24:04.290Z",
+      "positive": 1
+    },
+    {
+      "id": 10047,
+      "topicId": 3495,
+      "categoryId": 7,
+      "slug": "a-two-phases-approach-to-the-potential-cryptography-upgrade",
+      "title": "A two phases approach to the potential cryptography upgrade",
+      "number": 9,
+      "author": {
+        "handle": "Sosthene",
+        "name": null,
+        "id": 375
+      },
+      "createdAt": "2026-12-11T09:18:35.833Z",
+      "positive": 0
+    },
+    {
+      "id": 10043,
+      "topicId": 3128,
+      "categoryId": 8,
+      "slug": "handling-pq-signatures-on-the-stack",
+      "title": "Handling PQ signatures on the stack",
+      "number": 18,
+      "author": {
+        "handle": "moonsettler",
+        "name": "moonsettler",
+        "id": 48
+      },
+      "createdAt": "2026-12-11T09:00:36.520Z",
+      "positive": 0
+    },
+    {
+      "id": 10040,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 58,
+      "author": {
+        "handle": "alexfkqxl10590",
+        "name": "Alexfkqxl10590",
+        "id": 2055
+      },
+      "createdAt": "2026-12-11T08:52:58.676Z",
+      "positive": 2
+    },
+    {
+      "id": 10039,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 187,
+      "author": {
+        "handle": "Nuh",
+        "name": "Nuh",
+        "id": 758
+      },
+      "createdAt": "2026-12-11T08:38:58.232Z",
+      "positive": 0
+    },
+    {
+      "id": 10035,
+      "topicId": 3495,
+      "categoryId": 7,
+      "slug": "a-two-phases-approach-to-the-potential-cryptography-upgrade",
+      "title": "A two phases approach to the potential cryptography upgrade",
+      "number": 8,
+      "author": {
+        "handle": "pyth",
+        "name": null,
+        "id": 834
+      },
+      "createdAt": "2026-12-11T08:10:23.234Z",
+      "positive": 0
+    },
+    {
+      "id": 10033,
+      "topicId": 3495,
+      "categoryId": 7,
+      "slug": "a-two-phases-approach-to-the-potential-cryptography-upgrade",
+      "title": "A two phases approach to the potential cryptography upgrade",
+      "number": 7,
+      "author": {
+        "handle": "shinobi",
+        "name": "Shinobi",
+        "id": 1153
+      },
+      "createdAt": "2026-12-11T07:07:51.704Z",
+      "positive": 3
+    },
+    {
+      "id": 10032,
+      "topicId": 3495,
+      "categoryId": 7,
+      "slug": "a-two-phases-approach-to-the-potential-cryptography-upgrade",
+      "title": "A two phases approach to the potential cryptography upgrade",
+      "number": 6,
+      "author": {
+        "handle": "pyth",
+        "name": null,
+        "id": 834
+      },
+      "createdAt": "2026-12-11T06:34:56.352Z",
+      "positive": 0
+    },
+    {
+      "id": 10030,
+      "topicId": 3495,
+      "categoryId": 7,
+      "slug": "a-two-phases-approach-to-the-potential-cryptography-upgrade",
+      "title": "A two phases approach to the potential cryptography upgrade",
+      "number": 5,
+      "author": {
+        "handle": "kloaec",
+        "name": "Kevin Loaec",
+        "id": 754
+      },
+      "createdAt": "2026-12-11T05:53:39.265Z",
+      "positive": 0
+    },
+    {
+      "id": 10029,
+      "topicId": 3495,
+      "categoryId": 7,
+      "slug": "a-two-phases-approach-to-the-potential-cryptography-upgrade",
+      "title": "A two phases approach to the potential cryptography upgrade",
+      "number": 4,
+      "author": {
+        "handle": "shinobi",
+        "name": "Shinobi",
+        "id": 1153
+      },
+      "createdAt": "2026-12-11T05:40:14.908Z",
+      "positive": 2
+    },
+    {
+      "id": 10028,
+      "topicId": 3495,
+      "categoryId": 7,
+      "slug": "a-two-phases-approach-to-the-potential-cryptography-upgrade",
+      "title": "A two phases approach to the potential cryptography upgrade",
+      "number": 3,
+      "author": {
+        "handle": "kloaec",
+        "name": "Kevin Loaec",
+        "id": 754
+      },
+      "createdAt": "2026-12-11T05:24:26.353Z",
+      "positive": 0
+    },
+    {
+      "id": 10026,
+      "topicId": 3228,
+      "categoryId": 7,
+      "slug": "practical-quantum-safe-bitcoin",
+      "title": "Practical Quantum Safe Bitcoin",
+      "number": 5,
+      "author": {
+        "handle": "Citrullin",
+        "name": "Philipp Blum",
+        "id": 2078
+      },
+      "createdAt": "2026-12-11T03:31:41.617Z",
+      "positive": 0
+    },
+    {
+      "id": 10025,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 57,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-11T03:28:33.249Z",
+      "positive": 3
+    },
+    {
+      "id": 10021,
+      "topicId": 3527,
+      "categoryId": 7,
+      "slug": "some-thoughts-on-tripwire",
+      "title": "Some thoughts on Tripwire",
+      "number": 2,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-11T02:42:18.480Z",
+      "positive": 0
+    },
+    {
+      "id": 10020,
+      "topicId": 3527,
+      "categoryId": 7,
+      "slug": "some-thoughts-on-tripwire",
+      "title": "Some thoughts on Tripwire",
+      "number": 1,
+      "author": {
+        "handle": "0300dbdd1b",
+        "name": "LesLie",
+        "id": 1151
+      },
+      "createdAt": "2026-12-11T02:02:04.328Z",
+      "positive": 0
+    },
+    {
+      "id": 10019,
+      "topicId": 3514,
+      "categoryId": 6,
+      "slug": "why-users-won-t-migrate-from-secp256k1",
+      "title": "Why users won’t migrate from secp256k1",
+      "number": 2,
+      "author": {
+        "handle": "cykros",
+        "name": "Cykros",
+        "id": 1959
+      },
+      "createdAt": "2026-12-11T01:41:58.225Z",
+      "positive": 0
+    },
+    {
+      "id": 10017,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 186,
+      "author": {
+        "handle": "sipa",
+        "name": "Pieter Wuille",
+        "id": 96
+      },
+      "createdAt": "2026-12-11T00:21:40.940Z",
+      "positive": 4
+    },
+    {
+      "id": 10016,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 185,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-11T00:17:34.364Z",
+      "positive": 1
+    },
+    {
+      "id": 10015,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 184,
+      "author": {
+        "handle": "moonsettler",
+        "name": "moonsettler",
+        "id": 48
+      },
+      "createdAt": "2026-12-11T00:16:04.336Z",
+      "positive": 0
+    },
+    {
+      "id": 10014,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 56,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-10T23:54:38.208Z",
+      "positive": 4
+    },
+    {
+      "id": 10010,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 183,
+      "author": {
+        "handle": "vnprc",
+        "name": "Evan",
+        "id": 503
+      },
+      "createdAt": "2026-12-10T23:38:20.111Z",
+      "positive": 0
+    },
     {
       "id": 10007,
       "topicId": 2158,
@@ -21,7 +546,7 @@
         "id": 48
       },
       "createdAt": "2026-12-10T22:49:23.323Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 10003,
@@ -111,7 +636,7 @@
         "id": 1926
       },
       "createdAt": "2026-12-10T21:00:32.321Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 9990,
@@ -5696,6 +6221,31 @@
           "id": 62,
           "slug": "htlc",
           "name": "htlc"
+        }
+      ]
+    },
+    {
+      "id": 3544,
+      "tags": [
+        {
+          "id": 39,
+          "slug": "post-quantum",
+          "name": "post-quantum"
+        }
+      ]
+    },
+    {
+      "id": 3527,
+      "tags": [
+        {
+          "id": 3,
+          "slug": "softfork",
+          "name": "softfork"
+        },
+        {
+          "id": 39,
+          "slug": "post-quantum",
+          "name": "post-quantum"
         }
       ]
     }

@@ -2,8 +2,8 @@
   "version": 1,
   "projectUrl": "https://github.com/orgs/bitcoin/projects/8",
   "provenance": "live",
-  "checkedAt": "2026-12-10T22:55:26.193Z",
-  "lastGoodAt": "2026-12-10T22:55:26.193Z",
+  "checkedAt": "2026-12-11T15:16:11.462Z",
+  "lastGoodAt": "2026-12-11T15:16:11.462Z",
   "board": {
     "public": true,
     "number": 8,
@@ -38,7 +38,7 @@
         "CI failed",
         "IPC"
       ],
-      "updatedAt": "2026-12-10T17:55:24.000Z",
+      "updatedAt": "2026-12-11T13:19:23.000Z",
       "author": {
         "handle": "ryanofsky",
         "name": "Ryan Ofsky",
@@ -588,6 +588,21 @@
       "upstreamUpdatedAt": "2026-12-10T17:55:24.000Z",
       "changes": [
         "Labels",
+        "Upstream item timestamp"
+      ]
+    },
+    {
+      "id": "109981376:b07e5370099ef03a9e738b52d2851cf2dfb230ac94c4b4e0ebe11eacfbe84155",
+      "kind": "change-observed",
+      "title": "ipc: add windows support",
+      "url": "https://github.com/bitcoin/bitcoin/pull/32387",
+      "labels": [
+        "CI failed",
+        "IPC"
+      ],
+      "observedAt": "2026-12-11T15:16:11.462Z",
+      "upstreamUpdatedAt": "2026-12-11T13:19:23.000Z",
+      "changes": [
         "Upstream item timestamp"
       ]
     }
