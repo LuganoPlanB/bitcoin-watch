@@ -1,13 +1,1003 @@
 {
   "version": 1,
   "provenance": "live",
-  "checkedAt": "2026-12-11T15:16:12.791Z",
-  "lastGoodAt": "2026-12-11T15:16:12.791Z",
+  "checkedAt": "2026-12-12T09:41:54.440Z",
+  "lastGoodAt": "2026-12-12T09:41:54.440Z",
   "coverageSince": "2026-12-06T06:06:50.864Z",
   "categoriesAt": "2026-12-09T10:17:48.400Z",
-  "lastPostId": 10067,
+  "lastPostId": 10164,
   "error": null,
   "posts": [
+    {
+      "id": 10164,
+      "topicId": 3583,
+      "categoryId": 7,
+      "slug": "deriving-shrincs-keys-from-a-bip39-seed-phrase",
+      "title": "Deriving SHRINCS keys from a BIP39 seed phrase",
+      "number": 1,
+      "author": {
+        "handle": "21Fruits",
+        "name": "21 Fruits",
+        "id": 2071
+      },
+      "createdAt": "2026-12-12T09:30:38.798Z",
+      "positive": 0
+    },
+    {
+      "id": 10159,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 69,
+      "author": {
+        "handle": "kloaec",
+        "name": "Kevin Loaec",
+        "id": 754
+      },
+      "createdAt": "2026-12-12T07:32:17.648Z",
+      "positive": 1
+    },
+    {
+      "id": 10158,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 68,
+      "author": {
+        "handle": "xstoicunicornx",
+        "name": null,
+        "id": 1156
+      },
+      "createdAt": "2026-12-12T07:18:55.065Z",
+      "positive": 1
+    },
+    {
+      "id": 10157,
+      "topicId": 3559,
+      "categoryId": 7,
+      "slug": "hashcover-safeguard-ecc-break-with-mimimal-change",
+      "title": "Hashcover: safeguard ECC break with mimimal change",
+      "number": 15,
+      "author": {
+        "handle": "dr-orlovsky",
+        "name": "Dr. Maxim Orlovsky",
+        "id": 482
+      },
+      "createdAt": "2026-12-12T07:07:05.334Z",
+      "positive": 0
+    },
+    {
+      "id": 10155,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 67,
+      "author": {
+        "handle": "kloaec",
+        "name": "Kevin Loaec",
+        "id": 754
+      },
+      "createdAt": "2026-12-12T06:46:54.728Z",
+      "positive": 1
+    },
+    {
+      "id": 10154,
+      "topicId": 3574,
+      "categoryId": 7,
+      "slug": "the-squeezing-effect-of-post-quantum-signatures-on-bitcoin-block-capacity",
+      "title": "The Squeezing Effect of Post-Quantum Signatures on Bitcoin Block Capacity",
+      "number": 5,
+      "author": {
+        "handle": "ohyijia",
+        "name": "Jackie",
+        "id": 2105
+      },
+      "createdAt": "2026-12-12T06:21:49.347Z",
+      "positive": 0
+    },
+    {
+      "id": 10153,
+      "topicId": 3574,
+      "categoryId": 7,
+      "slug": "the-squeezing-effect-of-post-quantum-signatures-on-bitcoin-block-capacity",
+      "title": "The Squeezing Effect of Post-Quantum Signatures on Bitcoin Block Capacity",
+      "number": 4,
+      "author": {
+        "handle": "gmaxwell",
+        "name": null,
+        "id": 699
+      },
+      "createdAt": "2026-12-12T06:17:37.689Z",
+      "positive": 0
+    },
+    {
+      "id": 10152,
+      "topicId": 3574,
+      "categoryId": 7,
+      "slug": "the-squeezing-effect-of-post-quantum-signatures-on-bitcoin-block-capacity",
+      "title": "The Squeezing Effect of Post-Quantum Signatures on Bitcoin Block Capacity",
+      "number": 3,
+      "author": {
+        "handle": "ohyijia",
+        "name": "Jackie",
+        "id": 2105
+      },
+      "createdAt": "2026-12-12T06:15:19.847Z",
+      "positive": 0
+    },
+    {
+      "id": 10151,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 66,
+      "author": {
+        "handle": "gmaxwell",
+        "name": null,
+        "id": 699
+      },
+      "createdAt": "2026-12-12T06:09:32.098Z",
+      "positive": 5
+    },
+    {
+      "id": 10149,
+      "topicId": 3574,
+      "categoryId": 7,
+      "slug": "the-squeezing-effect-of-post-quantum-signatures-on-bitcoin-block-capacity",
+      "title": "The Squeezing Effect of Post-Quantum Signatures on Bitcoin Block Capacity",
+      "number": 2,
+      "author": {
+        "handle": "gmaxwell",
+        "name": null,
+        "id": 699
+      },
+      "createdAt": "2026-12-12T05:50:28.319Z",
+      "positive": 1
+    },
+    {
+      "id": 10147,
+      "topicId": 3493,
+      "categoryId": 7,
+      "slug": "shorter-combined-secp256k1-p-521-signatures",
+      "title": "Shorter combined secp256k1+p-521 signatures",
+      "number": 8,
+      "author": {
+        "handle": "gmaxwell",
+        "name": null,
+        "id": 699
+      },
+      "createdAt": "2026-12-12T04:33:30.334Z",
+      "positive": 0
+    },
+    {
+      "id": 10146,
+      "topicId": 3575,
+      "categoryId": 7,
+      "slug": "hybrid-post-quantum-lightning-channels",
+      "title": "Hybrid Post Quantum Lightning Channels",
+      "number": 1,
+      "author": {
+        "handle": "roasbeef",
+        "name": null,
+        "id": 143
+      },
+      "createdAt": "2026-12-12T04:20:02.519Z",
+      "positive": 0
+    },
+    {
+      "id": 10145,
+      "topicId": 3574,
+      "categoryId": 7,
+      "slug": "the-squeezing-effect-of-post-quantum-signatures-on-bitcoin-block-capacity",
+      "title": "The Squeezing Effect of Post-Quantum Signatures on Bitcoin Block Capacity",
+      "number": 1,
+      "author": {
+        "handle": "ohyijia",
+        "name": "Jackie",
+        "id": 2105
+      },
+      "createdAt": "2026-12-12T03:35:30.426Z",
+      "positive": 0
+    },
+    {
+      "id": 10144,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 65,
+      "author": {
+        "handle": "moonsettler",
+        "name": "moonsettler",
+        "id": 48
+      },
+      "createdAt": "2026-12-12T02:55:56.631Z",
+      "positive": 0
+    },
+    {
+      "id": 10143,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 209,
+      "author": {
+        "handle": "kassandra",
+        "name": null,
+        "id": 2102
+      },
+      "createdAt": "2026-12-12T02:38:54.453Z",
+      "positive": 0
+    },
+    {
+      "id": 10142,
+      "topicId": 3559,
+      "categoryId": 7,
+      "slug": "hashcover-safeguard-ecc-break-with-mimimal-change",
+      "title": "Hashcover: safeguard ECC break with mimimal change",
+      "number": 14,
+      "author": {
+        "handle": "gmaxwell",
+        "name": null,
+        "id": 699
+      },
+      "createdAt": "2026-12-12T01:48:19.574Z",
+      "positive": 9
+    },
+    {
+      "id": 10139,
+      "topicId": 3559,
+      "categoryId": 7,
+      "slug": "hashcover-safeguard-ecc-break-with-mimimal-change",
+      "title": "Hashcover: safeguard ECC break with mimimal change",
+      "number": 13,
+      "author": {
+        "handle": "Citrullin",
+        "name": "Philipp Blum",
+        "id": 2078
+      },
+      "createdAt": "2026-12-12T01:23:28.732Z",
+      "positive": 0
+    },
+    {
+      "id": 10138,
+      "topicId": 3493,
+      "categoryId": 7,
+      "slug": "shorter-combined-secp256k1-p-521-signatures",
+      "title": "Shorter combined secp256k1+p-521 signatures",
+      "number": 7,
+      "author": {
+        "handle": "dghelm",
+        "name": "Daniel Helm",
+        "id": 2101
+      },
+      "createdAt": "2026-12-12T01:10:53.577Z",
+      "positive": 0
+    },
+    {
+      "id": 10137,
+      "topicId": 3559,
+      "categoryId": 7,
+      "slug": "hashcover-safeguard-ecc-break-with-mimimal-change",
+      "title": "Hashcover: safeguard ECC break with mimimal change",
+      "number": 12,
+      "author": {
+        "handle": "gmaxwell",
+        "name": null,
+        "id": 699
+      },
+      "createdAt": "2026-12-12T00:33:13.625Z",
+      "positive": 6
+    },
+    {
+      "id": 10136,
+      "topicId": 3454,
+      "categoryId": 7,
+      "slug": "reducing-the-stateless-shrincs-signature-size-constructions-trade-offs-and-open-research",
+      "title": "Reducing the stateless SHRINCS signature size: constructions, trade-offs, and open research",
+      "number": 7,
+      "author": {
+        "handle": "moonsettler",
+        "name": "moonsettler",
+        "id": 48
+      },
+      "createdAt": "2026-12-12T00:31:05.819Z",
+      "positive": 0
+    },
+    {
+      "id": 10135,
+      "topicId": 3559,
+      "categoryId": 7,
+      "slug": "hashcover-safeguard-ecc-break-with-mimimal-change",
+      "title": "Hashcover: safeguard ECC break with mimimal change",
+      "number": 11,
+      "author": {
+        "handle": "pyth",
+        "name": null,
+        "id": 834
+      },
+      "createdAt": "2026-12-12T00:24:31.387Z",
+      "positive": 2
+    },
+    {
+      "id": 10134,
+      "topicId": 3571,
+      "categoryId": 7,
+      "slug": "tripwire-work-factor-and-two-phase-opt-in-then-mandatory-tripwire",
+      "title": "Tripwire work factor and two-phase opt-in-then-mandatory tripwire",
+      "number": 1,
+      "author": {
+        "handle": "nothingmuch",
+        "name": null,
+        "id": 189
+      },
+      "createdAt": "2026-12-11T23:27:57.225Z",
+      "positive": 1
+    },
+    {
+      "id": 10133,
+      "topicId": 3454,
+      "categoryId": 7,
+      "slug": "reducing-the-stateless-shrincs-signature-size-constructions-trade-offs-and-open-research",
+      "title": "Reducing the stateless SHRINCS signature size: constructions, trade-offs, and open research",
+      "number": 6,
+      "author": {
+        "handle": "Faycal",
+        "name": null,
+        "id": 2026
+      },
+      "createdAt": "2026-12-11T23:26:22.092Z",
+      "positive": 1
+    },
+    {
+      "id": 10132,
+      "topicId": 2158,
+      "categoryId": 7,
+      "slug": "shrincs-324-byte-stateful-post-quantum-signatures-with-static-backups",
+      "title": "SHRINCS: 324-byte stateful post-quantum signatures with static backups",
+      "number": 29,
+      "author": {
+        "handle": "Razor",
+        "name": "Razor",
+        "id": 1199
+      },
+      "createdAt": "2026-12-11T23:18:44.904Z",
+      "positive": 0
+    },
+    {
+      "id": 10128,
+      "topicId": 3559,
+      "categoryId": 7,
+      "slug": "hashcover-safeguard-ecc-break-with-mimimal-change",
+      "title": "Hashcover: safeguard ECC break with mimimal change",
+      "number": 10,
+      "author": {
+        "handle": "darioAnongba",
+        "name": "Dario Nakamoto",
+        "id": 1960
+      },
+      "createdAt": "2026-12-11T22:50:13.324Z",
+      "positive": 0
+    },
+    {
+      "id": 10127,
+      "topicId": 3559,
+      "categoryId": 7,
+      "slug": "hashcover-safeguard-ecc-break-with-mimimal-change",
+      "title": "Hashcover: safeguard ECC break with mimimal change",
+      "number": 9,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-11T22:43:05.367Z",
+      "positive": 4
+    },
+    {
+      "id": 10126,
+      "topicId": 3559,
+      "categoryId": 7,
+      "slug": "hashcover-safeguard-ecc-break-with-mimimal-change",
+      "title": "Hashcover: safeguard ECC break with mimimal change",
+      "number": 8,
+      "author": {
+        "handle": "reardencode",
+        "name": "Brandon Black",
+        "id": 30
+      },
+      "createdAt": "2026-12-11T22:31:22.275Z",
+      "positive": 1
+    },
+    {
+      "id": 10125,
+      "topicId": 3567,
+      "categoryId": 7,
+      "slug": "hashcover-and-beyond-a-three-tier-path-with-shrincs-bigger-curves-and-tripwires",
+      "title": "Hashcover and beyond: a three-tier path with SHRINCS, bigger curves, and tripwires",
+      "number": 1,
+      "author": {
+        "handle": "reardencode",
+        "name": "Brandon Black",
+        "id": 30
+      },
+      "createdAt": "2026-12-11T22:23:27.123Z",
+      "positive": 0
+    },
+    {
+      "id": 10123,
+      "topicId": 3493,
+      "categoryId": 7,
+      "slug": "shorter-combined-secp256k1-p-521-signatures",
+      "title": "Shorter combined secp256k1+p-521 signatures",
+      "number": 6,
+      "author": {
+        "handle": "adiabat",
+        "name": "Tadge Dryja",
+        "id": 414
+      },
+      "createdAt": "2026-12-11T21:59:11.030Z",
+      "positive": 0
+    },
+    {
+      "id": 10121,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 208,
+      "author": {
+        "handle": "pinheadmz",
+        "name": "Matthew Zipkin",
+        "id": 120
+      },
+      "createdAt": "2026-12-11T21:54:48.452Z",
+      "positive": 2
+    },
+    {
+      "id": 10118,
+      "topicId": 3559,
+      "categoryId": 7,
+      "slug": "hashcover-safeguard-ecc-break-with-mimimal-change",
+      "title": "Hashcover: safeguard ECC break with mimimal change",
+      "number": 7,
+      "author": {
+        "handle": "oren-z0",
+        "name": "Oren",
+        "id": 1962
+      },
+      "createdAt": "2026-12-11T21:35:27.332Z",
+      "positive": 0
+    },
+    {
+      "id": 10117,
+      "topicId": 3559,
+      "categoryId": 7,
+      "slug": "hashcover-safeguard-ecc-break-with-mimimal-change",
+      "title": "Hashcover: safeguard ECC break with mimimal change",
+      "number": 6,
+      "author": {
+        "handle": "Citrullin",
+        "name": "Philipp Blum",
+        "id": 2078
+      },
+      "createdAt": "2026-12-11T21:12:46.990Z",
+      "positive": 0
+    },
+    {
+      "id": 10116,
+      "topicId": 3559,
+      "categoryId": 7,
+      "slug": "hashcover-safeguard-ecc-break-with-mimimal-change",
+      "title": "Hashcover: safeguard ECC break with mimimal change",
+      "number": 5,
+      "author": {
+        "handle": "dr-orlovsky",
+        "name": "Dr. Maxim Orlovsky",
+        "id": 482
+      },
+      "createdAt": "2026-12-11T20:52:53.587Z",
+      "positive": 0
+    },
+    {
+      "id": 10114,
+      "topicId": 3559,
+      "categoryId": 7,
+      "slug": "hashcover-safeguard-ecc-break-with-mimimal-change",
+      "title": "Hashcover: safeguard ECC break with mimimal change",
+      "number": 4,
+      "author": {
+        "handle": "jamesob",
+        "name": "James O'Beirne",
+        "id": 9
+      },
+      "createdAt": "2026-12-11T20:48:54.487Z",
+      "positive": 6
+    },
+    {
+      "id": 10112,
+      "topicId": 3559,
+      "categoryId": 7,
+      "slug": "hashcover-safeguard-ecc-break-with-mimimal-change",
+      "title": "Hashcover: safeguard ECC break with mimimal change",
+      "number": 3,
+      "author": {
+        "handle": "dr-orlovsky",
+        "name": "Dr. Maxim Orlovsky",
+        "id": 482
+      },
+      "createdAt": "2026-12-11T20:44:20.332Z",
+      "positive": 0
+    },
+    {
+      "id": 10111,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 64,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-11T20:29:11.895Z",
+      "positive": 2
+    },
+    {
+      "id": 10110,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 207,
+      "author": {
+        "handle": "conduition",
+        "name": null,
+        "id": 129
+      },
+      "createdAt": "2026-12-11T20:16:48.885Z",
+      "positive": 1
+    },
+    {
+      "id": 10109,
+      "topicId": 3559,
+      "categoryId": 7,
+      "slug": "hashcover-safeguard-ecc-break-with-mimimal-change",
+      "title": "Hashcover: safeguard ECC break with mimimal change",
+      "number": 2,
+      "author": {
+        "handle": "Danblitz",
+        "name": null,
+        "id": 1989
+      },
+      "createdAt": "2026-12-11T20:13:12.360Z",
+      "positive": 0
+    },
+    {
+      "id": 10106,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 63,
+      "author": {
+        "handle": "moonsettler",
+        "name": "moonsettler",
+        "id": 48
+      },
+      "createdAt": "2026-12-11T20:09:00.854Z",
+      "positive": 1
+    },
+    {
+      "id": 10105,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 62,
+      "author": {
+        "handle": "Danblitz",
+        "name": null,
+        "id": 1989
+      },
+      "createdAt": "2026-12-11T20:06:17.294Z",
+      "positive": 0
+    },
+    {
+      "id": 10104,
+      "topicId": 3559,
+      "categoryId": 7,
+      "slug": "hashcover-safeguard-ecc-break-with-mimimal-change",
+      "title": "Hashcover: safeguard ECC break with mimimal change",
+      "number": 1,
+      "author": {
+        "handle": "jamesob",
+        "name": "James O'Beirne",
+        "id": 9
+      },
+      "createdAt": "2026-12-11T19:57:25.250Z",
+      "positive": 11
+    },
+    {
+      "id": 10102,
+      "topicId": 3557,
+      "categoryId": 7,
+      "slug": "draft-bip-segwit-v3-512-bit-curve-upgrade-the-big-beautiful-curve-finney-512",
+      "title": "Draft BIP: SegWit v3 512-bit Curve Upgrade — \"The Big Beautiful Curve\" (Finney-512)",
+      "number": 2,
+      "author": {
+        "handle": "deuteragenie",
+        "name": "Deuteragenie",
+        "id": 2045
+      },
+      "createdAt": "2026-12-11T19:16:27.217Z",
+      "positive": 1
+    },
+    {
+      "id": 10101,
+      "topicId": 3128,
+      "categoryId": 8,
+      "slug": "handling-pq-signatures-on-the-stack",
+      "title": "Handling PQ signatures on the stack",
+      "number": 21,
+      "author": {
+        "handle": "moonsettler",
+        "name": "moonsettler",
+        "id": 48
+      },
+      "createdAt": "2026-12-11T19:07:16.632Z",
+      "positive": 0
+    },
+    {
+      "id": 10100,
+      "topicId": 3557,
+      "categoryId": 7,
+      "slug": "draft-bip-segwit-v3-512-bit-curve-upgrade-the-big-beautiful-curve-finney-512",
+      "title": "Draft BIP: SegWit v3 512-bit Curve Upgrade — \"The Big Beautiful Curve\" (Finney-512)",
+      "number": 1,
+      "author": {
+        "handle": "shocknet_justin",
+        "name": "Justin (shocknet)",
+        "id": 460
+      },
+      "createdAt": "2026-12-11T18:50:34.305Z",
+      "positive": 0
+    },
+    {
+      "id": 10098,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 206,
+      "author": {
+        "handle": "Connoravila1",
+        "name": "Connor Avila",
+        "id": 2087
+      },
+      "createdAt": "2026-12-11T18:20:02.750Z",
+      "positive": 0
+    },
+    {
+      "id": 10097,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 61,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-11T18:05:26.212Z",
+      "positive": 2
+    },
+    {
+      "id": 10094,
+      "topicId": 3128,
+      "categoryId": 8,
+      "slug": "handling-pq-signatures-on-the-stack",
+      "title": "Handling PQ signatures on the stack",
+      "number": 20,
+      "author": {
+        "handle": "ismaelsadeeq",
+        "name": "Abubakar Sadiq Ismail",
+        "id": 135
+      },
+      "createdAt": "2026-12-11T17:52:34.085Z",
+      "positive": 0
+    },
+    {
+      "id": 10093,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 205,
+      "author": {
+        "handle": "shehzanmaredia",
+        "name": "Shehzan Maredia",
+        "id": 524
+      },
+      "createdAt": "2026-12-11T17:52:21.874Z",
+      "positive": 0
+    },
+    {
+      "id": 10091,
+      "topicId": 3128,
+      "categoryId": 8,
+      "slug": "handling-pq-signatures-on-the-stack",
+      "title": "Handling PQ signatures on the stack",
+      "number": 19,
+      "author": {
+        "handle": "ismaelsadeeq",
+        "name": "Abubakar Sadiq Ismail",
+        "id": 135
+      },
+      "createdAt": "2026-12-11T17:42:18.520Z",
+      "positive": 1
+    },
+    {
+      "id": 10089,
+      "topicId": 3552,
+      "categoryId": 7,
+      "slug": "bip-draft-pay-to-script-tree-p2st-outputs-consensus-layer",
+      "title": "[BIP Draft] Pay-to-script tree (P2ST) outputs: consensus layer",
+      "number": 1,
+      "author": {
+        "handle": "dr-orlovsky",
+        "name": "Dr. Maxim Orlovsky",
+        "id": 482
+      },
+      "createdAt": "2026-12-11T17:28:09.327Z",
+      "positive": 2
+    },
+    {
+      "id": 10088,
+      "topicId": 3197,
+      "categoryId": 8,
+      "slug": "after-the-joint-statement-what-wallets-should-tell-everyday-users-about-quantum-exposure-right-now",
+      "title": "After the joint statement: what wallets should tell everyday users about quantum exposure right now",
+      "number": 10,
+      "author": {
+        "handle": "LearnBitcoin.com",
+        "name": null,
+        "id": 1532
+      },
+      "createdAt": "2026-12-11T17:14:25.420Z",
+      "positive": 0
+    },
+    {
+      "id": 10084,
+      "topicId": 3495,
+      "categoryId": 7,
+      "slug": "a-two-phases-approach-to-the-potential-cryptography-upgrade",
+      "title": "A two phases approach to the potential cryptography upgrade",
+      "number": 11,
+      "author": {
+        "handle": "pyth",
+        "name": null,
+        "id": 834
+      },
+      "createdAt": "2026-12-11T16:59:52.733Z",
+      "positive": 0
+    },
+    {
+      "id": 10083,
+      "topicId": 3495,
+      "categoryId": 7,
+      "slug": "a-two-phases-approach-to-the-potential-cryptography-upgrade",
+      "title": "A two phases approach to the potential cryptography upgrade",
+      "number": 10,
+      "author": {
+        "handle": "shinobi",
+        "name": "Shinobi",
+        "id": 1153
+      },
+      "createdAt": "2026-12-11T16:41:27.774Z",
+      "positive": 0
+    },
+    {
+      "id": 10082,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 204,
+      "author": {
+        "handle": "jkczyz",
+        "name": "Jeffrey Czyz",
+        "id": 111
+      },
+      "createdAt": "2026-12-11T16:41:17.073Z",
+      "positive": 2
+    },
+    {
+      "id": 10081,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 203,
+      "author": {
+        "handle": "bitgould",
+        "name": "Dan Gould",
+        "id": 17
+      },
+      "createdAt": "2026-12-11T16:40:42.144Z",
+      "positive": 6
+    },
+    {
+      "id": 10080,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 202,
+      "author": {
+        "handle": "sipa",
+        "name": "Pieter Wuille",
+        "id": 96
+      },
+      "createdAt": "2026-12-11T16:36:24.345Z",
+      "positive": 0
+    },
+    {
+      "id": 10079,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 201,
+      "author": {
+        "handle": "AntoineP",
+        "name": "Antoine Poinsot",
+        "id": 12
+      },
+      "createdAt": "2026-12-11T16:31:54.488Z",
+      "positive": 0
+    },
+    {
+      "id": 10078,
+      "topicId": 3454,
+      "categoryId": 7,
+      "slug": "reducing-the-stateless-shrincs-signature-size-constructions-trade-offs-and-open-research",
+      "title": "Reducing the stateless SHRINCS signature size: constructions, trade-offs, and open research",
+      "number": 5,
+      "author": {
+        "handle": "moonsettler",
+        "name": "moonsettler",
+        "id": 48
+      },
+      "createdAt": "2026-12-11T16:29:49.686Z",
+      "positive": 0
+    },
+    {
+      "id": 10077,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 200,
+      "author": {
+        "handle": "AntoineP",
+        "name": "Antoine Poinsot",
+        "id": 12
+      },
+      "createdAt": "2026-12-11T16:27:54.578Z",
+      "positive": 0
+    },
+    {
+      "id": 10076,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 199,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-11T16:13:09.479Z",
+      "positive": 0
+    },
+    {
+      "id": 10075,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 198,
+      "author": {
+        "handle": "rijndael",
+        "name": null,
+        "id": 288
+      },
+      "createdAt": "2026-12-11T16:10:55.058Z",
+      "positive": 0
+    },
+    {
+      "id": 10074,
+      "topicId": 3446,
+      "categoryId": 7,
+      "slug": "empirical-block-space-latency-benchmarks-for-post-quantum-signatures-under-bip-360-depth-1-p2mr-reproducible-offline-rust-cli",
+      "title": "Empirical Block-Space & Latency Benchmarks for Post-Quantum Signatures Under BIP-360 Depth-1 P2MR (Reproducible Offline Rust CLI)",
+      "number": 9,
+      "author": {
+        "handle": "AntPower",
+        "name": "antPower",
+        "id": 1974
+      },
+      "createdAt": "2026-12-11T16:02:50.053Z",
+      "positive": 0
+    },
+    {
+      "id": 10073,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 197,
+      "author": {
+        "handle": "RaoulMartyn",
+        "name": null,
+        "id": 2085
+      },
+      "createdAt": "2026-12-11T15:35:04.242Z",
+      "positive": 0
+    },
+    {
+      "id": 10072,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 196,
+      "author": {
+        "handle": "Faycal",
+        "name": null,
+        "id": 2026
+      },
+      "createdAt": "2026-12-11T15:30:54.018Z",
+      "positive": 1
+    },
+    {
+      "id": 10071,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 195,
+      "author": {
+        "handle": "shehzanmaredia",
+        "name": "Shehzan Maredia",
+        "id": 524
+      },
+      "createdAt": "2026-12-11T15:28:53.941Z",
+      "positive": 0
+    },
+    {
+      "id": 10070,
+      "topicId": 3454,
+      "categoryId": 7,
+      "slug": "reducing-the-stateless-shrincs-signature-size-constructions-trade-offs-and-open-research",
+      "title": "Reducing the stateless SHRINCS signature size: constructions, trade-offs, and open research",
+      "number": 4,
+      "author": {
+        "handle": "Faycal",
+        "name": null,
+        "id": 2026
+      },
+      "createdAt": "2026-12-11T15:21:12.222Z",
+      "positive": 1
+    },
     {
       "id": 10067,
       "topicId": 3338,
@@ -36,7 +1026,7 @@
         "id": 96
       },
       "createdAt": "2026-12-11T14:04:48.380Z",
-      "positive": 1
+      "positive": 2
     },
     {
       "id": 10063,
@@ -51,7 +1041,7 @@
         "id": 2088
       },
       "createdAt": "2026-12-11T13:51:27.717Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 10062,
@@ -66,7 +1056,7 @@
         "id": 656
       },
       "createdAt": "2026-12-11T13:49:56.990Z",
-      "positive": 1
+      "positive": 2
     },
     {
       "id": 10061,
@@ -96,7 +1086,7 @@
         "id": 2086
       },
       "createdAt": "2026-12-11T13:41:53.520Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 10059,
@@ -411,7 +1401,7 @@
         "id": 1926
       },
       "createdAt": "2026-12-11T03:28:33.249Z",
-      "positive": 3
+      "positive": 4
     },
     {
       "id": 10021,
@@ -6236,6 +7226,66 @@
     },
     {
       "id": 3527,
+      "tags": [
+        {
+          "id": 3,
+          "slug": "softfork",
+          "name": "softfork"
+        },
+        {
+          "id": 39,
+          "slug": "post-quantum",
+          "name": "post-quantum"
+        }
+      ]
+    },
+    {
+      "id": 3583,
+      "tags": []
+    },
+    {
+      "id": 3559,
+      "tags": []
+    },
+    {
+      "id": 3574,
+      "tags": [
+        {
+          "id": 18,
+          "slug": "bitcoin-core",
+          "name": "bitcoin-core"
+        },
+        {
+          "id": 39,
+          "slug": "post-quantum",
+          "name": "post-quantum"
+        }
+      ]
+    },
+    {
+      "id": 3575,
+      "tags": [
+        {
+          "id": 4,
+          "slug": "lightning",
+          "name": "lightning"
+        }
+      ]
+    },
+    {
+      "id": 3571,
+      "tags": []
+    },
+    {
+      "id": 3567,
+      "tags": []
+    },
+    {
+      "id": 3557,
+      "tags": []
+    },
+    {
+      "id": 3552,
       "tags": [
         {
           "id": 3,
