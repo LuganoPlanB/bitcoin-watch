@@ -1,13 +1,748 @@
 {
   "version": 1,
   "provenance": "live",
-  "checkedAt": "2026-12-13T04:34:49.653Z",
-  "lastGoodAt": "2026-12-13T04:34:49.653Z",
+  "checkedAt": "2026-12-13T21:47:42.747Z",
+  "lastGoodAt": "2026-12-13T21:47:42.747Z",
   "coverageSince": "2026-12-06T06:06:50.864Z",
   "categoriesAt": "2026-12-09T10:17:48.400Z",
-  "lastPostId": 10298,
+  "lastPostId": 10367,
   "error": null,
   "posts": [
+    {
+      "id": 10367,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 90,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-13T21:33:05.445Z",
+      "positive": 0
+    },
+    {
+      "id": 10365,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 43,
+      "author": {
+        "handle": "real-or-random",
+        "name": "Tim Ruffing",
+        "id": 340
+      },
+      "createdAt": "2026-12-13T20:56:07.760Z",
+      "positive": 0
+    },
+    {
+      "id": 10364,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 89,
+      "author": {
+        "handle": "shinobi",
+        "name": "Shinobi",
+        "id": 1153
+      },
+      "createdAt": "2026-12-13T20:54:18.507Z",
+      "positive": 0
+    },
+    {
+      "id": 10363,
+      "topicId": 2177,
+      "categoryId": 7,
+      "slug": "op-cc-a-simple-introspection-opcode-to-enable-cheaper-consolidations",
+      "title": "OP_CC: A simple introspection opcode to enable cheaper consolidations",
+      "number": 17,
+      "author": {
+        "handle": "JeremyRubin",
+        "name": "Jeremy Rubin",
+        "id": 224
+      },
+      "createdAt": "2026-12-13T20:42:51.370Z",
+      "positive": 0
+    },
+    {
+      "id": 10362,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 88,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-13T20:19:04.348Z",
+      "positive": 1
+    },
+    {
+      "id": 10361,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 42,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-13T20:04:25.702Z",
+      "positive": 1
+    },
+    {
+      "id": 10360,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 87,
+      "author": {
+        "handle": "shinobi",
+        "name": "Shinobi",
+        "id": 1153
+      },
+      "createdAt": "2026-12-13T19:58:33.663Z",
+      "positive": 0
+    },
+    {
+      "id": 10359,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 41,
+      "author": {
+        "handle": "AdamISZ",
+        "name": "Adam Gibson",
+        "id": 343
+      },
+      "createdAt": "2026-12-13T19:52:08.601Z",
+      "positive": 1
+    },
+    {
+      "id": 10358,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 86,
+      "author": {
+        "handle": "KaixuanZ",
+        "name": "Kaixuan Zhang",
+        "id": 2137
+      },
+      "createdAt": "2026-12-13T19:49:34.046Z",
+      "positive": 0
+    },
+    {
+      "id": 10357,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 40,
+      "author": {
+        "handle": "jla",
+        "name": null,
+        "id": 1744
+      },
+      "createdAt": "2026-12-13T19:44:44.959Z",
+      "positive": 0
+    },
+    {
+      "id": 10356,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 39,
+      "author": {
+        "handle": "adssx",
+        "name": null,
+        "id": 2146
+      },
+      "createdAt": "2026-12-13T19:31:42.737Z",
+      "positive": 1
+    },
+    {
+      "id": 10355,
+      "topicId": 3615,
+      "categoryId": 7,
+      "slug": "evidence-graded-settlement-handling-quantum-vulnerable-coins-without-a-freeze-spec-prototype-second-implementation",
+      "title": "Evidence-graded settlement: handling quantum-vulnerable coins without a freeze (spec, prototype, second implementation)",
+      "number": 10,
+      "author": {
+        "handle": "Danblitz",
+        "name": null,
+        "id": 1989
+      },
+      "createdAt": "2026-12-13T19:30:15.229Z",
+      "positive": 0
+    },
+    {
+      "id": 10354,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 85,
+      "author": {
+        "handle": "harding",
+        "name": "David A. Harding",
+        "id": 6
+      },
+      "createdAt": "2026-12-13T19:03:16.439Z",
+      "positive": 1
+    },
+    {
+      "id": 10353,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 84,
+      "author": {
+        "handle": "shinobi",
+        "name": "Shinobi",
+        "id": 1153
+      },
+      "createdAt": "2026-12-13T19:01:39.908Z",
+      "positive": 0
+    },
+    {
+      "id": 10352,
+      "topicId": 3637,
+      "categoryId": 7,
+      "slug": "what-survives-an-elliptic-curve-break-ownership-recovery-and-migration-of-existing-coins",
+      "title": "What survives an elliptic-curve break? Ownership, recovery, and migration of existing coins",
+      "number": 6,
+      "author": {
+        "handle": "JamesT",
+        "name": null,
+        "id": 2128
+      },
+      "createdAt": "2026-12-13T18:57:22.682Z",
+      "positive": 0
+    },
+    {
+      "id": 10351,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 83,
+      "author": {
+        "handle": "Phlebas",
+        "name": null,
+        "id": 1842
+      },
+      "createdAt": "2026-12-13T18:56:47.463Z",
+      "positive": 0
+    },
+    {
+      "id": 10350,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 82,
+      "author": {
+        "handle": "sipa",
+        "name": "Pieter Wuille",
+        "id": 96
+      },
+      "createdAt": "2026-12-13T18:20:42.770Z",
+      "positive": 1
+    },
+    {
+      "id": 10349,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 81,
+      "author": {
+        "handle": "sipa",
+        "name": "Pieter Wuille",
+        "id": 96
+      },
+      "createdAt": "2026-12-13T18:17:14.579Z",
+      "positive": 0
+    },
+    {
+      "id": 10348,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 80,
+      "author": {
+        "handle": "sipa",
+        "name": "Pieter Wuille",
+        "id": 96
+      },
+      "createdAt": "2026-12-13T18:02:33.417Z",
+      "positive": 0
+    },
+    {
+      "id": 10347,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 79,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-13T17:29:11.398Z",
+      "positive": 0
+    },
+    {
+      "id": 10346,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 78,
+      "author": {
+        "handle": "harding",
+        "name": "David A. Harding",
+        "id": 6
+      },
+      "createdAt": "2026-12-13T17:26:12.298Z",
+      "positive": 0
+    },
+    {
+      "id": 10345,
+      "topicId": 3637,
+      "categoryId": 7,
+      "slug": "what-survives-an-elliptic-curve-break-ownership-recovery-and-migration-of-existing-coins",
+      "title": "What survives an elliptic-curve break? Ownership, recovery, and migration of existing coins",
+      "number": 5,
+      "author": {
+        "handle": "shridlock",
+        "name": "Shridlock",
+        "id": 1824
+      },
+      "createdAt": "2026-12-13T17:11:19.303Z",
+      "positive": 0
+    },
+    {
+      "id": 10344,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 77,
+      "author": {
+        "handle": "conduition",
+        "name": null,
+        "id": 129
+      },
+      "createdAt": "2026-12-13T17:07:36.444Z",
+      "positive": 0
+    },
+    {
+      "id": 10341,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 76,
+      "author": {
+        "handle": "sipa",
+        "name": "Pieter Wuille",
+        "id": 96
+      },
+      "createdAt": "2026-12-13T16:44:39.512Z",
+      "positive": 3
+    },
+    {
+      "id": 10340,
+      "topicId": 3637,
+      "categoryId": 7,
+      "slug": "what-survives-an-elliptic-curve-break-ownership-recovery-and-migration-of-existing-coins",
+      "title": "What survives an elliptic-curve break? Ownership, recovery, and migration of existing coins",
+      "number": 4,
+      "author": {
+        "handle": "jonathanbulkeley",
+        "name": "Jonathan Bulkeley",
+        "id": 1889
+      },
+      "createdAt": "2026-12-13T16:40:19.977Z",
+      "positive": 0
+    },
+    {
+      "id": 10339,
+      "topicId": 3446,
+      "categoryId": 7,
+      "slug": "empirical-block-space-latency-benchmarks-for-post-quantum-signatures-under-bip-360-depth-1-p2mr-reproducible-offline-rust-cli",
+      "title": "Empirical Block-Space & Latency Benchmarks for Post-Quantum Signatures Under BIP-360 Depth-1 P2MR (Reproducible Offline Rust CLI)",
+      "number": 12,
+      "author": {
+        "handle": "jonathanbulkeley",
+        "name": "Jonathan Bulkeley",
+        "id": 1889
+      },
+      "createdAt": "2026-12-13T16:22:30.374Z",
+      "positive": 0
+    },
+    {
+      "id": 10338,
+      "topicId": 3454,
+      "categoryId": 7,
+      "slug": "reducing-the-stateless-shrincs-signature-size-constructions-trade-offs-and-open-research",
+      "title": "Reducing the stateless SHRINCS signature size: constructions, trade-offs, and open research",
+      "number": 8,
+      "author": {
+        "handle": "conduition",
+        "name": null,
+        "id": 129
+      },
+      "createdAt": "2026-12-13T16:14:06.241Z",
+      "positive": 1
+    },
+    {
+      "id": 10337,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 75,
+      "author": {
+        "handle": "pinheadmz",
+        "name": "Matthew Zipkin",
+        "id": 120
+      },
+      "createdAt": "2026-12-13T16:13:27.961Z",
+      "positive": 0
+    },
+    {
+      "id": 10336,
+      "topicId": 3615,
+      "categoryId": 7,
+      "slug": "evidence-graded-settlement-handling-quantum-vulnerable-coins-without-a-freeze-spec-prototype-second-implementation",
+      "title": "Evidence-graded settlement: handling quantum-vulnerable coins without a freeze (spec, prototype, second implementation)",
+      "number": 9,
+      "author": {
+        "handle": "jonathanbulkeley",
+        "name": "Jonathan Bulkeley",
+        "id": 1889
+      },
+      "createdAt": "2026-12-13T16:13:07.287Z",
+      "positive": 0
+    },
+    {
+      "id": 10335,
+      "topicId": 3637,
+      "categoryId": 7,
+      "slug": "what-survives-an-elliptic-curve-break-ownership-recovery-and-migration-of-existing-coins",
+      "title": "What survives an elliptic-curve break? Ownership, recovery, and migration of existing coins",
+      "number": 3,
+      "author": {
+        "handle": "Faycal",
+        "name": null,
+        "id": 2026
+      },
+      "createdAt": "2026-12-13T15:22:41.150Z",
+      "positive": 1
+    },
+    {
+      "id": 10334,
+      "topicId": 3637,
+      "categoryId": 7,
+      "slug": "what-survives-an-elliptic-curve-break-ownership-recovery-and-migration-of-existing-coins",
+      "title": "What survives an elliptic-curve break? Ownership, recovery, and migration of existing coins",
+      "number": 2,
+      "author": {
+        "handle": "Faycal",
+        "name": null,
+        "id": 2026
+      },
+      "createdAt": "2026-12-13T15:19:21.979Z",
+      "positive": 0
+    },
+    {
+      "id": 10333,
+      "topicId": 3637,
+      "categoryId": 7,
+      "slug": "what-survives-an-elliptic-curve-break-ownership-recovery-and-migration-of-existing-coins",
+      "title": "What survives an elliptic-curve break? Ownership, recovery, and migration of existing coins",
+      "number": 1,
+      "author": {
+        "handle": "Faycal",
+        "name": null,
+        "id": 2026
+      },
+      "createdAt": "2026-12-13T15:11:49.195Z",
+      "positive": 0
+    },
+    {
+      "id": 10332,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 37,
+      "author": {
+        "handle": "sipa",
+        "name": "Pieter Wuille",
+        "id": 96
+      },
+      "createdAt": "2026-12-13T14:47:49.021Z",
+      "positive": 3
+    },
+    {
+      "id": 10330,
+      "topicId": 3446,
+      "categoryId": 7,
+      "slug": "empirical-block-space-latency-benchmarks-for-post-quantum-signatures-under-bip-360-depth-1-p2mr-reproducible-offline-rust-cli",
+      "title": "Empirical Block-Space & Latency Benchmarks for Post-Quantum Signatures Under BIP-360 Depth-1 P2MR (Reproducible Offline Rust CLI)",
+      "number": 11,
+      "author": {
+        "handle": "AntPower",
+        "name": "antPower",
+        "id": 1974
+      },
+      "createdAt": "2026-12-13T13:47:01.918Z",
+      "positive": 0
+    },
+    {
+      "id": 10328,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 36,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-13T13:28:52.496Z",
+      "positive": 2
+    },
+    {
+      "id": 10327,
+      "topicId": 2498,
+      "categoryId": 7,
+      "slug": "qcap-a-bitcoin-native-quantum-canary-alert",
+      "title": "QCAP: A Bitcoin-Native Quantum Canary Alert",
+      "number": 10,
+      "author": {
+        "handle": "AdamISZ",
+        "name": "Adam Gibson",
+        "id": 343
+      },
+      "createdAt": "2026-12-13T13:14:41.274Z",
+      "positive": 0
+    },
+    {
+      "id": 10324,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 35,
+      "author": {
+        "handle": "Phlebas",
+        "name": null,
+        "id": 1842
+      },
+      "createdAt": "2026-12-13T12:54:32.969Z",
+      "positive": 0
+    },
+    {
+      "id": 10323,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 34,
+      "author": {
+        "handle": "AdamISZ",
+        "name": "Adam Gibson",
+        "id": 343
+      },
+      "createdAt": "2026-12-13T12:48:45.617Z",
+      "positive": 0
+    },
+    {
+      "id": 10322,
+      "topicId": 2158,
+      "categoryId": 7,
+      "slug": "shrincs-324-byte-stateful-post-quantum-signatures-with-static-backups",
+      "title": "SHRINCS: 324-byte stateful post-quantum signatures with static backups",
+      "number": 32,
+      "author": {
+        "handle": "Razor",
+        "name": "Razor",
+        "id": 1199
+      },
+      "createdAt": "2026-12-13T12:00:44.884Z",
+      "positive": 0
+    },
+    {
+      "id": 10321,
+      "topicId": 3615,
+      "categoryId": 7,
+      "slug": "evidence-graded-settlement-handling-quantum-vulnerable-coins-without-a-freeze-spec-prototype-second-implementation",
+      "title": "Evidence-graded settlement: handling quantum-vulnerable coins without a freeze (spec, prototype, second implementation)",
+      "number": 8,
+      "author": {
+        "handle": "Danblitz",
+        "name": null,
+        "id": 1989
+      },
+      "createdAt": "2026-12-13T11:48:17.105Z",
+      "positive": 0
+    },
+    {
+      "id": 10318,
+      "topicId": 3615,
+      "categoryId": 7,
+      "slug": "evidence-graded-settlement-handling-quantum-vulnerable-coins-without-a-freeze-spec-prototype-second-implementation",
+      "title": "Evidence-graded settlement: handling quantum-vulnerable coins without a freeze (spec, prototype, second implementation)",
+      "number": 7,
+      "author": {
+        "handle": "jonathanbulkeley",
+        "name": "Jonathan Bulkeley",
+        "id": 1889
+      },
+      "createdAt": "2026-12-13T10:19:10.515Z",
+      "positive": 0
+    },
+    {
+      "id": 10317,
+      "topicId": 3559,
+      "categoryId": 7,
+      "slug": "hashcover-safeguard-ecc-break-with-mimimal-change",
+      "title": "Hashcover: safeguard ECC break with mimimal change",
+      "number": 33,
+      "author": {
+        "handle": "KaixuanZ",
+        "name": "Kaixuan Zhang",
+        "id": 2137
+      },
+      "createdAt": "2026-12-13T09:36:19.114Z",
+      "positive": 1
+    },
+    {
+      "id": 10316,
+      "topicId": 3615,
+      "categoryId": 7,
+      "slug": "evidence-graded-settlement-handling-quantum-vulnerable-coins-without-a-freeze-spec-prototype-second-implementation",
+      "title": "Evidence-graded settlement: handling quantum-vulnerable coins without a freeze (spec, prototype, second implementation)",
+      "number": 6,
+      "author": {
+        "handle": "zipadoodlez",
+        "name": "Khaled J",
+        "id": 2027
+      },
+      "createdAt": "2026-12-13T09:25:48.650Z",
+      "positive": 0
+    },
+    {
+      "id": 10315,
+      "topicId": 3615,
+      "categoryId": 7,
+      "slug": "evidence-graded-settlement-handling-quantum-vulnerable-coins-without-a-freeze-spec-prototype-second-implementation",
+      "title": "Evidence-graded settlement: handling quantum-vulnerable coins without a freeze (spec, prototype, second implementation)",
+      "number": 5,
+      "author": {
+        "handle": "jonathanbulkeley",
+        "name": "Jonathan Bulkeley",
+        "id": 1889
+      },
+      "createdAt": "2026-12-13T09:20:56.772Z",
+      "positive": 0
+    },
+    {
+      "id": 10314,
+      "topicId": 3559,
+      "categoryId": 7,
+      "slug": "hashcover-safeguard-ecc-break-with-mimimal-change",
+      "title": "Hashcover: safeguard ECC break with mimimal change",
+      "number": 32,
+      "author": {
+        "handle": "zipadoodlez",
+        "name": "Khaled J",
+        "id": 2027
+      },
+      "createdAt": "2026-12-13T09:17:44.282Z",
+      "positive": 0
+    },
+    {
+      "id": 10310,
+      "topicId": 3615,
+      "categoryId": 7,
+      "slug": "evidence-graded-settlement-handling-quantum-vulnerable-coins-without-a-freeze-spec-prototype-second-implementation",
+      "title": "Evidence-graded settlement: handling quantum-vulnerable coins without a freeze (spec, prototype, second implementation)",
+      "number": 4,
+      "author": {
+        "handle": "Danblitz",
+        "name": null,
+        "id": 1989
+      },
+      "createdAt": "2026-12-13T08:55:38.939Z",
+      "positive": 0
+    },
+    {
+      "id": 10308,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 33,
+      "author": {
+        "handle": "conicalflask",
+        "name": null,
+        "id": 2142
+      },
+      "createdAt": "2026-12-13T08:19:13.133Z",
+      "positive": 4
+    },
+    {
+      "id": 10302,
+      "topicId": 3446,
+      "categoryId": 7,
+      "slug": "empirical-block-space-latency-benchmarks-for-post-quantum-signatures-under-bip-360-depth-1-p2mr-reproducible-offline-rust-cli",
+      "title": "Empirical Block-Space & Latency Benchmarks for Post-Quantum Signatures Under BIP-360 Depth-1 P2MR (Reproducible Offline Rust CLI)",
+      "number": 10,
+      "author": {
+        "handle": "jonathanbulkeley",
+        "name": "Jonathan Bulkeley",
+        "id": 1889
+      },
+      "createdAt": "2026-12-13T05:42:02.400Z",
+      "positive": 0
+    },
+    {
+      "id": 10300,
+      "topicId": 3615,
+      "categoryId": 7,
+      "slug": "evidence-graded-settlement-handling-quantum-vulnerable-coins-without-a-freeze-spec-prototype-second-implementation",
+      "title": "Evidence-graded settlement: handling quantum-vulnerable coins without a freeze (spec, prototype, second implementation)",
+      "number": 3,
+      "author": {
+        "handle": "jonathanbulkeley",
+        "name": "Jonathan Bulkeley",
+        "id": 1889
+      },
+      "createdAt": "2026-12-13T05:13:19.329Z",
+      "positive": 0
+    },
     {
       "id": 10298,
       "topicId": 3255,
@@ -36,7 +771,7 @@
         "id": 2085
       },
       "createdAt": "2026-12-13T04:03:20.495Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 10296,
@@ -81,7 +816,7 @@
         "id": 2128
       },
       "createdAt": "2026-12-13T00:28:08.283Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 10291,
@@ -96,7 +831,7 @@
         "id": 1928
       },
       "createdAt": "2026-12-13T00:27:31.263Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 10290,
@@ -111,7 +846,7 @@
         "id": 1153
       },
       "createdAt": "2026-12-13T00:06:27.543Z",
-      "positive": 1
+      "positive": 2
     },
     {
       "id": 10289,
@@ -141,7 +876,7 @@
         "id": 96
       },
       "createdAt": "2026-12-12T23:40:20.219Z",
-      "positive": 6
+      "positive": 14
     },
     {
       "id": 10286,
@@ -171,7 +906,7 @@
         "id": 1989
       },
       "createdAt": "2026-12-12T22:54:33.903Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 10278,
@@ -246,7 +981,7 @@
         "id": 1989
       },
       "createdAt": "2026-12-12T21:34:01.945Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 10266,
@@ -261,7 +996,7 @@
         "id": 2128
       },
       "createdAt": "2026-12-12T21:22:12.882Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 10264,
@@ -276,7 +1011,7 @@
         "id": 1153
       },
       "createdAt": "2026-12-12T20:56:24.025Z",
-      "positive": 4
+      "positive": 5
     },
     {
       "id": 10263,
@@ -411,7 +1146,7 @@
         "id": 129
       },
       "createdAt": "2026-12-12T19:30:49.509Z",
-      "positive": 0
+      "positive": 2
     },
     {
       "id": 10236,
@@ -516,7 +1251,7 @@
         "id": 71
       },
       "createdAt": "2026-12-12T18:30:26.125Z",
-      "positive": 7
+      "positive": 8
     },
     {
       "id": 10228,
@@ -546,7 +1281,7 @@
         "id": 3
       },
       "createdAt": "2026-12-12T17:46:35.261Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 10223,
@@ -696,7 +1431,7 @@
         "id": 71
       },
       "createdAt": "2026-12-12T16:30:01.572Z",
-      "positive": 4
+      "positive": 5
     },
     {
       "id": 10203,
@@ -8553,6 +9288,46 @@
           "id": 6,
           "slug": "miniscript",
           "name": "miniscript"
+        }
+      ]
+    },
+    {
+      "id": 2177,
+      "tags": [
+        {
+          "id": 3,
+          "slug": "softfork",
+          "name": "softfork"
+        },
+        {
+          "id": 8,
+          "slug": "taproot",
+          "name": "taproot"
+        }
+      ]
+    },
+    {
+      "id": 3637,
+      "tags": [
+        {
+          "id": 3,
+          "slug": "softfork",
+          "name": "softfork"
+        },
+        {
+          "id": 39,
+          "slug": "post-quantum",
+          "name": "post-quantum"
+        }
+      ]
+    },
+    {
+      "id": 2498,
+      "tags": [
+        {
+          "id": 39,
+          "slug": "post-quantum",
+          "name": "post-quantum"
         }
       ]
     }
