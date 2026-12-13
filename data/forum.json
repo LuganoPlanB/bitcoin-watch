@@ -1,13 +1,1228 @@
 {
   "version": 1,
   "provenance": "live",
-  "checkedAt": "2026-12-12T09:41:54.440Z",
-  "lastGoodAt": "2026-12-12T09:41:54.440Z",
+  "checkedAt": "2026-12-13T04:34:49.653Z",
+  "lastGoodAt": "2026-12-13T04:34:49.653Z",
   "coverageSince": "2026-12-06T06:06:50.864Z",
   "categoriesAt": "2026-12-09T10:17:48.400Z",
-  "lastPostId": 10164,
+  "lastPostId": 10298,
   "error": null,
   "posts": [
+    {
+      "id": 10298,
+      "topicId": 3255,
+      "categoryId": 8,
+      "slug": "a-static-page-that-tells-if-an-addresss-key-is-already-public-and-about-130-000-btc-behind-keys-shown-only-on-bitcoin-cash-and-other-chains",
+      "title": "A static page that tells if an address's key is already public, and about 130,000 BTC behind keys shown only on Bitcoin Cash and other chains",
+      "number": 14,
+      "author": {
+        "handle": "shridlock",
+        "name": "Shridlock",
+        "id": 1824
+      },
+      "createdAt": "2026-12-13T04:20:57.067Z",
+      "positive": 0
+    },
+    {
+      "id": 10297,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 74,
+      "author": {
+        "handle": "RaoulMartyn",
+        "name": null,
+        "id": 2085
+      },
+      "createdAt": "2026-12-13T04:03:20.495Z",
+      "positive": 0
+    },
+    {
+      "id": 10296,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 32,
+      "author": {
+        "handle": "KaixuanZ",
+        "name": "Kaixuan Zhang",
+        "id": 2137
+      },
+      "createdAt": "2026-12-13T01:49:42.248Z",
+      "positive": 0
+    },
+    {
+      "id": 10293,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 73,
+      "author": {
+        "handle": "KaixuanZ",
+        "name": "Kaixuan Zhang",
+        "id": 2137
+      },
+      "createdAt": "2026-12-13T01:33:55.866Z",
+      "positive": 1
+    },
+    {
+      "id": 10292,
+      "topicId": 3607,
+      "categoryId": 7,
+      "slug": "qsave-no-burn-quantum-migration-proposal-quantum-secure-asset-verification-escrow-qsave",
+      "title": "QSAVE No burn, Quantum Migration Proposal, Quantum Secure Asset Verification & Escrow (QSAVE)",
+      "number": 3,
+      "author": {
+        "handle": "JamesT",
+        "name": null,
+        "id": 2128
+      },
+      "createdAt": "2026-12-13T00:28:08.283Z",
+      "positive": 0
+    },
+    {
+      "id": 10291,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 31,
+      "author": {
+        "handle": "Jane",
+        "name": null,
+        "id": 1928
+      },
+      "createdAt": "2026-12-13T00:27:31.263Z",
+      "positive": 0
+    },
+    {
+      "id": 10290,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 30,
+      "author": {
+        "handle": "shinobi",
+        "name": "Shinobi",
+        "id": 1153
+      },
+      "createdAt": "2026-12-13T00:06:27.543Z",
+      "positive": 1
+    },
+    {
+      "id": 10289,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 218,
+      "author": {
+        "handle": "mda",
+        "name": null,
+        "id": 2135
+      },
+      "createdAt": "2026-12-13T00:06:18.911Z",
+      "positive": 0
+    },
+    {
+      "id": 10287,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 29,
+      "author": {
+        "handle": "sipa",
+        "name": "Pieter Wuille",
+        "id": 96
+      },
+      "createdAt": "2026-12-12T23:40:20.219Z",
+      "positive": 6
+    },
+    {
+      "id": 10286,
+      "topicId": 3527,
+      "categoryId": 7,
+      "slug": "some-thoughts-on-tripwire",
+      "title": "Some thoughts on Tripwire",
+      "number": 7,
+      "author": {
+        "handle": "shafemtol",
+        "name": null,
+        "id": 413
+      },
+      "createdAt": "2026-12-12T23:24:50.440Z",
+      "positive": 0
+    },
+    {
+      "id": 10283,
+      "topicId": 3615,
+      "categoryId": 7,
+      "slug": "evidence-graded-settlement-handling-quantum-vulnerable-coins-without-a-freeze-spec-prototype-second-implementation",
+      "title": "Evidence-graded settlement: handling quantum-vulnerable coins without a freeze (spec, prototype, second implementation)",
+      "number": 2,
+      "author": {
+        "handle": "Danblitz",
+        "name": null,
+        "id": 1989
+      },
+      "createdAt": "2026-12-12T22:54:33.903Z",
+      "positive": 0
+    },
+    {
+      "id": 10278,
+      "topicId": 3615,
+      "categoryId": 7,
+      "slug": "evidence-graded-settlement-handling-quantum-vulnerable-coins-without-a-freeze-spec-prototype-second-implementation",
+      "title": "Evidence-graded settlement: handling quantum-vulnerable coins without a freeze (spec, prototype, second implementation)",
+      "number": 1,
+      "author": {
+        "handle": "jonathanbulkeley",
+        "name": "Jonathan Bulkeley",
+        "id": 1889
+      },
+      "createdAt": "2026-12-12T22:40:00.683Z",
+      "positive": 0
+    },
+    {
+      "id": 10276,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 28,
+      "author": {
+        "handle": "Danblitz",
+        "name": null,
+        "id": 1989
+      },
+      "createdAt": "2026-12-12T22:30:27.648Z",
+      "positive": 0
+    },
+    {
+      "id": 10275,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 27,
+      "author": {
+        "handle": "Jane",
+        "name": null,
+        "id": 1928
+      },
+      "createdAt": "2026-12-12T22:30:27.059Z",
+      "positive": 0
+    },
+    {
+      "id": 10270,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 26,
+      "author": {
+        "handle": "shehzanmaredia",
+        "name": "Shehzan Maredia",
+        "id": 524
+      },
+      "createdAt": "2026-12-12T21:44:51.115Z",
+      "positive": 2
+    },
+    {
+      "id": 10267,
+      "topicId": 3607,
+      "categoryId": 7,
+      "slug": "qsave-no-burn-quantum-migration-proposal-quantum-secure-asset-verification-escrow-qsave",
+      "title": "QSAVE No burn, Quantum Migration Proposal, Quantum Secure Asset Verification & Escrow (QSAVE)",
+      "number": 2,
+      "author": {
+        "handle": "Danblitz",
+        "name": null,
+        "id": 1989
+      },
+      "createdAt": "2026-12-12T21:34:01.945Z",
+      "positive": 0
+    },
+    {
+      "id": 10266,
+      "topicId": 3607,
+      "categoryId": 7,
+      "slug": "qsave-no-burn-quantum-migration-proposal-quantum-secure-asset-verification-escrow-qsave",
+      "title": "QSAVE No burn, Quantum Migration Proposal, Quantum Secure Asset Verification & Escrow (QSAVE)",
+      "number": 1,
+      "author": {
+        "handle": "JamesT",
+        "name": null,
+        "id": 2128
+      },
+      "createdAt": "2026-12-12T21:22:12.882Z",
+      "positive": 0
+    },
+    {
+      "id": 10264,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 25,
+      "author": {
+        "handle": "shinobi",
+        "name": "Shinobi",
+        "id": 1153
+      },
+      "createdAt": "2026-12-12T20:56:24.025Z",
+      "positive": 4
+    },
+    {
+      "id": 10263,
+      "topicId": 3567,
+      "categoryId": 7,
+      "slug": "hashcover-and-beyond-a-three-tier-path-with-shrincs-bigger-curves-and-tripwires",
+      "title": "Hashcover and beyond: a three-tier path with SHRINCS, bigger curves, and tripwires",
+      "number": 2,
+      "author": {
+        "handle": "zipadoodlez",
+        "name": "Khaled J",
+        "id": 2027
+      },
+      "createdAt": "2026-12-12T20:55:39.453Z",
+      "positive": 0
+    },
+    {
+      "id": 10261,
+      "topicId": 3527,
+      "categoryId": 7,
+      "slug": "some-thoughts-on-tripwire",
+      "title": "Some thoughts on Tripwire",
+      "number": 6,
+      "author": {
+        "handle": "cykros",
+        "name": "Cykros",
+        "id": 1959
+      },
+      "createdAt": "2026-12-12T20:28:32.166Z",
+      "positive": 0
+    },
+    {
+      "id": 10259,
+      "topicId": 3559,
+      "categoryId": 7,
+      "slug": "hashcover-safeguard-ecc-break-with-mimimal-change",
+      "title": "Hashcover: safeguard ECC break with mimimal change",
+      "number": 31,
+      "author": {
+        "handle": "zipadoodlez",
+        "name": "Khaled J",
+        "id": 2027
+      },
+      "createdAt": "2026-12-12T20:19:09.580Z",
+      "positive": 0
+    },
+    {
+      "id": 10258,
+      "topicId": 3559,
+      "categoryId": 7,
+      "slug": "hashcover-safeguard-ecc-break-with-mimimal-change",
+      "title": "Hashcover: safeguard ECC break with mimimal change",
+      "number": 30,
+      "author": {
+        "handle": "xstoicunicornx",
+        "name": null,
+        "id": 1156
+      },
+      "createdAt": "2026-12-12T20:11:24.759Z",
+      "positive": 1
+    },
+    {
+      "id": 10257,
+      "topicId": 2158,
+      "categoryId": 7,
+      "slug": "shrincs-324-byte-stateful-post-quantum-signatures-with-static-backups",
+      "title": "SHRINCS: 324-byte stateful post-quantum signatures with static backups",
+      "number": 31,
+      "author": {
+        "handle": "jonasnick",
+        "name": null,
+        "id": 632
+      },
+      "createdAt": "2026-12-12T20:02:30.594Z",
+      "positive": 0
+    },
+    {
+      "id": 10256,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 24,
+      "author": {
+        "handle": "sjors",
+        "name": "Sjors Provoost",
+        "id": 71
+      },
+      "createdAt": "2026-12-12T19:54:42.590Z",
+      "positive": 1
+    },
+    {
+      "id": 10254,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 217,
+      "author": {
+        "handle": "sjors",
+        "name": "Sjors Provoost",
+        "id": 71
+      },
+      "createdAt": "2026-12-12T19:38:55.579Z",
+      "positive": 0
+    },
+    {
+      "id": 10253,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 23,
+      "author": {
+        "handle": "shinobi",
+        "name": "Shinobi",
+        "id": 1153
+      },
+      "createdAt": "2026-12-12T19:36:22.003Z",
+      "positive": 2
+    },
+    {
+      "id": 10252,
+      "topicId": 3559,
+      "categoryId": 7,
+      "slug": "hashcover-safeguard-ecc-break-with-mimimal-change",
+      "title": "Hashcover: safeguard ECC break with mimimal change",
+      "number": 29,
+      "author": {
+        "handle": "conduition",
+        "name": null,
+        "id": 129
+      },
+      "createdAt": "2026-12-12T19:30:49.509Z",
+      "positive": 0
+    },
+    {
+      "id": 10236,
+      "topicId": 3559,
+      "categoryId": 7,
+      "slug": "hashcover-safeguard-ecc-break-with-mimimal-change",
+      "title": "Hashcover: safeguard ECC break with mimimal change",
+      "number": 28,
+      "author": {
+        "handle": "jamesob",
+        "name": "James O'Beirne",
+        "id": 9
+      },
+      "createdAt": "2026-12-12T18:59:29.597Z",
+      "positive": 0
+    },
+    {
+      "id": 10235,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 216,
+      "author": {
+        "handle": "conduition",
+        "name": null,
+        "id": 129
+      },
+      "createdAt": "2026-12-12T18:57:55.492Z",
+      "positive": 0
+    },
+    {
+      "id": 10234,
+      "topicId": 3559,
+      "categoryId": 7,
+      "slug": "hashcover-safeguard-ecc-break-with-mimimal-change",
+      "title": "Hashcover: safeguard ECC break with mimimal change",
+      "number": 27,
+      "author": {
+        "handle": "conduition",
+        "name": null,
+        "id": 129
+      },
+      "createdAt": "2026-12-12T18:51:46.918Z",
+      "positive": 0
+    },
+    {
+      "id": 10233,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 22,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-12T18:49:19.226Z",
+      "positive": 0
+    },
+    {
+      "id": 10231,
+      "topicId": 3527,
+      "categoryId": 7,
+      "slug": "some-thoughts-on-tripwire",
+      "title": "Some thoughts on Tripwire",
+      "number": 5,
+      "author": {
+        "handle": "sjors",
+        "name": "Sjors Provoost",
+        "id": 71
+      },
+      "createdAt": "2026-12-12T18:37:26.560Z",
+      "positive": 0
+    },
+    {
+      "id": 10230,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 21,
+      "author": {
+        "handle": "JackH",
+        "name": null,
+        "id": 2119
+      },
+      "createdAt": "2026-12-12T18:31:30.119Z",
+      "positive": 1
+    },
+    {
+      "id": 10229,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 20,
+      "author": {
+        "handle": "sjors",
+        "name": "Sjors Provoost",
+        "id": 71
+      },
+      "createdAt": "2026-12-12T18:30:26.125Z",
+      "positive": 7
+    },
+    {
+      "id": 10228,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 19,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-12T18:19:56.320Z",
+      "positive": 2
+    },
+    {
+      "id": 10225,
+      "topicId": 3600,
+      "categoryId": 2,
+      "slug": "patent-disclosure-license-policy-discussion",
+      "title": "Patent disclosure/license policy discussion",
+      "number": 1,
+      "author": {
+        "handle": "ajtowns",
+        "name": "Anthony Towns",
+        "id": 3
+      },
+      "createdAt": "2026-12-12T17:46:35.261Z",
+      "positive": 0
+    },
+    {
+      "id": 10223,
+      "topicId": 3559,
+      "categoryId": 7,
+      "slug": "hashcover-safeguard-ecc-break-with-mimimal-change",
+      "title": "Hashcover: safeguard ECC break with mimimal change",
+      "number": 26,
+      "author": {
+        "handle": "reardencode",
+        "name": "Brandon Black",
+        "id": 30
+      },
+      "createdAt": "2026-12-12T17:37:19.657Z",
+      "positive": 1
+    },
+    {
+      "id": 10221,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 18,
+      "author": {
+        "handle": "shinobi",
+        "name": "Shinobi",
+        "id": 1153
+      },
+      "createdAt": "2026-12-12T17:23:38.549Z",
+      "positive": 4
+    },
+    {
+      "id": 10215,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 17,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-12T17:17:25.030Z",
+      "positive": 0
+    },
+    {
+      "id": 10214,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 16,
+      "author": {
+        "handle": "xstoicunicornx",
+        "name": null,
+        "id": 1156
+      },
+      "createdAt": "2026-12-12T17:07:39.386Z",
+      "positive": 2
+    },
+    {
+      "id": 10213,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 15,
+      "author": {
+        "handle": "shocknet_justin",
+        "name": "Justin (shocknet)",
+        "id": 460
+      },
+      "createdAt": "2026-12-12T17:07:19.036Z",
+      "positive": 0
+    },
+    {
+      "id": 10212,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 14,
+      "author": {
+        "handle": "shinobi",
+        "name": "Shinobi",
+        "id": 1153
+      },
+      "createdAt": "2026-12-12T16:57:48.783Z",
+      "positive": 2
+    },
+    {
+      "id": 10210,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 13,
+      "author": {
+        "handle": "shinobi",
+        "name": "Shinobi",
+        "id": 1153
+      },
+      "createdAt": "2026-12-12T16:55:13.223Z",
+      "positive": 0
+    },
+    {
+      "id": 10209,
+      "topicId": 3559,
+      "categoryId": 7,
+      "slug": "hashcover-safeguard-ecc-break-with-mimimal-change",
+      "title": "Hashcover: safeguard ECC break with mimimal change",
+      "number": 25,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-12T16:50:48.080Z",
+      "positive": 0
+    },
+    {
+      "id": 10205,
+      "topicId": 3559,
+      "categoryId": 7,
+      "slug": "hashcover-safeguard-ecc-break-with-mimimal-change",
+      "title": "Hashcover: safeguard ECC break with mimimal change",
+      "number": 23,
+      "author": {
+        "handle": "shinobi",
+        "name": "Shinobi",
+        "id": 1153
+      },
+      "createdAt": "2026-12-12T16:30:20.897Z",
+      "positive": 0
+    },
+    {
+      "id": 10204,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 12,
+      "author": {
+        "handle": "sjors",
+        "name": "Sjors Provoost",
+        "id": 71
+      },
+      "createdAt": "2026-12-12T16:30:01.572Z",
+      "positive": 4
+    },
+    {
+      "id": 10203,
+      "topicId": 3559,
+      "categoryId": 7,
+      "slug": "hashcover-safeguard-ecc-break-with-mimimal-change",
+      "title": "Hashcover: safeguard ECC break with mimimal change",
+      "number": 22,
+      "author": {
+        "handle": "jamesob",
+        "name": "James O'Beirne",
+        "id": 9
+      },
+      "createdAt": "2026-12-12T16:23:34.053Z",
+      "positive": 1
+    },
+    {
+      "id": 10202,
+      "topicId": 3559,
+      "categoryId": 7,
+      "slug": "hashcover-safeguard-ecc-break-with-mimimal-change",
+      "title": "Hashcover: safeguard ECC break with mimimal change",
+      "number": 21,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-12T16:18:53.974Z",
+      "positive": 0
+    },
+    {
+      "id": 10201,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 215,
+      "author": {
+        "handle": "sipa",
+        "name": "Pieter Wuille",
+        "id": 96
+      },
+      "createdAt": "2026-12-12T16:07:58.619Z",
+      "positive": 1
+    },
+    {
+      "id": 10200,
+      "topicId": 3557,
+      "categoryId": 7,
+      "slug": "draft-bip-segwit-v3-512-bit-curve-upgrade-the-big-beautiful-curve-finney-512",
+      "title": "Draft BIP: SegWit v3 512-bit Curve Upgrade — \"The Big Beautiful Curve\" (Finney-512)",
+      "number": 3,
+      "author": {
+        "handle": "shocknet_justin",
+        "name": "Justin (shocknet)",
+        "id": 460
+      },
+      "createdAt": "2026-12-12T16:01:13.136Z",
+      "positive": 0
+    },
+    {
+      "id": 10199,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 11,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-12T15:59:39.273Z",
+      "positive": 2
+    },
+    {
+      "id": 10198,
+      "topicId": 3559,
+      "categoryId": 7,
+      "slug": "hashcover-safeguard-ecc-break-with-mimimal-change",
+      "title": "Hashcover: safeguard ECC break with mimimal change",
+      "number": 20,
+      "author": {
+        "handle": "zipadoodlez",
+        "name": "Khaled J",
+        "id": 2027
+      },
+      "createdAt": "2026-12-12T15:56:26.342Z",
+      "positive": 0
+    },
+    {
+      "id": 10197,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 214,
+      "author": {
+        "handle": "Crypt-iQ",
+        "name": "Eugene",
+        "id": 253
+      },
+      "createdAt": "2026-12-12T15:54:50.506Z",
+      "positive": 0
+    },
+    {
+      "id": 10196,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 10,
+      "author": {
+        "handle": "pinheadmz",
+        "name": "Matthew Zipkin",
+        "id": 120
+      },
+      "createdAt": "2026-12-12T15:44:48.271Z",
+      "positive": 1
+    },
+    {
+      "id": 10195,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 9,
+      "author": {
+        "handle": "jla",
+        "name": null,
+        "id": 1744
+      },
+      "createdAt": "2026-12-12T15:41:15.418Z",
+      "positive": 0
+    },
+    {
+      "id": 10194,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 72,
+      "author": {
+        "handle": "Danblitz",
+        "name": null,
+        "id": 1989
+      },
+      "createdAt": "2026-12-12T15:28:23.211Z",
+      "positive": 0
+    },
+    {
+      "id": 10193,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 8,
+      "author": {
+        "handle": "pinheadmz",
+        "name": "Matthew Zipkin",
+        "id": 120
+      },
+      "createdAt": "2026-12-12T15:27:21.549Z",
+      "positive": 2
+    },
+    {
+      "id": 10192,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 7,
+      "author": {
+        "handle": "Danblitz",
+        "name": null,
+        "id": 1989
+      },
+      "createdAt": "2026-12-12T15:16:52.055Z",
+      "positive": 1
+    },
+    {
+      "id": 10191,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 6,
+      "author": {
+        "handle": "shinobi",
+        "name": "Shinobi",
+        "id": 1153
+      },
+      "createdAt": "2026-12-12T15:09:17.523Z",
+      "positive": 9
+    },
+    {
+      "id": 10190,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 5,
+      "author": {
+        "handle": "AdamISZ",
+        "name": "Adam Gibson",
+        "id": 343
+      },
+      "createdAt": "2026-12-12T14:53:42.577Z",
+      "positive": 3
+    },
+    {
+      "id": 10189,
+      "topicId": 3493,
+      "categoryId": 7,
+      "slug": "shorter-combined-secp256k1-p-521-signatures",
+      "title": "Shorter combined secp256k1+p-521 signatures",
+      "number": 10,
+      "author": {
+        "handle": "maaku",
+        "name": "maaku",
+        "id": 1918
+      },
+      "createdAt": "2026-12-12T14:51:06.167Z",
+      "positive": 0
+    },
+    {
+      "id": 10188,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 4,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-12T14:50:01.474Z",
+      "positive": 5
+    },
+    {
+      "id": 10187,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 71,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-12T14:34:08.637Z",
+      "positive": 1
+    },
+    {
+      "id": 10186,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 3,
+      "author": {
+        "handle": "jamesob",
+        "name": "James O'Beirne",
+        "id": 9
+      },
+      "createdAt": "2026-12-12T14:31:52.105Z",
+      "positive": 11
+    },
+    {
+      "id": 10185,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 2,
+      "author": {
+        "handle": "seed-cat",
+        "name": "Seed Cat",
+        "id": 1365
+      },
+      "createdAt": "2026-12-12T14:30:57.709Z",
+      "positive": 0
+    },
+    {
+      "id": 10184,
+      "topicId": 3088,
+      "categoryId": 7,
+      "slug": "how-much-btc-sits-behind-keys-or-scripts-already-on-chain-block-975-019",
+      "title": "How much BTC sits behind keys or scripts already on chain (block 975,019)",
+      "number": 6,
+      "author": {
+        "handle": "duncan0k",
+        "name": "Duncan0k",
+        "id": 1406
+      },
+      "createdAt": "2026-12-12T14:25:54.338Z",
+      "positive": 0
+    },
+    {
+      "id": 10183,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 70,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-12T13:15:33.384Z",
+      "positive": 0
+    },
+    {
+      "id": 10182,
+      "topicId": 3589,
+      "categoryId": 8,
+      "slug": "testing-hashed-heir-keys-pkh-and-fresh-heir-index-rotation-in-an-offline-inheritance-prototype-regtest",
+      "title": "Testing hashed heir keys (pkh()) and fresh heir-index rotation in an offline inheritance prototype (regtest)",
+      "number": 1,
+      "author": {
+        "handle": "btcguardianshq",
+        "name": null,
+        "id": 2114
+      },
+      "createdAt": "2026-12-12T13:10:31.666Z",
+      "positive": 0
+    },
+    {
+      "id": 10181,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 213,
+      "author": {
+        "handle": "Phlebas",
+        "name": null,
+        "id": 1842
+      },
+      "createdAt": "2026-12-12T13:08:19.768Z",
+      "positive": 0
+    },
+    {
+      "id": 10180,
+      "topicId": 3559,
+      "categoryId": 7,
+      "slug": "hashcover-safeguard-ecc-break-with-mimimal-change",
+      "title": "Hashcover: safeguard ECC break with mimimal change",
+      "number": 19,
+      "author": {
+        "handle": "reardencode",
+        "name": "Brandon Black",
+        "id": 30
+      },
+      "createdAt": "2026-12-12T13:05:23.629Z",
+      "positive": 1
+    },
+    {
+      "id": 10179,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 1,
+      "author": {
+        "handle": "real-or-random",
+        "name": "Tim Ruffing",
+        "id": 340
+      },
+      "createdAt": "2026-12-12T12:30:26.822Z",
+      "positive": 50
+    },
+    {
+      "id": 10176,
+      "topicId": 2158,
+      "categoryId": 7,
+      "slug": "shrincs-324-byte-stateful-post-quantum-signatures-with-static-backups",
+      "title": "SHRINCS: 324-byte stateful post-quantum signatures with static backups",
+      "number": 30,
+      "author": {
+        "handle": "moonsettler",
+        "name": "moonsettler",
+        "id": 48
+      },
+      "createdAt": "2026-12-12T11:37:09.425Z",
+      "positive": 0
+    },
+    {
+      "id": 10175,
+      "topicId": 3571,
+      "categoryId": 7,
+      "slug": "tripwire-work-factor-and-two-phase-opt-in-then-mandatory-tripwire",
+      "title": "Tripwire work factor and two-phase opt-in-then-mandatory tripwire",
+      "number": 2,
+      "author": {
+        "handle": "AdamISZ",
+        "name": "Adam Gibson",
+        "id": 343
+      },
+      "createdAt": "2026-12-12T11:35:31.331Z",
+      "positive": 1
+    },
+    {
+      "id": 10174,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 212,
+      "author": {
+        "handle": "oryhp",
+        "name": null,
+        "id": 2110
+      },
+      "createdAt": "2026-12-12T11:10:56.489Z",
+      "positive": 0
+    },
+    {
+      "id": 10173,
+      "topicId": 3559,
+      "categoryId": 7,
+      "slug": "hashcover-safeguard-ecc-break-with-mimimal-change",
+      "title": "Hashcover: safeguard ECC break with mimimal change",
+      "number": 18,
+      "author": {
+        "handle": "moonsettler",
+        "name": "moonsettler",
+        "id": 48
+      },
+      "createdAt": "2026-12-12T11:04:15.204Z",
+      "positive": 0
+    },
+    {
+      "id": 10172,
+      "topicId": 3493,
+      "categoryId": 7,
+      "slug": "shorter-combined-secp256k1-p-521-signatures",
+      "title": "Shorter combined secp256k1+p-521 signatures",
+      "number": 9,
+      "author": {
+        "handle": "AdamISZ",
+        "name": "Adam Gibson",
+        "id": 343
+      },
+      "createdAt": "2026-12-12T10:58:39.748Z",
+      "positive": 0
+    },
+    {
+      "id": 10171,
+      "topicId": 3559,
+      "categoryId": 7,
+      "slug": "hashcover-safeguard-ecc-break-with-mimimal-change",
+      "title": "Hashcover: safeguard ECC break with mimimal change",
+      "number": 17,
+      "author": {
+        "handle": "AdamISZ",
+        "name": "Adam Gibson",
+        "id": 343
+      },
+      "createdAt": "2026-12-12T10:50:51.084Z",
+      "positive": 0
+    },
+    {
+      "id": 10170,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 211,
+      "author": {
+        "handle": "moonsettler",
+        "name": "moonsettler",
+        "id": 48
+      },
+      "createdAt": "2026-12-12T10:29:24.303Z",
+      "positive": 0
+    },
+    {
+      "id": 10169,
+      "topicId": 3574,
+      "categoryId": 7,
+      "slug": "the-squeezing-effect-of-post-quantum-signatures-on-bitcoin-block-capacity",
+      "title": "The Squeezing Effect of Post-Quantum Signatures on Bitcoin Block Capacity",
+      "number": 6,
+      "author": {
+        "handle": "ohyijia",
+        "name": "Jackie",
+        "id": 2105
+      },
+      "createdAt": "2026-12-12T10:27:18.327Z",
+      "positive": 0
+    },
+    {
+      "id": 10168,
+      "topicId": 3559,
+      "categoryId": 7,
+      "slug": "hashcover-safeguard-ecc-break-with-mimimal-change",
+      "title": "Hashcover: safeguard ECC break with mimimal change",
+      "number": 16,
+      "author": {
+        "handle": "darioAnongba",
+        "name": "Dario Nakamoto",
+        "id": 1960
+      },
+      "createdAt": "2026-12-12T10:26:38.394Z",
+      "positive": 2
+    },
+    {
+      "id": 10167,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 210,
+      "author": {
+        "handle": "moonsettler",
+        "name": "moonsettler",
+        "id": 48
+      },
+      "createdAt": "2026-12-12T10:13:07.129Z",
+      "positive": 0
+    },
     {
       "id": 10164,
       "topicId": 3583,
@@ -36,7 +1251,7 @@
         "id": 754
       },
       "createdAt": "2026-12-12T07:32:17.648Z",
-      "positive": 1
+      "positive": 5
     },
     {
       "id": 10158,
@@ -51,7 +1266,7 @@
         "id": 1156
       },
       "createdAt": "2026-12-12T07:18:55.065Z",
-      "positive": 1
+      "positive": 3
     },
     {
       "id": 10157,
@@ -141,7 +1356,7 @@
         "id": 699
       },
       "createdAt": "2026-12-12T06:09:32.098Z",
-      "positive": 5
+      "positive": 9
     },
     {
       "id": 10149,
@@ -186,7 +1401,7 @@
         "id": 143
       },
       "createdAt": "2026-12-12T04:20:02.519Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 10145,
@@ -216,7 +1431,7 @@
         "id": 48
       },
       "createdAt": "2026-12-12T02:55:56.631Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 10143,
@@ -246,7 +1461,7 @@
         "id": 699
       },
       "createdAt": "2026-12-12T01:48:19.574Z",
-      "positive": 9
+      "positive": 18
     },
     {
       "id": 10139,
@@ -7296,6 +8511,48 @@
           "id": 39,
           "slug": "post-quantum",
           "name": "post-quantum"
+        }
+      ]
+    },
+    {
+      "id": 3588,
+      "tags": []
+    },
+    {
+      "id": 3607,
+      "tags": []
+    },
+    {
+      "id": 3615,
+      "tags": [
+        {
+          "id": 3,
+          "slug": "softfork",
+          "name": "softfork"
+        },
+        {
+          "id": 39,
+          "slug": "post-quantum",
+          "name": "post-quantum"
+        }
+      ]
+    },
+    {
+      "id": 3600,
+      "tags": []
+    },
+    {
+      "id": 3589,
+      "tags": [
+        {
+          "id": 39,
+          "slug": "post-quantum",
+          "name": "post-quantum"
+        },
+        {
+          "id": 6,
+          "slug": "miniscript",
+          "name": "miniscript"
         }
       ]
     }
