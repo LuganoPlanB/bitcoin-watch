@@ -1,13 +1,493 @@
 {
   "version": 1,
   "provenance": "live",
-  "checkedAt": "2026-12-13T21:47:42.747Z",
-  "lastGoodAt": "2026-12-13T21:47:42.747Z",
+  "checkedAt": "2026-12-14T14:19:52.498Z",
+  "lastGoodAt": "2026-12-14T14:19:52.498Z",
   "coverageSince": "2026-12-06T06:06:50.864Z",
   "categoriesAt": "2026-12-09T10:17:48.400Z",
-  "lastPostId": 10367,
+  "lastPostId": 10435,
   "error": null,
   "posts": [
+    {
+      "id": 10435,
+      "topicId": 3676,
+      "categoryId": 8,
+      "slug": "recovering-psbt-approval-state-after-wallet-or-coordinator-loss",
+      "title": "Recovering PSBT approval state after wallet or coordinator loss",
+      "number": 1,
+      "author": {
+        "handle": "bruce-104",
+        "name": "Bruce",
+        "id": 2155
+      },
+      "createdAt": "2026-12-14T14:05:05.547Z",
+      "positive": 0
+    },
+    {
+      "id": 10434,
+      "topicId": 3654,
+      "categoryId": 7,
+      "slug": "subject-question-about-the-technical-direction-of-bitcoin-s-post-quantum-upgrade",
+      "title": "Subject: Question About the Technical Direction of Bitcoin’s Post-Quantum Upgrade",
+      "number": 4,
+      "author": {
+        "handle": "Citrullin",
+        "name": "Philipp Blum",
+        "id": 2078
+      },
+      "createdAt": "2026-12-14T14:02:49.850Z",
+      "positive": 0
+    },
+    {
+      "id": 10422,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 219,
+      "author": {
+        "handle": "orangesurf",
+        "name": "orangesurf",
+        "id": 203
+      },
+      "createdAt": "2026-12-14T13:18:43.390Z",
+      "positive": 0
+    },
+    {
+      "id": 10421,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 51,
+      "author": {
+        "handle": "conicalflask",
+        "name": null,
+        "id": 2142
+      },
+      "createdAt": "2026-12-14T12:41:40.680Z",
+      "positive": 1
+    },
+    {
+      "id": 10420,
+      "topicId": 3666,
+      "categoryId": 7,
+      "slug": "shrincs-subaccounts-for-stateful-signatures-after-a-seed-restore",
+      "title": "SHRINCS: subaccounts for stateful signatures after a seed restore",
+      "number": 1,
+      "author": {
+        "handle": "sjors",
+        "name": "Sjors Provoost",
+        "id": 71
+      },
+      "createdAt": "2026-12-14T12:40:09.525Z",
+      "positive": 1
+    },
+    {
+      "id": 10419,
+      "topicId": 3665,
+      "categoryId": 7,
+      "slug": "hiding-pqc-delegation-in-ec-private-keys",
+      "title": "Hiding PQC delegation in EC private keys",
+      "number": 1,
+      "author": {
+        "handle": "moonsettler",
+        "name": "moonsettler",
+        "id": 48
+      },
+      "createdAt": "2026-12-14T12:31:17.174Z",
+      "positive": 0
+    },
+    {
+      "id": 10417,
+      "topicId": 3650,
+      "categoryId": 7,
+      "slug": "p2qop-a-gated-schnorr-leaf-and-a-hash-based-one-time-key-in-one-output",
+      "title": "P2QOP: a gated Schnorr leaf and a hash-based one-time key in one output",
+      "number": 3,
+      "author": {
+        "handle": "Connoravila1",
+        "name": "Connor Avila",
+        "id": 2087
+      },
+      "createdAt": "2026-12-14T12:23:11.664Z",
+      "positive": 0
+    },
+    {
+      "id": 10415,
+      "topicId": 3663,
+      "categoryId": 7,
+      "slug": "golditree-a-modular-non-coercive-soft-fork-proposal-for-hardening-bitcoin-cryptography-6-draft-bips-bip-54",
+      "title": "Golditree: A modular, non-coercive soft-fork proposal for hardening Bitcoin cryptography (6 Draft BIPs + BIP-54)",
+      "number": 1,
+      "author": {
+        "handle": "dr-orlovsky",
+        "name": "Dr. Maxim Orlovsky",
+        "id": 482
+      },
+      "createdAt": "2026-12-14T11:18:43.723Z",
+      "positive": 0
+    },
+    {
+      "id": 10413,
+      "topicId": 3446,
+      "categoryId": 7,
+      "slug": "empirical-block-space-latency-benchmarks-for-post-quantum-signatures-under-bip-360-depth-1-p2mr-reproducible-offline-rust-cli",
+      "title": "Empirical Block-Space & Latency Benchmarks for Post-Quantum Signatures Under BIP-360 Depth-1 P2MR (Reproducible Offline Rust CLI)",
+      "number": 13,
+      "author": {
+        "handle": "bruce-104",
+        "name": "Bruce",
+        "id": 2155
+      },
+      "createdAt": "2026-12-14T10:59:20.012Z",
+      "positive": 0
+    },
+    {
+      "id": 10411,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 50,
+      "author": {
+        "handle": "real-or-random",
+        "name": "Tim Ruffing",
+        "id": 340
+      },
+      "createdAt": "2026-12-14T10:02:00.724Z",
+      "positive": 0
+    },
+    {
+      "id": 10410,
+      "topicId": 3654,
+      "categoryId": 7,
+      "slug": "subject-question-about-the-technical-direction-of-bitcoin-s-post-quantum-upgrade",
+      "title": "Subject: Question About the Technical Direction of Bitcoin’s Post-Quantum Upgrade",
+      "number": 3,
+      "author": {
+        "handle": "mrkkk1999",
+        "name": "Mrkkk1999",
+        "id": 2121
+      },
+      "createdAt": "2026-12-14T09:39:26.168Z",
+      "positive": 0
+    },
+    {
+      "id": 10409,
+      "topicId": 3650,
+      "categoryId": 7,
+      "slug": "p2qop-a-gated-schnorr-leaf-and-a-hash-based-one-time-key-in-one-output",
+      "title": "P2QOP: a gated Schnorr leaf and a hash-based one-time key in one output",
+      "number": 2,
+      "author": {
+        "handle": "Razor",
+        "name": "Razor",
+        "id": 1199
+      },
+      "createdAt": "2026-12-14T09:37:34.709Z",
+      "positive": 0
+    },
+    {
+      "id": 10408,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 49,
+      "author": {
+        "handle": "real-or-random",
+        "name": "Tim Ruffing",
+        "id": 340
+      },
+      "createdAt": "2026-12-14T09:31:37.020Z",
+      "positive": 0
+    },
+    {
+      "id": 10407,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 48,
+      "author": {
+        "handle": "real-or-random",
+        "name": "Tim Ruffing",
+        "id": 340
+      },
+      "createdAt": "2026-12-14T09:20:38.679Z",
+      "positive": 0
+    },
+    {
+      "id": 10406,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 47,
+      "author": {
+        "handle": "sjors",
+        "name": "Sjors Provoost",
+        "id": 71
+      },
+      "createdAt": "2026-12-14T09:11:22.739Z",
+      "positive": 0
+    },
+    {
+      "id": 10405,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 46,
+      "author": {
+        "handle": "real-or-random",
+        "name": "Tim Ruffing",
+        "id": 340
+      },
+      "createdAt": "2026-12-14T08:34:00.319Z",
+      "positive": 0
+    },
+    {
+      "id": 10399,
+      "topicId": 3654,
+      "categoryId": 7,
+      "slug": "subject-question-about-the-technical-direction-of-bitcoin-s-post-quantum-upgrade",
+      "title": "Subject: Question About the Technical Direction of Bitcoin’s Post-Quantum Upgrade",
+      "number": 2,
+      "author": {
+        "handle": "sipa",
+        "name": "Pieter Wuille",
+        "id": 96
+      },
+      "createdAt": "2026-12-14T05:58:16.964Z",
+      "positive": 1
+    },
+    {
+      "id": 10396,
+      "topicId": 3654,
+      "categoryId": 7,
+      "slug": "subject-question-about-the-technical-direction-of-bitcoin-s-post-quantum-upgrade",
+      "title": "Subject: Question About the Technical Direction of Bitcoin’s Post-Quantum Upgrade",
+      "number": 1,
+      "author": {
+        "handle": "mrkkk1999",
+        "name": "Mrkkk1999",
+        "id": 2121
+      },
+      "createdAt": "2026-12-14T05:40:28.944Z",
+      "positive": 0
+    },
+    {
+      "id": 10392,
+      "topicId": 3615,
+      "categoryId": 7,
+      "slug": "evidence-graded-settlement-handling-quantum-vulnerable-coins-without-a-freeze-spec-prototype-second-implementation",
+      "title": "Evidence-graded settlement: handling quantum-vulnerable coins without a freeze (spec, prototype, second implementation)",
+      "number": 11,
+      "author": {
+        "handle": "jonathanbulkeley",
+        "name": "Jonathan Bulkeley",
+        "id": 1889
+      },
+      "createdAt": "2026-12-14T05:03:56.471Z",
+      "positive": 0
+    },
+    {
+      "id": 10391,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 97,
+      "author": {
+        "handle": "show1225",
+        "name": "Sho",
+        "id": 985
+      },
+      "createdAt": "2026-12-14T05:00:40.455Z",
+      "positive": 0
+    },
+    {
+      "id": 10390,
+      "topicId": 3650,
+      "categoryId": 7,
+      "slug": "p2qop-a-gated-schnorr-leaf-and-a-hash-based-one-time-key-in-one-output",
+      "title": "P2QOP: a gated Schnorr leaf and a hash-based one-time key in one output",
+      "number": 1,
+      "author": {
+        "handle": "Connoravila1",
+        "name": "Connor Avila",
+        "id": 2087
+      },
+      "createdAt": "2026-12-14T04:28:52.906Z",
+      "positive": 0
+    },
+    {
+      "id": 10385,
+      "topicId": 3600,
+      "categoryId": 2,
+      "slug": "patent-disclosure-license-policy-discussion",
+      "title": "Patent disclosure/license policy discussion",
+      "number": 2,
+      "author": {
+        "handle": "ariard",
+        "name": "Antoine Riard",
+        "id": 5
+      },
+      "createdAt": "2026-12-14T03:30:49.822Z",
+      "positive": 0
+    },
+    {
+      "id": 10383,
+      "topicId": 2177,
+      "categoryId": 7,
+      "slug": "op-cc-a-simple-introspection-opcode-to-enable-cheaper-consolidations",
+      "title": "OP_CC: A simple introspection opcode to enable cheaper consolidations",
+      "number": 19,
+      "author": {
+        "handle": "JeremyRubin",
+        "name": "Jeremy Rubin",
+        "id": 224
+      },
+      "createdAt": "2026-12-14T02:13:36.448Z",
+      "positive": 1
+    },
+    {
+      "id": 10381,
+      "topicId": 2177,
+      "categoryId": 7,
+      "slug": "op-cc-a-simple-introspection-opcode-to-enable-cheaper-consolidations",
+      "title": "OP_CC: A simple introspection opcode to enable cheaper consolidations",
+      "number": 18,
+      "author": {
+        "handle": "moonsettler",
+        "name": "moonsettler",
+        "id": 48
+      },
+      "createdAt": "2026-12-14T01:37:52.469Z",
+      "positive": 0
+    },
+    {
+      "id": 10380,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 45,
+      "author": {
+        "handle": "maaku",
+        "name": "maaku",
+        "id": 1918
+      },
+      "createdAt": "2026-12-14T00:08:55.832Z",
+      "positive": 0
+    },
+    {
+      "id": 10379,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 96,
+      "author": {
+        "handle": "conicalflask",
+        "name": null,
+        "id": 2142
+      },
+      "createdAt": "2026-12-14T00:02:29.808Z",
+      "positive": 0
+    },
+    {
+      "id": 10378,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 95,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-13T23:42:31.755Z",
+      "positive": 0
+    },
+    {
+      "id": 10377,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 94,
+      "author": {
+        "handle": "conicalflask",
+        "name": null,
+        "id": 2142
+      },
+      "createdAt": "2026-12-13T23:26:02.725Z",
+      "positive": 1
+    },
+    {
+      "id": 10374,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 44,
+      "author": {
+        "handle": "conicalflask",
+        "name": null,
+        "id": 2142
+      },
+      "createdAt": "2026-12-13T22:39:16.957Z",
+      "positive": 2
+    },
+    {
+      "id": 10373,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 93,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-13T22:37:44.452Z",
+      "positive": 2
+    },
+    {
+      "id": 10372,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 92,
+      "author": {
+        "handle": "fjahr",
+        "name": "Fabian",
+        "id": 205
+      },
+      "createdAt": "2026-12-13T22:35:18.694Z",
+      "positive": 0
+    },
+    {
+      "id": 10369,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 91,
+      "author": {
+        "handle": "shinobi",
+        "name": "Shinobi",
+        "id": 1153
+      },
+      "createdAt": "2026-12-13T22:14:58.085Z",
+      "positive": 0
+    },
     {
       "id": 10367,
       "topicId": 3485,
@@ -21,7 +501,7 @@
         "id": 1926
       },
       "createdAt": "2026-12-13T21:33:05.445Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 10365,
@@ -36,7 +516,7 @@
         "id": 340
       },
       "createdAt": "2026-12-13T20:56:07.760Z",
-      "positive": 0
+      "positive": 2
     },
     {
       "id": 10364,
@@ -66,7 +546,7 @@
         "id": 224
       },
       "createdAt": "2026-12-13T20:42:51.370Z",
-      "positive": 0
+      "positive": 2
     },
     {
       "id": 10362,
@@ -81,7 +561,7 @@
         "id": 1926
       },
       "createdAt": "2026-12-13T20:19:04.348Z",
-      "positive": 1
+      "positive": 2
     },
     {
       "id": 10361,
@@ -171,7 +651,7 @@
         "id": 2146
       },
       "createdAt": "2026-12-13T19:31:42.737Z",
-      "positive": 1
+      "positive": 2
     },
     {
       "id": 10355,
@@ -216,7 +696,7 @@
         "id": 1153
       },
       "createdAt": "2026-12-13T19:01:39.908Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 10352,
@@ -261,7 +741,7 @@
         "id": 96
       },
       "createdAt": "2026-12-13T18:20:42.770Z",
-      "positive": 1
+      "positive": 2
     },
     {
       "id": 10349,
@@ -8827,14 +9307,14 @@
       "id": 3123,
       "tags": [
         {
-          "id": 45,
-          "slug": "privacy",
-          "name": "privacy"
-        },
-        {
           "id": 33,
           "slug": "p2p",
           "name": "p2p"
+        },
+        {
+          "id": 45,
+          "slug": "privacy",
+          "name": "privacy"
         }
       ]
     },
@@ -9004,14 +9484,14 @@
           "name": "bitcoin-core"
         },
         {
-          "id": 19,
-          "slug": "announcement",
-          "name": "announcement"
-        },
-        {
           "id": 39,
           "slug": "post-quantum",
           "name": "post-quantum"
+        },
+        {
+          "id": 19,
+          "slug": "announcement",
+          "name": "announcement"
         }
       ]
     },
@@ -9330,6 +9810,78 @@
           "name": "post-quantum"
         }
       ]
+    },
+    {
+      "id": 3676,
+      "tags": [
+        {
+          "id": 39,
+          "slug": "post-quantum",
+          "name": "post-quantum"
+        },
+        {
+          "id": 17,
+          "slug": "wallet",
+          "name": "wallet"
+        },
+        {
+          "id": 21,
+          "slug": "psbt",
+          "name": "psbt"
+        },
+        {
+          "id": 43,
+          "slug": "backup",
+          "name": "backup"
+        }
+      ]
+    },
+    {
+      "id": 3654,
+      "tags": []
+    },
+    {
+      "id": 3666,
+      "tags": [
+        {
+          "id": 39,
+          "slug": "post-quantum",
+          "name": "post-quantum"
+        },
+        {
+          "id": 17,
+          "slug": "wallet",
+          "name": "wallet"
+        },
+        {
+          "id": 43,
+          "slug": "backup",
+          "name": "backup"
+        }
+      ]
+    },
+    {
+      "id": 3665,
+      "tags": []
+    },
+    {
+      "id": 3650,
+      "tags": [
+        {
+          "id": 3,
+          "slug": "softfork",
+          "name": "softfork"
+        },
+        {
+          "id": 39,
+          "slug": "post-quantum",
+          "name": "post-quantum"
+        }
+      ]
+    },
+    {
+      "id": 3663,
+      "tags": []
     }
   ],
   "categories": [
