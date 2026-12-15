@@ -1,13 +1,973 @@
 {
   "version": 1,
   "provenance": "live",
-  "checkedAt": "2026-12-14T14:19:52.498Z",
-  "lastGoodAt": "2026-12-14T14:19:52.498Z",
+  "checkedAt": "2026-12-15T14:00:54.038Z",
+  "lastGoodAt": "2026-12-15T14:00:54.038Z",
   "coverageSince": "2026-12-06T06:06:50.864Z",
   "categoriesAt": "2026-12-09T10:17:48.400Z",
-  "lastPostId": 10435,
+  "lastPostId": 10534,
   "error": null,
   "posts": [
+    {
+      "id": 10534,
+      "topicId": 3454,
+      "categoryId": 7,
+      "slug": "reducing-the-stateless-shrincs-signature-size-constructions-trade-offs-and-open-research",
+      "title": "Reducing the stateless SHRINCS signature size: constructions, trade-offs, and open research",
+      "number": 10,
+      "author": {
+        "handle": "moonsettler",
+        "name": "moonsettler",
+        "id": 48
+      },
+      "createdAt": "2026-12-15T13:59:25.993Z",
+      "positive": 0
+    },
+    {
+      "id": 10530,
+      "topicId": 3666,
+      "categoryId": 7,
+      "slug": "shrincs-subaccounts-for-stateful-signatures-after-a-seed-restore",
+      "title": "SHRINCS: subaccounts for stateful signatures after a seed restore",
+      "number": 13,
+      "author": {
+        "handle": "bruce-104",
+        "name": "Bruce",
+        "id": 2155
+      },
+      "createdAt": "2026-12-15T13:37:47.253Z",
+      "positive": 1
+    },
+    {
+      "id": 10529,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 224,
+      "author": {
+        "handle": "Phlebas",
+        "name": null,
+        "id": 1842
+      },
+      "createdAt": "2026-12-15T13:35:40.012Z",
+      "positive": 0
+    },
+    {
+      "id": 10528,
+      "topicId": 3637,
+      "categoryId": 7,
+      "slug": "what-survives-an-elliptic-curve-break-ownership-recovery-and-migration-of-existing-coins",
+      "title": "What survives an elliptic-curve break? Ownership, recovery, and migration of existing coins",
+      "number": 15,
+      "author": {
+        "handle": "bruce-104",
+        "name": "Bruce",
+        "id": 2155
+      },
+      "createdAt": "2026-12-15T13:31:27.775Z",
+      "positive": 0
+    },
+    {
+      "id": 10527,
+      "topicId": 3637,
+      "categoryId": 7,
+      "slug": "what-survives-an-elliptic-curve-break-ownership-recovery-and-migration-of-existing-coins",
+      "title": "What survives an elliptic-curve break? Ownership, recovery, and migration of existing coins",
+      "number": 14,
+      "author": {
+        "handle": "jonathanbulkeley",
+        "name": "Jonathan Bulkeley",
+        "id": 1889
+      },
+      "createdAt": "2026-12-15T13:20:39.252Z",
+      "positive": 0
+    },
+    {
+      "id": 10526,
+      "topicId": 3710,
+      "categoryId": 8,
+      "slug": "could-someone-run-a-paired-shrincs-benchmark-on-a-jade-plus",
+      "title": "Could someone run a paired SHRINCS benchmark on a Jade Plus?",
+      "number": 1,
+      "author": {
+        "handle": "bruce-104",
+        "name": "Bruce",
+        "id": 2155
+      },
+      "createdAt": "2026-12-15T13:06:52.424Z",
+      "positive": 0
+    },
+    {
+      "id": 10525,
+      "topicId": 3666,
+      "categoryId": 7,
+      "slug": "shrincs-subaccounts-for-stateful-signatures-after-a-seed-restore",
+      "title": "SHRINCS: subaccounts for stateful signatures after a seed restore",
+      "number": 12,
+      "author": {
+        "handle": "sjors",
+        "name": "Sjors Provoost",
+        "id": 71
+      },
+      "createdAt": "2026-12-15T13:04:25.918Z",
+      "positive": 0
+    },
+    {
+      "id": 10524,
+      "topicId": 3666,
+      "categoryId": 7,
+      "slug": "shrincs-subaccounts-for-stateful-signatures-after-a-seed-restore",
+      "title": "SHRINCS: subaccounts for stateful signatures after a seed restore",
+      "number": 11,
+      "author": {
+        "handle": "bruce-104",
+        "name": "Bruce",
+        "id": 2155
+      },
+      "createdAt": "2026-12-15T12:47:24.441Z",
+      "positive": 0
+    },
+    {
+      "id": 10523,
+      "topicId": 3559,
+      "categoryId": 7,
+      "slug": "hashcover-safeguard-ecc-break-with-mimimal-change",
+      "title": "Hashcover: safeguard ECC break with mimimal change",
+      "number": 39,
+      "author": {
+        "handle": "darioAnongba",
+        "name": "Dario Nakamoto",
+        "id": 1960
+      },
+      "createdAt": "2026-12-15T12:42:15.258Z",
+      "positive": 0
+    },
+    {
+      "id": 10522,
+      "topicId": 2498,
+      "categoryId": 7,
+      "slug": "qcap-a-bitcoin-native-quantum-canary-alert",
+      "title": "QCAP: A Bitcoin-Native Quantum Canary Alert",
+      "number": 12,
+      "author": {
+        "handle": "sipa",
+        "name": "Pieter Wuille",
+        "id": 96
+      },
+      "createdAt": "2026-12-15T12:15:56.480Z",
+      "positive": 0
+    },
+    {
+      "id": 10521,
+      "topicId": 2498,
+      "categoryId": 7,
+      "slug": "qcap-a-bitcoin-native-quantum-canary-alert",
+      "title": "QCAP: A Bitcoin-Native Quantum Canary Alert",
+      "number": 11,
+      "author": {
+        "handle": "AdamISZ",
+        "name": "Adam Gibson",
+        "id": 343
+      },
+      "createdAt": "2026-12-15T12:13:08.029Z",
+      "positive": 0
+    },
+    {
+      "id": 10520,
+      "topicId": 3709,
+      "categoryId": 8,
+      "slug": "quality-assurance-in-bitcoins-post-quantum-efforts",
+      "title": "Quality Assurance in Bitcoin's Post-Quantum Efforts",
+      "number": 2,
+      "author": {
+        "handle": "bruce-104",
+        "name": "Bruce",
+        "id": 2155
+      },
+      "createdAt": "2026-12-15T11:59:20.947Z",
+      "positive": 1
+    },
+    {
+      "id": 10519,
+      "topicId": 3666,
+      "categoryId": 7,
+      "slug": "shrincs-subaccounts-for-stateful-signatures-after-a-seed-restore",
+      "title": "SHRINCS: subaccounts for stateful signatures after a seed restore",
+      "number": 10,
+      "author": {
+        "handle": "sjors",
+        "name": "Sjors Provoost",
+        "id": 71
+      },
+      "createdAt": "2026-12-15T11:47:01.369Z",
+      "positive": 0
+    },
+    {
+      "id": 10518,
+      "topicId": 3637,
+      "categoryId": 7,
+      "slug": "what-survives-an-elliptic-curve-break-ownership-recovery-and-migration-of-existing-coins",
+      "title": "What survives an elliptic-curve break? Ownership, recovery, and migration of existing coins",
+      "number": 13,
+      "author": {
+        "handle": "bruce-104",
+        "name": "Bruce",
+        "id": 2155
+      },
+      "createdAt": "2026-12-15T11:40:37.041Z",
+      "positive": 0
+    },
+    {
+      "id": 10516,
+      "topicId": 3666,
+      "categoryId": 7,
+      "slug": "shrincs-subaccounts-for-stateful-signatures-after-a-seed-restore",
+      "title": "SHRINCS: subaccounts for stateful signatures after a seed restore",
+      "number": 9,
+      "author": {
+        "handle": "bruce-104",
+        "name": "Bruce",
+        "id": 2155
+      },
+      "createdAt": "2026-12-15T11:30:00.108Z",
+      "positive": 0
+    },
+    {
+      "id": 10515,
+      "topicId": 3709,
+      "categoryId": 8,
+      "slug": "quality-assurance-in-bitcoins-post-quantum-efforts",
+      "title": "Quality Assurance in Bitcoin's Post-Quantum Efforts",
+      "number": 1,
+      "author": {
+        "handle": "bruno",
+        "name": "Bruno Garcia",
+        "id": 72
+      },
+      "createdAt": "2026-12-15T11:29:07.057Z",
+      "positive": 1
+    },
+    {
+      "id": 10512,
+      "topicId": 3559,
+      "categoryId": 7,
+      "slug": "hashcover-safeguard-ecc-break-with-mimimal-change",
+      "title": "Hashcover: safeguard ECC break with mimimal change",
+      "number": 38,
+      "author": {
+        "handle": "jeffg",
+        "name": null,
+        "id": 1956
+      },
+      "createdAt": "2026-12-15T11:09:19.377Z",
+      "positive": 1
+    },
+    {
+      "id": 10511,
+      "topicId": 3559,
+      "categoryId": 7,
+      "slug": "hashcover-safeguard-ecc-break-with-mimimal-change",
+      "title": "Hashcover: safeguard ECC break with mimimal change",
+      "number": 37,
+      "author": {
+        "handle": "Nuh",
+        "name": "Nuh",
+        "id": 758
+      },
+      "createdAt": "2026-12-15T11:07:19.407Z",
+      "positive": 0
+    },
+    {
+      "id": 10510,
+      "topicId": 3706,
+      "categoryId": 6,
+      "slug": "agent-based-tools-for-thinking-about-bitcoin-and-ai",
+      "title": "Agent-based tools for thinking about Bitcoin and AI",
+      "number": 1,
+      "author": {
+        "handle": "bgb4",
+        "name": null,
+        "id": 1904
+      },
+      "createdAt": "2026-12-15T11:04:59.127Z",
+      "positive": 0
+    },
+    {
+      "id": 10509,
+      "topicId": 3637,
+      "categoryId": 7,
+      "slug": "what-survives-an-elliptic-curve-break-ownership-recovery-and-migration-of-existing-coins",
+      "title": "What survives an elliptic-curve break? Ownership, recovery, and migration of existing coins",
+      "number": 12,
+      "author": {
+        "handle": "jonathanbulkeley",
+        "name": "Jonathan Bulkeley",
+        "id": 1889
+      },
+      "createdAt": "2026-12-15T11:01:23.694Z",
+      "positive": 0
+    },
+    {
+      "id": 10508,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 56,
+      "author": {
+        "handle": "panicfarm",
+        "name": "AM",
+        "id": 2168
+      },
+      "createdAt": "2026-12-15T10:44:26.982Z",
+      "positive": 0
+    },
+    {
+      "id": 10506,
+      "topicId": 3637,
+      "categoryId": 7,
+      "slug": "what-survives-an-elliptic-curve-break-ownership-recovery-and-migration-of-existing-coins",
+      "title": "What survives an elliptic-curve break? Ownership, recovery, and migration of existing coins",
+      "number": 11,
+      "author": {
+        "handle": "bruce-104",
+        "name": "Bruce",
+        "id": 2155
+      },
+      "createdAt": "2026-12-15T10:17:53.697Z",
+      "positive": 0
+    },
+    {
+      "id": 10505,
+      "topicId": 3559,
+      "categoryId": 7,
+      "slug": "hashcover-safeguard-ecc-break-with-mimimal-change",
+      "title": "Hashcover: safeguard ECC break with mimimal change",
+      "number": 36,
+      "author": {
+        "handle": "misa",
+        "name": null,
+        "id": 2048
+      },
+      "createdAt": "2026-12-15T10:06:52.736Z",
+      "positive": 0
+    },
+    {
+      "id": 10503,
+      "topicId": 3703,
+      "categoryId": 7,
+      "slug": "a-directory-of-post-quantum-proposals-and-prototypes-pqbitcoin-fans",
+      "title": "A directory of post-quantum proposals and prototypes (pqbitcoin.fans)",
+      "number": 1,
+      "author": {
+        "handle": "optout",
+        "name": "Opt Out",
+        "id": 1001
+      },
+      "createdAt": "2026-12-15T09:07:22.121Z",
+      "positive": 0
+    },
+    {
+      "id": 10502,
+      "topicId": 3527,
+      "categoryId": 7,
+      "slug": "some-thoughts-on-tripwire",
+      "title": "Some thoughts on Tripwire",
+      "number": 13,
+      "author": {
+        "handle": "landabaso",
+        "name": "landabaso",
+        "id": 2014
+      },
+      "createdAt": "2026-12-15T08:46:36.524Z",
+      "positive": 0
+    },
+    {
+      "id": 10501,
+      "topicId": 3446,
+      "categoryId": 7,
+      "slug": "empirical-block-space-latency-benchmarks-for-post-quantum-signatures-under-bip-360-depth-1-p2mr-reproducible-offline-rust-cli",
+      "title": "Empirical Block-Space & Latency Benchmarks for Post-Quantum Signatures Under BIP-360 Depth-1 P2MR (Reproducible Offline Rust CLI)",
+      "number": 18,
+      "author": {
+        "handle": "jonathanbulkeley",
+        "name": "Jonathan Bulkeley",
+        "id": 1889
+      },
+      "createdAt": "2026-12-15T08:46:12.365Z",
+      "positive": 0
+    },
+    {
+      "id": 10500,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 55,
+      "author": {
+        "handle": "deuteragenie",
+        "name": "Deuteragenie",
+        "id": 2045
+      },
+      "createdAt": "2026-12-15T07:24:18.597Z",
+      "positive": 1
+    },
+    {
+      "id": 10498,
+      "topicId": 3527,
+      "categoryId": 7,
+      "slug": "some-thoughts-on-tripwire",
+      "title": "Some thoughts on Tripwire",
+      "number": 12,
+      "author": {
+        "handle": "polespinasa",
+        "name": "Pol Espinasa",
+        "id": 920
+      },
+      "createdAt": "2026-12-15T07:19:29.289Z",
+      "positive": 1
+    },
+    {
+      "id": 10496,
+      "topicId": 3700,
+      "categoryId": 6,
+      "slug": "can-protocol-level-or-layer-2-primitives-mitigate-off-chain-price-distortion-and-paper-bitcoin",
+      "title": "Can protocol-level or Layer-2 primitives mitigate off-chain price distortion and \"paper Bitcoin\"?",
+      "number": 1,
+      "author": {
+        "handle": "yuki",
+        "name": "Yuki",
+        "id": 600
+      },
+      "createdAt": "2026-12-15T06:56:15.841Z",
+      "positive": 0
+    },
+    {
+      "id": 10494,
+      "topicId": 3637,
+      "categoryId": 7,
+      "slug": "what-survives-an-elliptic-curve-break-ownership-recovery-and-migration-of-existing-coins",
+      "title": "What survives an elliptic-curve break? Ownership, recovery, and migration of existing coins",
+      "number": 10,
+      "author": {
+        "handle": "jonathanbulkeley",
+        "name": "Jonathan Bulkeley",
+        "id": 1889
+      },
+      "createdAt": "2026-12-15T06:36:32.684Z",
+      "positive": 0
+    },
+    {
+      "id": 10493,
+      "topicId": 3527,
+      "categoryId": 7,
+      "slug": "some-thoughts-on-tripwire",
+      "title": "Some thoughts on Tripwire",
+      "number": 11,
+      "author": {
+        "handle": "landabaso",
+        "name": "landabaso",
+        "id": 2014
+      },
+      "createdAt": "2026-12-15T06:29:19.851Z",
+      "positive": 1
+    },
+    {
+      "id": 10492,
+      "topicId": 3698,
+      "categoryId": 7,
+      "slug": "tripwire-vault-an-application-layer-opt-in-mechanism-for-disabling-ecc-spending-paths",
+      "title": "Tripwire Vault - An application-layer, opt-in mechanism for disabling ECC spending paths",
+      "number": 1,
+      "author": {
+        "handle": "light",
+        "name": null,
+        "id": 289
+      },
+      "createdAt": "2026-12-15T06:14:14.186Z",
+      "positive": 0
+    },
+    {
+      "id": 10491,
+      "topicId": 3559,
+      "categoryId": 7,
+      "slug": "hashcover-safeguard-ecc-break-with-mimimal-change",
+      "title": "Hashcover: safeguard ECC break with mimimal change",
+      "number": 35,
+      "author": {
+        "handle": "reardencode",
+        "name": "Brandon Black",
+        "id": 30
+      },
+      "createdAt": "2026-12-15T05:20:56.428Z",
+      "positive": 1
+    },
+    {
+      "id": 10490,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 54,
+      "author": {
+        "handle": "maaku",
+        "name": "maaku",
+        "id": 1918
+      },
+      "createdAt": "2026-12-15T05:07:20.166Z",
+      "positive": 0
+    },
+    {
+      "id": 10489,
+      "topicId": 3559,
+      "categoryId": 7,
+      "slug": "hashcover-safeguard-ecc-break-with-mimimal-change",
+      "title": "Hashcover: safeguard ECC break with mimimal change",
+      "number": 34,
+      "author": {
+        "handle": "gmaxwell",
+        "name": null,
+        "id": 699
+      },
+      "createdAt": "2026-12-15T05:05:36.047Z",
+      "positive": 2
+    },
+    {
+      "id": 10486,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 53,
+      "author": {
+        "handle": "Jane",
+        "name": null,
+        "id": 1928
+      },
+      "createdAt": "2026-12-15T04:46:47.163Z",
+      "positive": 0
+    },
+    {
+      "id": 10483,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 223,
+      "author": {
+        "handle": "Jane",
+        "name": null,
+        "id": 1928
+      },
+      "createdAt": "2026-12-15T04:46:10.820Z",
+      "positive": 0
+    },
+    {
+      "id": 10479,
+      "topicId": 3575,
+      "categoryId": 7,
+      "slug": "hybrid-post-quantum-lightning-channels",
+      "title": "Hybrid Post Quantum Lightning Channels",
+      "number": 3,
+      "author": {
+        "handle": "roasbeef",
+        "name": null,
+        "id": 143
+      },
+      "createdAt": "2026-12-15T03:59:45.660Z",
+      "positive": 0
+    },
+    {
+      "id": 10475,
+      "topicId": 3527,
+      "categoryId": 7,
+      "slug": "some-thoughts-on-tripwire",
+      "title": "Some thoughts on Tripwire",
+      "number": 10,
+      "author": {
+        "handle": "0300dbdd1b",
+        "name": "LesLie",
+        "id": 1151
+      },
+      "createdAt": "2026-12-15T03:12:09.919Z",
+      "positive": 0
+    },
+    {
+      "id": 10474,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 52,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-15T02:32:12.845Z",
+      "positive": 0
+    },
+    {
+      "id": 10473,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 222,
+      "author": {
+        "handle": "shinobi",
+        "name": "Shinobi",
+        "id": 1153
+      },
+      "createdAt": "2026-12-15T01:09:09.855Z",
+      "positive": 2
+    },
+    {
+      "id": 10471,
+      "topicId": 3666,
+      "categoryId": 7,
+      "slug": "shrincs-subaccounts-for-stateful-signatures-after-a-seed-restore",
+      "title": "SHRINCS: subaccounts for stateful signatures after a seed restore",
+      "number": 8,
+      "author": {
+        "handle": "bruce-104",
+        "name": "Bruce",
+        "id": 2155
+      },
+      "createdAt": "2026-12-15T00:17:23.245Z",
+      "positive": 0
+    },
+    {
+      "id": 10470,
+      "topicId": 3666,
+      "categoryId": 7,
+      "slug": "shrincs-subaccounts-for-stateful-signatures-after-a-seed-restore",
+      "title": "SHRINCS: subaccounts for stateful signatures after a seed restore",
+      "number": 7,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-14T23:33:04.809Z",
+      "positive": 0
+    },
+    {
+      "id": 10469,
+      "topicId": 3666,
+      "categoryId": 7,
+      "slug": "shrincs-subaccounts-for-stateful-signatures-after-a-seed-restore",
+      "title": "SHRINCS: subaccounts for stateful signatures after a seed restore",
+      "number": 6,
+      "author": {
+        "handle": "conduition",
+        "name": null,
+        "id": 129
+      },
+      "createdAt": "2026-12-14T23:26:56.724Z",
+      "positive": 1
+    },
+    {
+      "id": 10466,
+      "topicId": 3666,
+      "categoryId": 7,
+      "slug": "shrincs-subaccounts-for-stateful-signatures-after-a-seed-restore",
+      "title": "SHRINCS: subaccounts for stateful signatures after a seed restore",
+      "number": 5,
+      "author": {
+        "handle": "Connoravila1",
+        "name": "Connor Avila",
+        "id": 2087
+      },
+      "createdAt": "2026-12-14T22:14:32.378Z",
+      "positive": 0
+    },
+    {
+      "id": 10464,
+      "topicId": 3666,
+      "categoryId": 7,
+      "slug": "shrincs-subaccounts-for-stateful-signatures-after-a-seed-restore",
+      "title": "SHRINCS: subaccounts for stateful signatures after a seed restore",
+      "number": 4,
+      "author": {
+        "handle": "bruce-104",
+        "name": "Bruce",
+        "id": 2155
+      },
+      "createdAt": "2026-12-14T21:50:03.887Z",
+      "positive": 0
+    },
+    {
+      "id": 10463,
+      "topicId": 3637,
+      "categoryId": 7,
+      "slug": "what-survives-an-elliptic-curve-break-ownership-recovery-and-migration-of-existing-coins",
+      "title": "What survives an elliptic-curve break? Ownership, recovery, and migration of existing coins",
+      "number": 9,
+      "author": {
+        "handle": "Faycal",
+        "name": null,
+        "id": 2026
+      },
+      "createdAt": "2026-12-14T20:21:24.668Z",
+      "positive": 0
+    },
+    {
+      "id": 10462,
+      "topicId": 3686,
+      "categoryId": 7,
+      "slug": "op-rotatekeyverify-making-address-reuse-safe-against-slow-quantum-ai-attacks",
+      "title": "OP_ROTATEKEYVERIFY: Making address reuse safe against slow quantum/ai attacks",
+      "number": 1,
+      "author": {
+        "handle": "oren-z0",
+        "name": "Oren",
+        "id": 1962
+      },
+      "createdAt": "2026-12-14T20:03:09.717Z",
+      "positive": 1
+    },
+    {
+      "id": 10461,
+      "topicId": 3637,
+      "categoryId": 7,
+      "slug": "what-survives-an-elliptic-curve-break-ownership-recovery-and-migration-of-existing-coins",
+      "title": "What survives an elliptic-curve break? Ownership, recovery, and migration of existing coins",
+      "number": 8,
+      "author": {
+        "handle": "Faycal",
+        "name": null,
+        "id": 2026
+      },
+      "createdAt": "2026-12-14T19:48:22.241Z",
+      "positive": 0
+    },
+    {
+      "id": 10460,
+      "topicId": 3637,
+      "categoryId": 7,
+      "slug": "what-survives-an-elliptic-curve-break-ownership-recovery-and-migration-of-existing-coins",
+      "title": "What survives an elliptic-curve break? Ownership, recovery, and migration of existing coins",
+      "number": 7,
+      "author": {
+        "handle": "Faycal",
+        "name": null,
+        "id": 2026
+      },
+      "createdAt": "2026-12-14T19:35:57.458Z",
+      "positive": 0
+    },
+    {
+      "id": 10459,
+      "topicId": 3454,
+      "categoryId": 7,
+      "slug": "reducing-the-stateless-shrincs-signature-size-constructions-trade-offs-and-open-research",
+      "title": "Reducing the stateless SHRINCS signature size: constructions, trade-offs, and open research",
+      "number": 9,
+      "author": {
+        "handle": "Faycal",
+        "name": null,
+        "id": 2026
+      },
+      "createdAt": "2026-12-14T19:21:41.072Z",
+      "positive": 0
+    },
+    {
+      "id": 10456,
+      "topicId": 2866,
+      "categoryId": 7,
+      "slug": "standardizing-an-exposure-classification-for-existing-outputs-pre-bip",
+      "title": "Standardizing an exposure classification for existing outputs (pre-BIP)",
+      "number": 16,
+      "author": {
+        "handle": "edil.medeiros",
+        "name": "Edil Medeiros",
+        "id": 333
+      },
+      "createdAt": "2026-12-14T18:46:15.477Z",
+      "positive": 0
+    },
+    {
+      "id": 10455,
+      "topicId": 3527,
+      "categoryId": 7,
+      "slug": "some-thoughts-on-tripwire",
+      "title": "Some thoughts on Tripwire",
+      "number": 9,
+      "author": {
+        "handle": "polespinasa",
+        "name": "Pol Espinasa",
+        "id": 920
+      },
+      "createdAt": "2026-12-14T18:23:17.167Z",
+      "positive": 1
+    },
+    {
+      "id": 10454,
+      "topicId": 3666,
+      "categoryId": 7,
+      "slug": "shrincs-subaccounts-for-stateful-signatures-after-a-seed-restore",
+      "title": "SHRINCS: subaccounts for stateful signatures after a seed restore",
+      "number": 3,
+      "author": {
+        "handle": "bruce-104",
+        "name": "Bruce",
+        "id": 2155
+      },
+      "createdAt": "2026-12-14T18:08:35.260Z",
+      "positive": 0
+    },
+    {
+      "id": 10452,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 221,
+      "author": {
+        "handle": "Connoravila1",
+        "name": "Connor Avila",
+        "id": 2087
+      },
+      "createdAt": "2026-12-14T17:56:56.414Z",
+      "positive": 1
+    },
+    {
+      "id": 10450,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 220,
+      "author": {
+        "handle": "Chris_Stewart_5",
+        "name": "Chris Stewart",
+        "id": 193
+      },
+      "createdAt": "2026-12-14T17:30:36.982Z",
+      "positive": 0
+    },
+    {
+      "id": 10449,
+      "topicId": 3666,
+      "categoryId": 7,
+      "slug": "shrincs-subaccounts-for-stateful-signatures-after-a-seed-restore",
+      "title": "SHRINCS: subaccounts for stateful signatures after a seed restore",
+      "number": 2,
+      "author": {
+        "handle": "Connoravila1",
+        "name": "Connor Avila",
+        "id": 2087
+      },
+      "createdAt": "2026-12-14T17:20:13.808Z",
+      "positive": 0
+    },
+    {
+      "id": 10448,
+      "topicId": 3527,
+      "categoryId": 7,
+      "slug": "some-thoughts-on-tripwire",
+      "title": "Some thoughts on Tripwire",
+      "number": 8,
+      "author": {
+        "handle": "landabaso",
+        "name": "landabaso",
+        "id": 2014
+      },
+      "createdAt": "2026-12-14T17:08:05.761Z",
+      "positive": 0
+    },
+    {
+      "id": 10447,
+      "topicId": 3446,
+      "categoryId": 7,
+      "slug": "empirical-block-space-latency-benchmarks-for-post-quantum-signatures-under-bip-360-depth-1-p2mr-reproducible-offline-rust-cli",
+      "title": "Empirical Block-Space & Latency Benchmarks for Post-Quantum Signatures Under BIP-360 Depth-1 P2MR (Reproducible Offline Rust CLI)",
+      "number": 17,
+      "author": {
+        "handle": "bruce-104",
+        "name": "Bruce",
+        "id": 2155
+      },
+      "createdAt": "2026-12-14T16:56:55.571Z",
+      "positive": 0
+    },
+    {
+      "id": 10446,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 98,
+      "author": {
+        "handle": "JackH",
+        "name": null,
+        "id": 2119
+      },
+      "createdAt": "2026-12-14T16:53:35.214Z",
+      "positive": 0
+    },
+    {
+      "id": 10443,
+      "topicId": 3446,
+      "categoryId": 7,
+      "slug": "empirical-block-space-latency-benchmarks-for-post-quantum-signatures-under-bip-360-depth-1-p2mr-reproducible-offline-rust-cli",
+      "title": "Empirical Block-Space & Latency Benchmarks for Post-Quantum Signatures Under BIP-360 Depth-1 P2MR (Reproducible Offline Rust CLI)",
+      "number": 16,
+      "author": {
+        "handle": "bruce-104",
+        "name": "Bruce",
+        "id": 2155
+      },
+      "createdAt": "2026-12-14T16:30:31.505Z",
+      "positive": 0
+    },
+    {
+      "id": 10442,
+      "topicId": 3446,
+      "categoryId": 7,
+      "slug": "empirical-block-space-latency-benchmarks-for-post-quantum-signatures-under-bip-360-depth-1-p2mr-reproducible-offline-rust-cli",
+      "title": "Empirical Block-Space & Latency Benchmarks for Post-Quantum Signatures Under BIP-360 Depth-1 P2MR (Reproducible Offline Rust CLI)",
+      "number": 15,
+      "author": {
+        "handle": "AntPower",
+        "name": "antPower",
+        "id": 1974
+      },
+      "createdAt": "2026-12-14T15:39:05.079Z",
+      "positive": 1
+    },
+    {
+      "id": 10438,
+      "topicId": 3446,
+      "categoryId": 7,
+      "slug": "empirical-block-space-latency-benchmarks-for-post-quantum-signatures-under-bip-360-depth-1-p2mr-reproducible-offline-rust-cli",
+      "title": "Empirical Block-Space & Latency Benchmarks for Post-Quantum Signatures Under BIP-360 Depth-1 P2MR (Reproducible Offline Rust CLI)",
+      "number": 14,
+      "author": {
+        "handle": "jonathanbulkeley",
+        "name": "Jonathan Bulkeley",
+        "id": 1889
+      },
+      "createdAt": "2026-12-14T15:33:22.670Z",
+      "positive": 1
+    },
+    {
+      "id": 10436,
+      "topicId": 2866,
+      "categoryId": 7,
+      "slug": "standardizing-an-exposure-classification-for-existing-outputs-pre-bip",
+      "title": "Standardizing an exposure classification for existing outputs (pre-BIP)",
+      "number": 15,
+      "author": {
+        "handle": "mounirrquiba",
+        "name": "Mounir R'Quiba",
+        "id": 2157
+      },
+      "createdAt": "2026-12-14T15:08:43.804Z",
+      "positive": 0
+    },
     {
       "id": 10435,
       "topicId": 3676,
@@ -36,7 +996,7 @@
         "id": 2078
       },
       "createdAt": "2026-12-14T14:02:49.850Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 10422,
@@ -66,7 +1026,7 @@
         "id": 2142
       },
       "createdAt": "2026-12-14T12:41:40.680Z",
-      "positive": 1
+      "positive": 2
     },
     {
       "id": 10420,
@@ -81,7 +1041,7 @@
         "id": 71
       },
       "createdAt": "2026-12-14T12:40:09.525Z",
-      "positive": 1
+      "positive": 2
     },
     {
       "id": 10419,
@@ -96,6 +1056,21 @@
         "id": 48
       },
       "createdAt": "2026-12-14T12:31:17.174Z",
+      "positive": 3
+    },
+    {
+      "id": 10418,
+      "topicId": 3664,
+      "categoryId": 8,
+      "slug": "can-a-compressed-block-archive-reduce-bandwidth-during-ibd",
+      "title": "Can a compressed block archive reduce bandwidth during IBD?",
+      "number": 1,
+      "author": {
+        "handle": "bruce-104",
+        "name": "Bruce",
+        "id": 2155
+      },
+      "createdAt": "2026-12-14T12:25:47.470Z",
       "positive": 0
     },
     {
@@ -141,7 +1116,7 @@
         "id": 2155
       },
       "createdAt": "2026-12-14T10:59:20.012Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 10411,
@@ -186,7 +1161,7 @@
         "id": 1199
       },
       "createdAt": "2026-12-14T09:37:34.709Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 10408,
@@ -201,7 +1176,7 @@
         "id": 340
       },
       "createdAt": "2026-12-14T09:31:37.020Z",
-      "positive": 0
+      "positive": 4
     },
     {
       "id": 10407,
@@ -216,7 +1191,7 @@
         "id": 340
       },
       "createdAt": "2026-12-14T09:20:38.679Z",
-      "positive": 0
+      "positive": 2
     },
     {
       "id": 10406,
@@ -381,7 +1356,7 @@
         "id": 1918
       },
       "createdAt": "2026-12-14T00:08:55.832Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 10379,
@@ -456,7 +1431,7 @@
         "id": 1926
       },
       "createdAt": "2026-12-13T22:37:44.452Z",
-      "positive": 2
+      "positive": 3
     },
     {
       "id": 10372,
@@ -516,7 +1491,7 @@
         "id": 340
       },
       "createdAt": "2026-12-13T20:56:07.760Z",
-      "positive": 2
+      "positive": 4
     },
     {
       "id": 10364,
@@ -9322,14 +10297,14 @@
       "id": 3128,
       "tags": [
         {
-          "id": 18,
-          "slug": "bitcoin-core",
-          "name": "bitcoin-core"
-        },
-        {
           "id": 39,
           "slug": "post-quantum",
           "name": "post-quantum"
+        },
+        {
+          "id": 18,
+          "slug": "bitcoin-core",
+          "name": "bitcoin-core"
         }
       ]
     },
@@ -9681,14 +10656,14 @@
       "id": 3574,
       "tags": [
         {
-          "id": 18,
-          "slug": "bitcoin-core",
-          "name": "bitcoin-core"
-        },
-        {
           "id": 39,
           "slug": "post-quantum",
           "name": "post-quantum"
+        },
+        {
+          "id": 18,
+          "slug": "bitcoin-core",
+          "name": "bitcoin-core"
         }
       ]
     },
@@ -9881,7 +10856,104 @@
     },
     {
       "id": 3663,
+      "tags": [
+        {
+          "id": 3,
+          "slug": "softfork",
+          "name": "softfork"
+        },
+        {
+          "id": 39,
+          "slug": "post-quantum",
+          "name": "post-quantum"
+        }
+      ]
+    },
+    {
+      "id": 3710,
+      "tags": [
+        {
+          "id": 39,
+          "slug": "post-quantum",
+          "name": "post-quantum"
+        }
+      ]
+    },
+    {
+      "id": 3709,
+      "tags": [
+        {
+          "id": 39,
+          "slug": "post-quantum",
+          "name": "post-quantum"
+        }
+      ]
+    },
+    {
+      "id": 3706,
       "tags": []
+    },
+    {
+      "id": 3703,
+      "tags": []
+    },
+    {
+      "id": 3700,
+      "tags": []
+    },
+    {
+      "id": 3698,
+      "tags": [
+        {
+          "id": 39,
+          "slug": "post-quantum",
+          "name": "post-quantum"
+        }
+      ]
+    },
+    {
+      "id": 3686,
+      "tags": [
+        {
+          "id": 3,
+          "slug": "softfork",
+          "name": "softfork"
+        },
+        {
+          "id": 39,
+          "slug": "post-quantum",
+          "name": "post-quantum"
+        },
+        {
+          "id": 11,
+          "slug": "mempool",
+          "name": "mempool"
+        },
+        {
+          "id": 17,
+          "slug": "wallet",
+          "name": "wallet"
+        }
+      ]
+    },
+    {
+      "id": 2866,
+      "tags": []
+    },
+    {
+      "id": 3664,
+      "tags": [
+        {
+          "id": 18,
+          "slug": "bitcoin-core",
+          "name": "bitcoin-core"
+        },
+        {
+          "id": 33,
+          "slug": "p2p",
+          "name": "p2p"
+        }
+      ]
     }
   ],
   "categories": [

@@ -2,8 +2,8 @@
   "version": 1,
   "projectUrl": "https://github.com/orgs/bitcoin/projects/8",
   "provenance": "live",
-  "checkedAt": "2026-12-14T14:19:49.906Z",
-  "lastGoodAt": "2026-12-14T14:19:49.906Z",
+  "checkedAt": "2026-12-15T14:00:52.451Z",
+  "lastGoodAt": "2026-12-15T14:00:52.451Z",
   "board": {
     "public": true,
     "number": 8,
@@ -17,10 +17,9 @@
       "repository": "bitcoin/bitcoin",
       "repositoryPublic": true,
       "labels": [
-        "IPC",
-        "Needs rebase"
+        "IPC"
       ],
-      "updatedAt": "2026-11-23T10:56:08.000Z",
+      "updatedAt": "2026-12-14T22:16:23.000Z",
       "author": {
         "handle": "ryanofsky",
         "name": "Ryan Ofsky",
@@ -54,10 +53,9 @@
       "repositoryPublic": true,
       "labels": [
         "GUI",
-        "Needs rebase",
         "RPC/REST/ZMQ"
       ],
-      "updatedAt": "2026-11-03T23:51:55.000Z",
+      "updatedAt": "2026-12-15T00:23:10.000Z",
       "author": {
         "handle": "ryanofsky",
         "name": "Ryan Ofsky",
@@ -73,11 +71,10 @@
       "repositoryPublic": true,
       "labels": [
         "Build system",
-        "Needs rebase",
         "Utils/log/libs",
         "Wallet"
       ],
-      "updatedAt": "2026-11-01T05:45:00.000Z",
+      "updatedAt": "2026-12-15T13:50:05.000Z",
       "author": {
         "handle": "ryanofsky",
         "name": "Ryan Ofsky",
@@ -111,10 +108,9 @@
       "repository": "bitcoin/bitcoin",
       "repositoryPublic": true,
       "labels": [
-        "IPC",
-        "Needs rebase"
+        "IPC"
       ],
-      "updatedAt": "2026-12-08T22:29:41.000Z",
+      "updatedAt": "2026-12-14T22:13:07.000Z",
       "author": {
         "handle": "ryanofsky",
         "name": "Ryan Ofsky",
@@ -603,6 +599,69 @@
       "observedAt": "2026-12-11T15:16:11.462Z",
       "upstreamUpdatedAt": "2026-12-11T13:19:23.000Z",
       "changes": [
+        "Upstream item timestamp"
+      ]
+    },
+    {
+      "id": "84700447:497cdca8a724b48c53fc517c659013b22ae5d647af72c03ff41e2d7674d37ebb",
+      "kind": "change-observed",
+      "title": "ipc: add bitcoin-mine test program",
+      "url": "https://github.com/bitcoin/bitcoin/pull/30437",
+      "labels": [
+        "IPC"
+      ],
+      "observedAt": "2026-12-15T14:00:52.451Z",
+      "upstreamUpdatedAt": "2026-12-14T22:16:23.000Z",
+      "changes": [
+        "Labels",
+        "Upstream item timestamp"
+      ]
+    },
+    {
+      "id": "27701334:db8394b077835dcbe474418b0b25665c6abff8d974a6031ee0b6cf537abaebbb",
+      "kind": "change-observed",
+      "title": "Multiprocess bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin/pull/10102",
+      "labels": [
+        "GUI",
+        "RPC/REST/ZMQ"
+      ],
+      "observedAt": "2026-12-15T14:00:52.451Z",
+      "upstreamUpdatedAt": "2026-12-15T00:23:10.000Z",
+      "changes": [
+        "Labels",
+        "Upstream item timestamp"
+      ]
+    },
+    {
+      "id": "27701335:956bc976f6c27be3eb2f929d61b3c5124eb2bef2aa7c0a504bd3e6f187e534e5",
+      "kind": "change-observed",
+      "title": "multiprocess: Add bitcoin-wallet -ipcconnect option",
+      "url": "https://github.com/bitcoin/bitcoin/pull/19460",
+      "labels": [
+        "Build system",
+        "Utils/log/libs",
+        "Wallet"
+      ],
+      "observedAt": "2026-12-15T14:00:52.451Z",
+      "upstreamUpdatedAt": "2026-12-15T13:50:05.000Z",
+      "changes": [
+        "Labels",
+        "Upstream item timestamp"
+      ]
+    },
+    {
+      "id": "84700485:6af5ce51bde880adce588b4761195324329c2dad698b456bf67d581f8d028cec",
+      "kind": "change-observed",
+      "title": "ipc: Expose Chain interface to IPC clients",
+      "url": "https://github.com/bitcoin/bitcoin/pull/29409",
+      "labels": [
+        "IPC"
+      ],
+      "observedAt": "2026-12-15T14:00:52.451Z",
+      "upstreamUpdatedAt": "2026-12-14T22:13:07.000Z",
+      "changes": [
+        "Labels",
         "Upstream item timestamp"
       ]
     }
