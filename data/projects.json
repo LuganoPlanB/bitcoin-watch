@@ -2,8 +2,8 @@
   "version": 1,
   "projectUrl": "https://github.com/orgs/bitcoin/projects/8",
   "provenance": "live",
-  "checkedAt": "2026-12-15T14:00:52.451Z",
-  "lastGoodAt": "2026-12-15T14:00:52.451Z",
+  "checkedAt": "2026-12-16T08:39:24.331Z",
+  "lastGoodAt": "2026-12-16T08:39:24.331Z",
   "board": {
     "public": true,
     "number": 8,
@@ -19,7 +19,7 @@
       "labels": [
         "IPC"
       ],
-      "updatedAt": "2026-12-14T22:16:23.000Z",
+      "updatedAt": "2026-12-16T07:16:30.000Z",
       "author": {
         "handle": "ryanofsky",
         "name": "Ryan Ofsky",
@@ -37,7 +37,7 @@
         "CI failed",
         "IPC"
       ],
-      "updatedAt": "2026-12-11T13:19:23.000Z",
+      "updatedAt": "2026-12-16T06:53:31.000Z",
       "author": {
         "handle": "ryanofsky",
         "name": "Ryan Ofsky",
@@ -55,7 +55,7 @@
         "GUI",
         "RPC/REST/ZMQ"
       ],
-      "updatedAt": "2026-12-15T00:23:10.000Z",
+      "updatedAt": "2026-12-16T08:06:31.000Z",
       "author": {
         "handle": "ryanofsky",
         "name": "Ryan Ofsky",
@@ -89,11 +89,11 @@
       "repository": "bitcoin/bitcoin",
       "repositoryPublic": true,
       "labels": [
+        "CI failed",
         "GUI",
-        "Needs rebase",
         "Utils/log/libs"
       ],
-      "updatedAt": "2026-11-01T05:44:57.000Z",
+      "updatedAt": "2026-12-15T20:56:01.000Z",
       "author": {
         "handle": "ryanofsky",
         "name": "Ryan Ofsky",
@@ -110,7 +110,7 @@
       "labels": [
         "IPC"
       ],
-      "updatedAt": "2026-12-14T22:13:07.000Z",
+      "updatedAt": "2026-12-16T07:39:30.000Z",
       "author": {
         "handle": "ryanofsky",
         "name": "Ryan Ofsky",
@@ -662,6 +662,81 @@
       "upstreamUpdatedAt": "2026-12-14T22:13:07.000Z",
       "changes": [
         "Labels",
+        "Upstream item timestamp"
+      ]
+    },
+    {
+      "id": "84700447:43235de35c2944a60f6c910899ce8ddd14e3b87b699d5613469ef9ef810e907c",
+      "kind": "change-observed",
+      "title": "ipc: add bitcoin-mine test program",
+      "url": "https://github.com/bitcoin/bitcoin/pull/30437",
+      "labels": [
+        "IPC"
+      ],
+      "observedAt": "2026-12-16T08:39:24.331Z",
+      "upstreamUpdatedAt": "2026-12-16T07:16:30.000Z",
+      "changes": [
+        "Upstream item timestamp"
+      ]
+    },
+    {
+      "id": "109981376:fe4d74d828fce71e64cb8a6dbebd95ccc1579f44ed66f2863f6198a7b6072629",
+      "kind": "change-observed",
+      "title": "ipc: add windows support",
+      "url": "https://github.com/bitcoin/bitcoin/pull/32387",
+      "labels": [
+        "CI failed",
+        "IPC"
+      ],
+      "observedAt": "2026-12-16T08:39:24.331Z",
+      "upstreamUpdatedAt": "2026-12-16T06:53:31.000Z",
+      "changes": [
+        "Upstream item timestamp"
+      ]
+    },
+    {
+      "id": "27701334:1a034b669761db19ab6f93f8aed281f4f7d7dd1b95cc438c73b9171811036a54",
+      "kind": "change-observed",
+      "title": "Multiprocess bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin/pull/10102",
+      "labels": [
+        "GUI",
+        "RPC/REST/ZMQ"
+      ],
+      "observedAt": "2026-12-16T08:39:24.331Z",
+      "upstreamUpdatedAt": "2026-12-16T08:06:31.000Z",
+      "changes": [
+        "Upstream item timestamp"
+      ]
+    },
+    {
+      "id": "27701336:728bd33330978da915f768eb45c22f0a8cf54949af358a3d1c98681e64455857",
+      "kind": "change-observed",
+      "title": "multiprocess: Add bitcoin-gui -ipcconnect option",
+      "url": "https://github.com/bitcoin/bitcoin/pull/19461",
+      "labels": [
+        "CI failed",
+        "GUI",
+        "Utils/log/libs"
+      ],
+      "observedAt": "2026-12-16T08:39:24.331Z",
+      "upstreamUpdatedAt": "2026-12-15T20:56:01.000Z",
+      "changes": [
+        "Labels",
+        "Upstream item timestamp"
+      ]
+    },
+    {
+      "id": "84700485:3691ee0f210f02bbfb982d35b9f60f776f6dfc646bc08e3ec1c245b24a63d73c",
+      "kind": "change-observed",
+      "title": "ipc: Expose Chain interface to IPC clients",
+      "url": "https://github.com/bitcoin/bitcoin/pull/29409",
+      "labels": [
+        "IPC"
+      ],
+      "observedAt": "2026-12-16T08:39:24.331Z",
+      "upstreamUpdatedAt": "2026-12-16T07:39:30.000Z",
+      "changes": [
         "Upstream item timestamp"
       ]
     }

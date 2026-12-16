@@ -1,13 +1,478 @@
 {
   "version": 1,
   "provenance": "live",
-  "checkedAt": "2026-12-15T14:00:54.038Z",
-  "lastGoodAt": "2026-12-15T14:00:54.038Z",
+  "checkedAt": "2026-12-16T08:39:25.694Z",
+  "lastGoodAt": "2026-12-16T08:39:25.694Z",
   "coverageSince": "2026-12-06T06:06:50.864Z",
   "categoriesAt": "2026-12-09T10:17:48.400Z",
-  "lastPostId": 10534,
+  "lastPostId": 10581,
   "error": null,
   "posts": [
+    {
+      "id": 10581,
+      "topicId": 3637,
+      "categoryId": 7,
+      "slug": "what-survives-an-elliptic-curve-break-ownership-recovery-and-migration-of-existing-coins",
+      "title": "What survives an elliptic-curve break? Ownership, recovery, and migration of existing coins",
+      "number": 20,
+      "author": {
+        "handle": "jonathanbulkeley",
+        "name": "Jonathan Bulkeley",
+        "id": 1889
+      },
+      "createdAt": "2026-12-16T06:55:56.882Z",
+      "positive": 0
+    },
+    {
+      "id": 10579,
+      "topicId": 3559,
+      "categoryId": 7,
+      "slug": "hashcover-safeguard-ecc-break-with-mimimal-change",
+      "title": "Hashcover: safeguard ECC break with mimimal change",
+      "number": 42,
+      "author": {
+        "handle": "show1225",
+        "name": "Sho",
+        "id": 985
+      },
+      "createdAt": "2026-12-16T04:23:59.123Z",
+      "positive": 0
+    },
+    {
+      "id": 10576,
+      "topicId": 3723,
+      "categoryId": 8,
+      "slug": "exploring-p-521-for-bitcoin-bip-32-schnorr-and-musig2",
+      "title": "Exploring P-521 for Bitcoin: BIP 32, Schnorr, and MuSig2",
+      "number": 1,
+      "author": {
+        "handle": "roasbeef",
+        "name": null,
+        "id": 143
+      },
+      "createdAt": "2026-12-16T03:31:57.663Z",
+      "positive": 3
+    },
+    {
+      "id": 10575,
+      "topicId": 3559,
+      "categoryId": 7,
+      "slug": "hashcover-safeguard-ecc-break-with-mimimal-change",
+      "title": "Hashcover: safeguard ECC break with mimimal change",
+      "number": 41,
+      "author": {
+        "handle": "jamesob",
+        "name": "James O'Beirne",
+        "id": 9
+      },
+      "createdAt": "2026-12-16T03:06:18.309Z",
+      "positive": 1
+    },
+    {
+      "id": 10573,
+      "topicId": 3666,
+      "categoryId": 7,
+      "slug": "shrincs-subaccounts-for-stateful-signatures-after-a-seed-restore",
+      "title": "SHRINCS: subaccounts for stateful signatures after a seed restore",
+      "number": 18,
+      "author": {
+        "handle": "bruce-104",
+        "name": "Bruce",
+        "id": 2155
+      },
+      "createdAt": "2026-12-15T23:27:29.992Z",
+      "positive": 0
+    },
+    {
+      "id": 10571,
+      "topicId": 3666,
+      "categoryId": 7,
+      "slug": "shrincs-subaccounts-for-stateful-signatures-after-a-seed-restore",
+      "title": "SHRINCS: subaccounts for stateful signatures after a seed restore",
+      "number": 17,
+      "author": {
+        "handle": "conduition",
+        "name": null,
+        "id": 129
+      },
+      "createdAt": "2026-12-15T21:55:03.420Z",
+      "positive": 0
+    },
+    {
+      "id": 10570,
+      "topicId": 3637,
+      "categoryId": 7,
+      "slug": "what-survives-an-elliptic-curve-break-ownership-recovery-and-migration-of-existing-coins",
+      "title": "What survives an elliptic-curve break? Ownership, recovery, and migration of existing coins",
+      "number": 19,
+      "author": {
+        "handle": "bruce-104",
+        "name": "Bruce",
+        "id": 2155
+      },
+      "createdAt": "2026-12-15T21:44:58.851Z",
+      "positive": 0
+    },
+    {
+      "id": 10569,
+      "topicId": 3637,
+      "categoryId": 7,
+      "slug": "what-survives-an-elliptic-curve-break-ownership-recovery-and-migration-of-existing-coins",
+      "title": "What survives an elliptic-curve break? Ownership, recovery, and migration of existing coins",
+      "number": 18,
+      "author": {
+        "handle": "bruce-104",
+        "name": "Bruce",
+        "id": 2155
+      },
+      "createdAt": "2026-12-15T21:30:34.737Z",
+      "positive": 0
+    },
+    {
+      "id": 10568,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 102,
+      "author": {
+        "handle": "edil.medeiros",
+        "name": "Edil Medeiros",
+        "id": 333
+      },
+      "createdAt": "2026-12-15T21:06:34.550Z",
+      "positive": 0
+    },
+    {
+      "id": 10567,
+      "topicId": 3637,
+      "categoryId": 7,
+      "slug": "what-survives-an-elliptic-curve-break-ownership-recovery-and-migration-of-existing-coins",
+      "title": "What survives an elliptic-curve break? Ownership, recovery, and migration of existing coins",
+      "number": 17,
+      "author": {
+        "handle": "jonathanbulkeley",
+        "name": "Jonathan Bulkeley",
+        "id": 1889
+      },
+      "createdAt": "2026-12-15T20:22:52.044Z",
+      "positive": 0
+    },
+    {
+      "id": 10566,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 58,
+      "author": {
+        "handle": "veilgets",
+        "name": "gets",
+        "id": 2178
+      },
+      "createdAt": "2026-12-15T20:13:17.858Z",
+      "positive": 1
+    },
+    {
+      "id": 10565,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 101,
+      "author": {
+        "handle": "Danblitz",
+        "name": null,
+        "id": 1989
+      },
+      "createdAt": "2026-12-15T20:04:49.135Z",
+      "positive": 1
+    },
+    {
+      "id": 10563,
+      "topicId": 3637,
+      "categoryId": 7,
+      "slug": "what-survives-an-elliptic-curve-break-ownership-recovery-and-migration-of-existing-coins",
+      "title": "What survives an elliptic-curve break? Ownership, recovery, and migration of existing coins",
+      "number": 16,
+      "author": {
+        "handle": "Faycal",
+        "name": null,
+        "id": 2026
+      },
+      "createdAt": "2026-12-15T19:30:38.483Z",
+      "positive": 0
+    },
+    {
+      "id": 10562,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 100,
+      "author": {
+        "handle": "ajtowns",
+        "name": "Anthony Towns",
+        "id": 3
+      },
+      "createdAt": "2026-12-15T19:29:26.222Z",
+      "positive": 2
+    },
+    {
+      "id": 10561,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 57,
+      "author": {
+        "handle": "Danblitz",
+        "name": null,
+        "id": 1989
+      },
+      "createdAt": "2026-12-15T19:28:25.122Z",
+      "positive": 0
+    },
+    {
+      "id": 10560,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 226,
+      "author": {
+        "handle": "Danblitz",
+        "name": null,
+        "id": 1989
+      },
+      "createdAt": "2026-12-15T19:16:39.354Z",
+      "positive": 0
+    },
+    {
+      "id": 10559,
+      "topicId": 3720,
+      "categoryId": 7,
+      "slug": "bip-draft-psbt-fields-for-bip-445-frost-signing",
+      "title": "[BIP Draft] PSBT fields for BIP 445 FROST signing",
+      "number": 1,
+      "author": {
+        "handle": "jeanpablojp",
+        "name": "JP",
+        "id": 1356
+      },
+      "createdAt": "2026-12-15T19:13:23.312Z",
+      "positive": 0
+    },
+    {
+      "id": 10558,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 225,
+      "author": {
+        "handle": "sipa",
+        "name": "Pieter Wuille",
+        "id": 96
+      },
+      "createdAt": "2026-12-15T19:01:11.211Z",
+      "positive": 4
+    },
+    {
+      "id": 10554,
+      "topicId": 3666,
+      "categoryId": 7,
+      "slug": "shrincs-subaccounts-for-stateful-signatures-after-a-seed-restore",
+      "title": "SHRINCS: subaccounts for stateful signatures after a seed restore",
+      "number": 16,
+      "author": {
+        "handle": "bruce-104",
+        "name": "Bruce",
+        "id": 2155
+      },
+      "createdAt": "2026-12-15T18:32:24.736Z",
+      "positive": 0
+    },
+    {
+      "id": 10553,
+      "topicId": 3666,
+      "categoryId": 7,
+      "slug": "shrincs-subaccounts-for-stateful-signatures-after-a-seed-restore",
+      "title": "SHRINCS: subaccounts for stateful signatures after a seed restore",
+      "number": 15,
+      "author": {
+        "handle": "conduition",
+        "name": null,
+        "id": 129
+      },
+      "createdAt": "2026-12-15T17:49:13.746Z",
+      "positive": 0
+    },
+    {
+      "id": 10552,
+      "topicId": 3454,
+      "categoryId": 7,
+      "slug": "reducing-the-stateless-shrincs-signature-size-constructions-trade-offs-and-open-research",
+      "title": "Reducing the stateless SHRINCS signature size: constructions, trade-offs, and open research",
+      "number": 14,
+      "author": {
+        "handle": "conduition",
+        "name": null,
+        "id": 129
+      },
+      "createdAt": "2026-12-15T17:39:35.754Z",
+      "positive": 0
+    },
+    {
+      "id": 10551,
+      "topicId": 3571,
+      "categoryId": 7,
+      "slug": "tripwire-work-factor-and-two-phase-opt-in-then-mandatory-tripwire",
+      "title": "Tripwire work factor and two-phase opt-in-then-mandatory tripwire",
+      "number": 4,
+      "author": {
+        "handle": "nothingmuch",
+        "name": null,
+        "id": 189
+      },
+      "createdAt": "2026-12-15T17:09:00.709Z",
+      "positive": 1
+    },
+    {
+      "id": 10549,
+      "topicId": 3571,
+      "categoryId": 7,
+      "slug": "tripwire-work-factor-and-two-phase-opt-in-then-mandatory-tripwire",
+      "title": "Tripwire work factor and two-phase opt-in-then-mandatory tripwire",
+      "number": 3,
+      "author": {
+        "handle": "edil.medeiros",
+        "name": "Edil Medeiros",
+        "id": 333
+      },
+      "createdAt": "2026-12-15T16:36:20.309Z",
+      "positive": 1
+    },
+    {
+      "id": 10548,
+      "topicId": 3454,
+      "categoryId": 7,
+      "slug": "reducing-the-stateless-shrincs-signature-size-constructions-trade-offs-and-open-research",
+      "title": "Reducing the stateless SHRINCS signature size: constructions, trade-offs, and open research",
+      "number": 13,
+      "author": {
+        "handle": "moonsettler",
+        "name": "moonsettler",
+        "id": 48
+      },
+      "createdAt": "2026-12-15T16:26:14.848Z",
+      "positive": 0
+    },
+    {
+      "id": 10547,
+      "topicId": 3454,
+      "categoryId": 7,
+      "slug": "reducing-the-stateless-shrincs-signature-size-constructions-trade-offs-and-open-research",
+      "title": "Reducing the stateless SHRINCS signature size: constructions, trade-offs, and open research",
+      "number": 12,
+      "author": {
+        "handle": "conduition",
+        "name": null,
+        "id": 129
+      },
+      "createdAt": "2026-12-15T15:58:57.436Z",
+      "positive": 0
+    },
+    {
+      "id": 10546,
+      "topicId": 3454,
+      "categoryId": 7,
+      "slug": "reducing-the-stateless-shrincs-signature-size-constructions-trade-offs-and-open-research",
+      "title": "Reducing the stateless SHRINCS signature size: constructions, trade-offs, and open research",
+      "number": 11,
+      "author": {
+        "handle": "conduition",
+        "name": null,
+        "id": 129
+      },
+      "createdAt": "2026-12-15T15:52:58.783Z",
+      "positive": 0
+    },
+    {
+      "id": 10545,
+      "topicId": 3559,
+      "categoryId": 7,
+      "slug": "hashcover-safeguard-ecc-break-with-mimimal-change",
+      "title": "Hashcover: safeguard ECC break with mimimal change",
+      "number": 40,
+      "author": {
+        "handle": "conduition",
+        "name": null,
+        "id": 129
+      },
+      "createdAt": "2026-12-15T15:43:50.221Z",
+      "positive": 0
+    },
+    {
+      "id": 10540,
+      "topicId": 3446,
+      "categoryId": 7,
+      "slug": "empirical-block-space-latency-benchmarks-for-post-quantum-signatures-under-bip-360-depth-1-p2mr-reproducible-offline-rust-cli",
+      "title": "Empirical Block-Space & Latency Benchmarks for Post-Quantum Signatures Under BIP-360 Depth-1 P2MR (Reproducible Offline Rust CLI)",
+      "number": 20,
+      "author": {
+        "handle": "bruce-104",
+        "name": "Bruce",
+        "id": 2155
+      },
+      "createdAt": "2026-12-15T15:12:32.275Z",
+      "positive": 0
+    },
+    {
+      "id": 10539,
+      "topicId": 3485,
+      "categoryId": 7,
+      "slug": "the-need-for-an-expectation-of-ecc-disabling-in-new-output-types",
+      "title": "The need for an expectation of ECC disabling in new output types",
+      "number": 99,
+      "author": {
+        "handle": "edil.medeiros",
+        "name": "Edil Medeiros",
+        "id": 333
+      },
+      "createdAt": "2026-12-15T15:02:50.636Z",
+      "positive": 5
+    },
+    {
+      "id": 10536,
+      "topicId": 3666,
+      "categoryId": 7,
+      "slug": "shrincs-subaccounts-for-stateful-signatures-after-a-seed-restore",
+      "title": "SHRINCS: subaccounts for stateful signatures after a seed restore",
+      "number": 14,
+      "author": {
+        "handle": "bruce-104",
+        "name": "Bruce",
+        "id": 2155
+      },
+      "createdAt": "2026-12-15T14:11:54.044Z",
+      "positive": 1
+    },
+    {
+      "id": 10535,
+      "topicId": 3446,
+      "categoryId": 7,
+      "slug": "empirical-block-space-latency-benchmarks-for-post-quantum-signatures-under-bip-360-depth-1-p2mr-reproducible-offline-rust-cli",
+      "title": "Empirical Block-Space & Latency Benchmarks for Post-Quantum Signatures Under BIP-360 Depth-1 P2MR (Reproducible Offline Rust CLI)",
+      "number": 19,
+      "author": {
+        "handle": "bruce-104",
+        "name": "Bruce",
+        "id": 2155
+      },
+      "createdAt": "2026-12-15T14:06:06.250Z",
+      "positive": 0
+    },
     {
       "id": 10534,
       "topicId": 3454,
@@ -51,7 +516,7 @@
         "id": 1842
       },
       "createdAt": "2026-12-15T13:35:40.012Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 10528,
@@ -246,7 +711,7 @@
         "id": 72
       },
       "createdAt": "2026-12-15T11:29:07.057Z",
-      "positive": 1
+      "positive": 2
     },
     {
       "id": 10512,
@@ -10952,6 +11417,46 @@
           "id": 33,
           "slug": "p2p",
           "name": "p2p"
+        }
+      ]
+    },
+    {
+      "id": 3723,
+      "tags": [
+        {
+          "id": 77,
+          "slug": "ecc",
+          "name": "ecc"
+        },
+        {
+          "id": 76,
+          "slug": "secp521r1",
+          "name": "secp521r1"
+        },
+        {
+          "id": 75,
+          "slug": "p521",
+          "name": "p521"
+        }
+      ]
+    },
+    {
+      "id": 3720,
+      "tags": [
+        {
+          "id": 8,
+          "slug": "taproot",
+          "name": "taproot"
+        },
+        {
+          "id": 17,
+          "slug": "wallet",
+          "name": "wallet"
+        },
+        {
+          "id": 21,
+          "slug": "psbt",
+          "name": "psbt"
         }
       ]
     }

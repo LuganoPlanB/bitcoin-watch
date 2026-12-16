@@ -1,14 +1,14 @@
 {
   "version": 1,
   "provenance": "live",
-  "checkedAt": "2026-12-15T14:00:49.953Z",
+  "checkedAt": "2026-12-16T08:39:22.551Z",
   "records": [
     {
       "topicId": "post-quantum-security",
       "entryId": "cryptography-upgrade",
       "importer": "discourse",
       "primaryUrl": "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338",
-      "checkedAt": "2026-12-15T14:00:49.953Z",
+      "checkedAt": "2026-12-16T08:39:22.551Z",
       "upstreamId": "discourse:delvingbitcoin.org:topic:3338",
       "events": [
         {
@@ -2583,17 +2583,73 @@
             "handle": "Phlebas",
             "name": null
           }
+        },
+        {
+          "id": "discourse:delvingbitcoin.org:post:10558:created",
+          "upstreamId": "discourse:delvingbitcoin.org:post:10558",
+          "kind": "post-created",
+          "eventTime": "2026-12-15T19:01:11.211Z",
+          "primaryUrl": "https://delvingbitcoin.org/t/3338/225",
+          "summary": "Post 225 published",
+          "actor": {
+            "handle": "sipa",
+            "name": "Pieter Wuille"
+          }
+        },
+        {
+          "id": "discourse:delvingbitcoin.org:post:10560:created",
+          "upstreamId": "discourse:delvingbitcoin.org:post:10560",
+          "kind": "post-created",
+          "eventTime": "2026-12-15T19:16:39.354Z",
+          "primaryUrl": "https://delvingbitcoin.org/t/3338/226",
+          "summary": "Post 226 published",
+          "actor": {
+            "handle": "Danblitz",
+            "name": null
+          }
+        },
+        {
+          "id": "discourse:delvingbitcoin.org:post:10558:revision:2",
+          "upstreamId": "discourse:delvingbitcoin.org:post:10558",
+          "kind": "post-edited",
+          "eventTime": "2026-12-15T19:19:51.309Z",
+          "primaryUrl": "https://delvingbitcoin.org/t/3338/225",
+          "summary": "Post 225 edited (revision 2)",
+          "actor": {
+            "handle": "sipa",
+            "name": "Pieter Wuille"
+          },
+          "revisionAt": "2026-12-15T19:19:51.309Z",
+          "lines": {
+            "added": 1,
+            "removed": 1
+          }
+        },
+        {
+          "id": "discourse:delvingbitcoin.org:post:10560:revision:2",
+          "upstreamId": "discourse:delvingbitcoin.org:post:10560",
+          "kind": "post-edited",
+          "eventTime": "2026-12-15T19:23:08.266Z",
+          "primaryUrl": "https://delvingbitcoin.org/t/3338/226",
+          "summary": "Post 226 edited (revision 2)",
+          "actor": {
+            "handle": "Danblitz",
+            "name": null
+          },
+          "revisionAt": "2026-12-15T19:23:08.266Z",
+          "lines": {
+            "added": 1,
+            "removed": 1
+          }
         }
       ],
       "newEventIds": [
-        "discourse:delvingbitcoin.org:post:10450:created",
-        "discourse:delvingbitcoin.org:post:10450:revision:2",
-        "discourse:delvingbitcoin.org:post:10452:created",
-        "discourse:delvingbitcoin.org:post:10473:created",
-        "discourse:delvingbitcoin.org:post:10483:created",
-        "discourse:delvingbitcoin.org:post:10529:created"
+        "discourse:delvingbitcoin.org:post:10558:created",
+        "discourse:delvingbitcoin.org:post:10560:created",
+        "discourse:delvingbitcoin.org:post:10558:revision:2",
+        "discourse:delvingbitcoin.org:post:10560:revision:2"
       ],
-      "lastGoodAt": "2026-12-15T14:00:49.953Z",
+      "lastGoodAt": "2026-12-16T08:39:22.551Z",
       "error": null,
       "coverage": {
         "kind": "topic-window",
@@ -2601,10 +2657,10 @@
         "requests": 2,
         "limit": 20,
         "returned": 20,
-        "totalKnown": 222,
+        "totalKnown": 224,
         "complete": false,
         "deletionsObserved": false,
-        "revisionRequests": 11
+        "revisionRequests": 12
       },
       "state": "ok",
       "title": "Design for a Bitcoin cryptography upgrade"
@@ -2614,7 +2670,7 @@
       "entryId": "commit-reveal",
       "importer": "discourse",
       "primaryUrl": "https://delvingbitcoin.org/t/commit-reveal-for-pq-migration/2419",
-      "checkedAt": "2026-12-15T14:00:49.953Z",
+      "checkedAt": "2026-12-16T08:39:22.551Z",
       "upstreamId": "discourse:delvingbitcoin.org:topic:2419",
       "events": [
         {
@@ -2696,7 +2752,7 @@
         }
       ],
       "newEventIds": [],
-      "lastGoodAt": "2026-12-15T14:00:49.953Z",
+      "lastGoodAt": "2026-12-16T08:39:22.551Z",
       "error": null,
       "coverage": {
         "kind": "topic-window",
@@ -2717,7 +2773,7 @@
       "entryId": "commit-delay-reveal",
       "importer": "mail",
       "primaryUrl": "https://groups.google.com/g/bitcoindev/c/252W5Cz6B6o/m/cl8Ng_3SCAAJ",
-      "checkedAt": "2026-12-15T14:00:49.953Z",
+      "checkedAt": "2026-12-16T08:39:22.551Z",
       "upstreamId": null,
       "events": [],
       "newEventIds": [],
@@ -2743,7 +2799,7 @@
       "entryId": "tadge-dryja-post",
       "importer": "discourse",
       "primaryUrl": "https://delvingbitcoin.org/t/post-quantum-recovery-framework/3099",
-      "checkedAt": "2026-12-15T14:00:49.953Z",
+      "checkedAt": "2026-12-16T08:39:22.551Z",
       "upstreamId": "discourse:delvingbitcoin.org:topic:3099",
       "events": [
         {
@@ -2801,7 +2857,7 @@
         }
       ],
       "newEventIds": [],
-      "lastGoodAt": "2026-12-15T14:00:49.953Z",
+      "lastGoodAt": "2026-12-16T08:39:22.551Z",
       "error": null,
       "coverage": {
         "kind": "topic-window",
@@ -2822,7 +2878,7 @@
       "entryId": "fireblocks-pqb-announcement",
       "importer": null,
       "primaryUrl": "https://www.fireblocks.com/blog/post-quantum-bitcoin-pqb-launch",
-      "checkedAt": "2026-12-15T14:00:49.953Z",
+      "checkedAt": "2026-12-16T08:39:22.551Z",
       "upstreamId": null,
       "events": [],
       "newEventIds": [],
@@ -2840,7 +2896,7 @@
       "entryId": "fireblocks-pqb-repository",
       "importer": "github",
       "primaryUrl": "https://github.com/fireblocks-labs/pqb",
-      "checkedAt": "2026-12-15T14:00:49.953Z",
+      "checkedAt": "2026-12-16T08:39:22.551Z",
       "upstreamId": "github:fireblocks-labs/pqb",
       "events": [
         {
@@ -2853,7 +2909,7 @@
         }
       ],
       "newEventIds": [],
-      "lastGoodAt": "2026-12-15T14:00:49.953Z",
+      "lastGoodAt": "2026-12-16T08:39:22.551Z",
       "error": null,
       "coverage": {
         "kind": "default-branch-commits-first-page",
@@ -2872,7 +2928,7 @@
       "entryId": "espresso-pqsb",
       "importer": null,
       "primaryUrl": "https://quantum.espressosys.com/bitcoin/",
-      "checkedAt": "2026-12-15T14:00:49.953Z",
+      "checkedAt": "2026-12-16T08:39:22.551Z",
       "upstreamId": null,
       "events": [],
       "newEventIds": [],
@@ -2890,7 +2946,7 @@
       "entryId": "espresso-pqsb-repository",
       "importer": "github",
       "primaryUrl": "https://github.com/EspressoSystems/PQSB",
-      "checkedAt": "2026-12-15T14:00:49.953Z",
+      "checkedAt": "2026-12-16T08:39:22.551Z",
       "upstreamId": "github:espressosystems/pqsb",
       "events": [
         {
@@ -3135,7 +3191,7 @@
         }
       ],
       "newEventIds": [],
-      "lastGoodAt": "2026-12-15T14:00:49.953Z",
+      "lastGoodAt": "2026-12-16T08:39:22.551Z",
       "error": null,
       "coverage": {
         "kind": "default-branch-commits-first-page",
@@ -3154,7 +3210,7 @@
       "entryId": "espresso-pqsb-explorer",
       "importer": null,
       "primaryUrl": "https://quantum.espressosys.com/",
-      "checkedAt": "2026-12-15T14:00:49.953Z",
+      "checkedAt": "2026-12-16T08:39:22.551Z",
       "upstreamId": null,
       "events": [],
       "newEventIds": [],
@@ -3172,7 +3228,7 @@
       "entryId": "pqc-rocks",
       "importer": null,
       "primaryUrl": "https://pqc.rocks/",
-      "checkedAt": "2026-12-15T14:00:49.953Z",
+      "checkedAt": "2026-12-16T08:39:22.551Z",
       "upstreamId": null,
       "events": [],
       "newEventIds": [],
