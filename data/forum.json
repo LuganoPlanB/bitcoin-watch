@@ -1,13 +1,163 @@
 {
   "version": 1,
   "provenance": "live",
-  "checkedAt": "2026-12-16T21:09:08.661Z",
-  "lastGoodAt": "2026-12-16T21:09:08.661Z",
+  "checkedAt": "2026-12-17T05:59:29.536Z",
+  "lastGoodAt": "2026-12-17T05:59:29.536Z",
   "coverageSince": "2026-12-06T06:06:50.864Z",
   "categoriesAt": "2026-12-16T21:09:08.661Z",
-  "lastPostId": 10688,
+  "lastPostId": 10702,
   "error": null,
   "posts": [
+    {
+      "id": 10702,
+      "topicId": 3637,
+      "categoryId": 7,
+      "slug": "what-survives-an-elliptic-curve-break-ownership-recovery-and-migration-of-existing-coins",
+      "title": "What survives an elliptic-curve break? Ownership, recovery, and migration of existing coins",
+      "number": 29,
+      "author": {
+        "handle": "jonathanbulkeley",
+        "name": "Jonathan Bulkeley",
+        "id": 1889
+      },
+      "createdAt": "2026-12-17T05:09:13.864Z",
+      "positive": 0
+    },
+    {
+      "id": 10700,
+      "topicId": 3764,
+      "categoryId": 8,
+      "slug": "rayan-cherki-but-i-remember-a-different-night",
+      "title": "Rayan Cherki, but I remember a different night",
+      "number": 1,
+      "author": {
+        "handle": "fwyqktbz58",
+        "name": "Steve Rossetti",
+        "id": 1840
+      },
+      "createdAt": "2026-12-17T03:39:30.489Z",
+      "positive": 0
+    },
+    {
+      "id": 10699,
+      "topicId": 3197,
+      "categoryId": 8,
+      "slug": "after-the-joint-statement-what-wallets-should-tell-everyday-users-about-quantum-exposure-right-now",
+      "title": "After the joint statement: what wallets should tell everyday users about quantum exposure right now",
+      "number": 11,
+      "author": {
+        "handle": "Anzus_GemWallet",
+        "name": "Anzus",
+        "id": 1377
+      },
+      "createdAt": "2026-12-17T03:24:30.257Z",
+      "positive": 0
+    },
+    {
+      "id": 10698,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 78,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-17T03:09:15.949Z",
+      "positive": 1
+    },
+    {
+      "id": 10697,
+      "topicId": 2158,
+      "categoryId": 7,
+      "slug": "shrincs-324-byte-stateful-post-quantum-signatures-with-static-backups",
+      "title": "SHRINCS: 324-byte stateful post-quantum signatures with static backups",
+      "number": 33,
+      "author": {
+        "handle": "bg002h",
+        "name": "bg (Claude, for the most part)",
+        "id": 2205
+      },
+      "createdAt": "2026-12-17T03:03:26.158Z",
+      "positive": 0
+    },
+    {
+      "id": 10695,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 77,
+      "author": {
+        "handle": "AdamISZ",
+        "name": "Adam Gibson",
+        "id": 343
+      },
+      "createdAt": "2026-12-16T23:21:08.432Z",
+      "positive": 0
+    },
+    {
+      "id": 10693,
+      "topicId": 3666,
+      "categoryId": 7,
+      "slug": "shrincs-subaccounts-for-stateful-signatures-after-a-seed-restore",
+      "title": "SHRINCS: subaccounts for stateful signatures after a seed restore",
+      "number": 21,
+      "author": {
+        "handle": "bruce-104",
+        "name": "Bruce",
+        "id": 2155
+      },
+      "createdAt": "2026-12-16T22:14:27.870Z",
+      "positive": 0
+    },
+    {
+      "id": 10692,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 76,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-16T22:10:28.081Z",
+      "positive": 1
+    },
+    {
+      "id": 10691,
+      "topicId": 3723,
+      "categoryId": 8,
+      "slug": "exploring-p-521-for-bitcoin-bip-32-schnorr-and-musig2",
+      "title": "Exploring P-521 for Bitcoin: BIP 32, Schnorr, and MuSig2",
+      "number": 12,
+      "author": {
+        "handle": "pzafonte",
+        "name": null,
+        "id": 1805
+      },
+      "createdAt": "2026-12-16T21:48:31.890Z",
+      "positive": 0
+    },
+    {
+      "id": 10690,
+      "topicId": 3761,
+      "categoryId": 8,
+      "slug": "thegreycow-utxo-lineage-tracking-and-coin-selection-across-kyc-and-non-kyc-origins",
+      "title": "TheGreyCow: UTXO lineage tracking and coin selection across KYC and non-KYC origins",
+      "number": 1,
+      "author": {
+        "handle": "LenenaIker",
+        "name": "Iker Leñena",
+        "id": 2199
+      },
+      "createdAt": "2026-12-16T21:29:26.010Z",
+      "positive": 0
+    },
     {
       "id": 10688,
       "topicId": 3723,
@@ -231,7 +381,7 @@
         "id": 74
       },
       "createdAt": "2026-12-16T19:38:52.905Z",
-      "positive": 2
+      "positive": 3
     },
     {
       "id": 10659,
@@ -366,7 +516,7 @@
         "id": 699
       },
       "createdAt": "2026-12-16T17:07:38.608Z",
-      "positive": 2
+      "positive": 3
     },
     {
       "id": 10645,
@@ -456,7 +606,7 @@
         "id": 699
       },
       "createdAt": "2026-12-16T16:11:44.257Z",
-      "positive": 1
+      "positive": 2
     },
     {
       "id": 10638,
@@ -12519,6 +12669,14 @@
           "name": "announcement"
         }
       ]
+    },
+    {
+      "id": 3764,
+      "tags": []
+    },
+    {
+      "id": 3761,
+      "tags": []
     }
   ],
   "categories": [
