@@ -1,13 +1,268 @@
 {
   "version": 1,
   "provenance": "live",
-  "checkedAt": "2026-12-17T13:16:37.321Z",
-  "lastGoodAt": "2026-12-17T13:16:37.321Z",
+  "checkedAt": "2026-12-17T22:10:27.327Z",
+  "lastGoodAt": "2026-12-17T22:10:27.327Z",
   "coverageSince": "2026-12-06T06:06:50.864Z",
   "categoriesAt": "2026-12-16T21:09:08.661Z",
-  "lastPostId": 10730,
+  "lastPostId": 10791,
   "error": null,
   "posts": [
+    {
+      "id": 10791,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 234,
+      "author": {
+        "handle": "ChiliChilton",
+        "name": "Chili Chilton",
+        "id": 2212
+      },
+      "createdAt": "2026-12-17T21:50:15.555Z",
+      "positive": 0
+    },
+    {
+      "id": 10790,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 233,
+      "author": {
+        "handle": "ChiliChilton",
+        "name": "Chili Chilton",
+        "id": 2212
+      },
+      "createdAt": "2026-12-17T21:43:09.364Z",
+      "positive": 0
+    },
+    {
+      "id": 10789,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 83,
+      "author": {
+        "handle": "moonsettler",
+        "name": "moonsettler",
+        "id": 48
+      },
+      "createdAt": "2026-12-17T21:36:38.255Z",
+      "positive": 0
+    },
+    {
+      "id": 10783,
+      "topicId": 3723,
+      "categoryId": 8,
+      "slug": "exploring-p-521-for-bitcoin-bip-32-schnorr-and-musig2",
+      "title": "Exploring P-521 for Bitcoin: BIP 32, Schnorr, and MuSig2",
+      "number": 14,
+      "author": {
+        "handle": "sipa",
+        "name": "Pieter Wuille",
+        "id": 96
+      },
+      "createdAt": "2026-12-17T20:18:51.311Z",
+      "positive": 1
+    },
+    {
+      "id": 10780,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 82,
+      "author": {
+        "handle": "Danblitz",
+        "name": null,
+        "id": 1989
+      },
+      "createdAt": "2026-12-17T19:34:19.590Z",
+      "positive": 0
+    },
+    {
+      "id": 10779,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 232,
+      "author": {
+        "handle": "Danblitz",
+        "name": null,
+        "id": 1989
+      },
+      "createdAt": "2026-12-17T19:26:48.915Z",
+      "positive": 0
+    },
+    {
+      "id": 10778,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 231,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-17T19:20:16.163Z",
+      "positive": 1
+    },
+    {
+      "id": 10777,
+      "topicId": 3754,
+      "categoryId": 7,
+      "slug": "crabs-an-idea-for-dealerless-coalition-signatures-for-shrincs",
+      "title": "CRABS: An idea for dealerless coalition signatures for SHRINCS",
+      "number": 6,
+      "author": {
+        "handle": "nazirk",
+        "name": null,
+        "id": 1759
+      },
+      "createdAt": "2026-12-17T19:01:16.810Z",
+      "positive": 1
+    },
+    {
+      "id": 10775,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 230,
+      "author": {
+        "handle": "AdamISZ",
+        "name": "Adam Gibson",
+        "id": 343
+      },
+      "createdAt": "2026-12-17T18:46:28.024Z",
+      "positive": 0
+    },
+    {
+      "id": 10772,
+      "topicId": 3754,
+      "categoryId": 7,
+      "slug": "crabs-an-idea-for-dealerless-coalition-signatures-for-shrincs",
+      "title": "CRABS: An idea for dealerless coalition signatures for SHRINCS",
+      "number": 5,
+      "author": {
+        "handle": "arbedout",
+        "name": "arbedout",
+        "id": 1540
+      },
+      "createdAt": "2026-12-17T18:21:24.116Z",
+      "positive": 1
+    },
+    {
+      "id": 10767,
+      "topicId": 3754,
+      "categoryId": 7,
+      "slug": "crabs-an-idea-for-dealerless-coalition-signatures-for-shrincs",
+      "title": "CRABS: An idea for dealerless coalition signatures for SHRINCS",
+      "number": 4,
+      "author": {
+        "handle": "nazirk",
+        "name": null,
+        "id": 1759
+      },
+      "createdAt": "2026-12-17T17:37:40.796Z",
+      "positive": 1
+    },
+    {
+      "id": 10765,
+      "topicId": 3446,
+      "categoryId": 7,
+      "slug": "empirical-block-space-latency-benchmarks-for-post-quantum-signatures-under-bip-360-depth-1-p2mr-reproducible-offline-rust-cli",
+      "title": "Empirical Block-Space & Latency Benchmarks for Post-Quantum Signatures Under BIP-360 Depth-1 P2MR (Reproducible Offline Rust CLI)",
+      "number": 28,
+      "author": {
+        "handle": "bruce-104",
+        "name": "Bruce",
+        "id": 2155
+      },
+      "createdAt": "2026-12-17T17:22:15.765Z",
+      "positive": 0
+    },
+    {
+      "id": 10761,
+      "topicId": 3446,
+      "categoryId": 7,
+      "slug": "empirical-block-space-latency-benchmarks-for-post-quantum-signatures-under-bip-360-depth-1-p2mr-reproducible-offline-rust-cli",
+      "title": "Empirical Block-Space & Latency Benchmarks for Post-Quantum Signatures Under BIP-360 Depth-1 P2MR (Reproducible Offline Rust CLI)",
+      "number": 27,
+      "author": {
+        "handle": "jonathanbulkeley",
+        "name": "Jonathan Bulkeley",
+        "id": 1889
+      },
+      "createdAt": "2026-12-17T16:49:42.069Z",
+      "positive": 0
+    },
+    {
+      "id": 10760,
+      "topicId": 3637,
+      "categoryId": 7,
+      "slug": "what-survives-an-elliptic-curve-break-ownership-recovery-and-migration-of-existing-coins",
+      "title": "What survives an elliptic-curve break? Ownership, recovery, and migration of existing coins",
+      "number": 33,
+      "author": {
+        "handle": "jonathanbulkeley",
+        "name": "Jonathan Bulkeley",
+        "id": 1889
+      },
+      "createdAt": "2026-12-17T16:43:49.820Z",
+      "positive": 0
+    },
+    {
+      "id": 10743,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 81,
+      "author": {
+        "handle": "moonsettler",
+        "name": "moonsettler",
+        "id": 48
+      },
+      "createdAt": "2026-12-17T15:34:55.128Z",
+      "positive": 1
+    },
+    {
+      "id": 10741,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 229,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-17T15:08:15.934Z",
+      "positive": 1
+    },
+    {
+      "id": 10739,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 228,
+      "author": {
+        "handle": "AdamISZ",
+        "name": "Adam Gibson",
+        "id": 343
+      },
+      "createdAt": "2026-12-17T14:46:31.667Z",
+      "positive": 1
+    },
     {
       "id": 10730,
       "topicId": 3637,
@@ -36,7 +291,7 @@
         "id": 346
       },
       "createdAt": "2026-12-17T12:51:18.625Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 10728,
@@ -66,7 +321,7 @@
         "id": 2155
       },
       "createdAt": "2026-12-17T12:08:20.627Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 10720,
