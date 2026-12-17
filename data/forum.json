@@ -1,13 +1,298 @@
 {
   "version": 1,
   "provenance": "live",
-  "checkedAt": "2026-12-17T05:59:29.536Z",
-  "lastGoodAt": "2026-12-17T05:59:29.536Z",
+  "checkedAt": "2026-12-17T13:16:37.321Z",
+  "lastGoodAt": "2026-12-17T13:16:37.321Z",
   "coverageSince": "2026-12-06T06:06:50.864Z",
   "categoriesAt": "2026-12-16T21:09:08.661Z",
-  "lastPostId": 10702,
+  "lastPostId": 10730,
   "error": null,
   "posts": [
+    {
+      "id": 10730,
+      "topicId": 3637,
+      "categoryId": 7,
+      "slug": "what-survives-an-elliptic-curve-break-ownership-recovery-and-migration-of-existing-coins",
+      "title": "What survives an elliptic-curve break? Ownership, recovery, and migration of existing coins",
+      "number": 32,
+      "author": {
+        "handle": "noego",
+        "name": null,
+        "id": 2206
+      },
+      "createdAt": "2026-12-17T13:02:19.080Z",
+      "positive": 0
+    },
+    {
+      "id": 10729,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 227,
+      "author": {
+        "handle": "theStack",
+        "name": "Sebastian Falbesoner",
+        "id": 346
+      },
+      "createdAt": "2026-12-17T12:51:18.625Z",
+      "positive": 0
+    },
+    {
+      "id": 10728,
+      "topicId": 3666,
+      "categoryId": 7,
+      "slug": "shrincs-subaccounts-for-stateful-signatures-after-a-seed-restore",
+      "title": "SHRINCS: subaccounts for stateful signatures after a seed restore",
+      "number": 22,
+      "author": {
+        "handle": "bruce-104",
+        "name": "Bruce",
+        "id": 2155
+      },
+      "createdAt": "2026-12-17T12:43:30.365Z",
+      "positive": 0
+    },
+    {
+      "id": 10721,
+      "topicId": 3446,
+      "categoryId": 7,
+      "slug": "empirical-block-space-latency-benchmarks-for-post-quantum-signatures-under-bip-360-depth-1-p2mr-reproducible-offline-rust-cli",
+      "title": "Empirical Block-Space & Latency Benchmarks for Post-Quantum Signatures Under BIP-360 Depth-1 P2MR (Reproducible Offline Rust CLI)",
+      "number": 26,
+      "author": {
+        "handle": "bruce-104",
+        "name": "Bruce",
+        "id": 2155
+      },
+      "createdAt": "2026-12-17T12:08:20.627Z",
+      "positive": 0
+    },
+    {
+      "id": 10720,
+      "topicId": 3754,
+      "categoryId": 7,
+      "slug": "crabs-an-idea-for-dealerless-coalition-signatures-for-shrincs",
+      "title": "CRABS: An idea for dealerless coalition signatures for SHRINCS",
+      "number": 3,
+      "author": {
+        "handle": "arbedout",
+        "name": "arbedout",
+        "id": 1540
+      },
+      "createdAt": "2026-12-17T12:03:50.811Z",
+      "positive": 0
+    },
+    {
+      "id": 10719,
+      "topicId": 3771,
+      "categoryId": 8,
+      "slug": "cryptographic-review-request-ark0-rescue-vole-in-the-head-seed-preimage-proofs-on-the-ark-0-signet",
+      "title": "Cryptographic review request: ark0-rescue, VOLE-in-the-head seed-preimage proofs on the Ark-0 signet",
+      "number": 1,
+      "author": {
+        "handle": "duncan0k",
+        "name": "Duncan0k",
+        "id": 1406
+      },
+      "createdAt": "2026-12-17T11:11:42.476Z",
+      "positive": 0
+    },
+    {
+      "id": 10718,
+      "topicId": 3099,
+      "categoryId": 7,
+      "slug": "post-quantum-recovery-framework",
+      "title": "Post Quantum Recovery Framework",
+      "number": 5,
+      "author": {
+        "handle": "jonathanbulkeley",
+        "name": "Jonathan Bulkeley",
+        "id": 1889
+      },
+      "createdAt": "2026-12-17T11:01:11.121Z",
+      "positive": 0
+    },
+    {
+      "id": 10717,
+      "topicId": 3637,
+      "categoryId": 7,
+      "slug": "what-survives-an-elliptic-curve-break-ownership-recovery-and-migration-of-existing-coins",
+      "title": "What survives an elliptic-curve break? Ownership, recovery, and migration of existing coins",
+      "number": 31,
+      "author": {
+        "handle": "jonathanbulkeley",
+        "name": "Jonathan Bulkeley",
+        "id": 1889
+      },
+      "createdAt": "2026-12-17T10:13:30.034Z",
+      "positive": 0
+    },
+    {
+      "id": 10716,
+      "topicId": 3446,
+      "categoryId": 7,
+      "slug": "empirical-block-space-latency-benchmarks-for-post-quantum-signatures-under-bip-360-depth-1-p2mr-reproducible-offline-rust-cli",
+      "title": "Empirical Block-Space & Latency Benchmarks for Post-Quantum Signatures Under BIP-360 Depth-1 P2MR (Reproducible Offline Rust CLI)",
+      "number": 25,
+      "author": {
+        "handle": "jonathanbulkeley",
+        "name": "Jonathan Bulkeley",
+        "id": 1889
+      },
+      "createdAt": "2026-12-17T10:07:44.649Z",
+      "positive": 0
+    },
+    {
+      "id": 10715,
+      "topicId": 3559,
+      "categoryId": 7,
+      "slug": "hashcover-safeguard-ecc-break-with-mimimal-change",
+      "title": "Hashcover: safeguard ECC break with mimimal change",
+      "number": 51,
+      "author": {
+        "handle": "Phlebas",
+        "name": null,
+        "id": 1842
+      },
+      "createdAt": "2026-12-17T09:04:33.898Z",
+      "positive": 0
+    },
+    {
+      "id": 10714,
+      "topicId": 2369,
+      "categoryId": 7,
+      "slug": "bip-proposal-stateless-psbt-coordination-blind-relay",
+      "title": "BIP Proposal: Stateless PSBT Coordination (Blind Relay)",
+      "number": 7,
+      "author": {
+        "handle": "scarlin90",
+        "name": "Sean Carlin",
+        "id": 1154
+      },
+      "createdAt": "2026-12-17T08:56:29.701Z",
+      "positive": 1
+    },
+    {
+      "id": 10712,
+      "topicId": 3769,
+      "categoryId": 8,
+      "slug": "the-veef-vote-that-nobody-voted-for",
+      "title": "The VEEF vote that nobody voted for",
+      "number": 1,
+      "author": {
+        "handle": "fwyqktbz58",
+        "name": "Steve Rossetti",
+        "id": 1840
+      },
+      "createdAt": "2026-12-17T08:41:03.506Z",
+      "positive": 0
+    },
+    {
+      "id": 10711,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 80,
+      "author": {
+        "handle": "deuteragenie",
+        "name": "Deuteragenie",
+        "id": 2045
+      },
+      "createdAt": "2026-12-17T08:40:32.714Z",
+      "positive": 0
+    },
+    {
+      "id": 10710,
+      "topicId": 3768,
+      "categoryId": 8,
+      "slug": "a-thoughtful-gesture-from-a-man-who-knew",
+      "title": "A Thoughtful Gesture from a Man Who Knew",
+      "number": 1,
+      "author": {
+        "handle": "eujkxhwg38",
+        "name": "Randall Price",
+        "id": 1841
+      },
+      "createdAt": "2026-12-17T08:40:23.977Z",
+      "positive": 0
+    },
+    {
+      "id": 10709,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 79,
+      "author": {
+        "handle": "deuteragenie",
+        "name": "Deuteragenie",
+        "id": 2045
+      },
+      "createdAt": "2026-12-17T08:30:04.566Z",
+      "positive": 0
+    },
+    {
+      "id": 10707,
+      "topicId": 3637,
+      "categoryId": 7,
+      "slug": "what-survives-an-elliptic-curve-break-ownership-recovery-and-migration-of-existing-coins",
+      "title": "What survives an elliptic-curve break? Ownership, recovery, and migration of existing coins",
+      "number": 30,
+      "author": {
+        "handle": "noego",
+        "name": null,
+        "id": 2206
+      },
+      "createdAt": "2026-12-17T07:27:16.456Z",
+      "positive": 0
+    },
+    {
+      "id": 10706,
+      "topicId": 3099,
+      "categoryId": 7,
+      "slug": "post-quantum-recovery-framework",
+      "title": "Post Quantum Recovery Framework",
+      "number": 4,
+      "author": {
+        "handle": "nout",
+        "name": "Nout",
+        "id": 2207
+      },
+      "createdAt": "2026-12-17T07:23:29.283Z",
+      "positive": 0
+    },
+    {
+      "id": 10705,
+      "topicId": 3754,
+      "categoryId": 7,
+      "slug": "crabs-an-idea-for-dealerless-coalition-signatures-for-shrincs",
+      "title": "CRABS: An idea for dealerless coalition signatures for SHRINCS",
+      "number": 2,
+      "author": {
+        "handle": "jonasnick",
+        "name": null,
+        "id": 632
+      },
+      "createdAt": "2026-12-17T07:21:48.658Z",
+      "positive": 0
+    },
+    {
+      "id": 10704,
+      "topicId": 3723,
+      "categoryId": 8,
+      "slug": "exploring-p-521-for-bitcoin-bip-32-schnorr-and-musig2",
+      "title": "Exploring P-521 for Bitcoin: BIP 32, Schnorr, and MuSig2",
+      "number": 13,
+      "author": {
+        "handle": "aphanley",
+        "name": "Alex Hanley",
+        "id": 1745
+      },
+      "createdAt": "2026-12-17T07:11:17.773Z",
+      "positive": 0
+    },
     {
       "id": 10702,
       "topicId": 3637,
@@ -66,7 +351,7 @@
         "id": 1926
       },
       "createdAt": "2026-12-17T03:09:15.949Z",
-      "positive": 1
+      "positive": 2
     },
     {
       "id": 10697,
@@ -96,7 +381,7 @@
         "id": 343
       },
       "createdAt": "2026-12-16T23:21:08.432Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 10693,
@@ -156,7 +441,7 @@
         "id": 2199
       },
       "createdAt": "2026-12-16T21:29:26.010Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 10688,
@@ -321,7 +606,7 @@
         "id": 1989
       },
       "createdAt": "2026-12-16T20:06:32.103Z",
-      "positive": 0
+      "positive": 2
     },
     {
       "id": 10663,
@@ -12676,6 +12961,34 @@
     },
     {
       "id": 3761,
+      "tags": []
+    },
+    {
+      "id": 3771,
+      "tags": [
+        {
+          "id": 39,
+          "slug": "post-quantum",
+          "name": "post-quantum"
+        }
+      ]
+    },
+    {
+      "id": 3099,
+      "tags": [
+        {
+          "id": 39,
+          "slug": "post-quantum",
+          "name": "post-quantum"
+        }
+      ]
+    },
+    {
+      "id": 3769,
+      "tags": []
+    },
+    {
+      "id": 3768,
       "tags": []
     }
   ],
