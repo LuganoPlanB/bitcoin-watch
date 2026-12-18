@@ -2,8 +2,8 @@
   "version": 1,
   "projectUrl": "https://github.com/orgs/bitcoin/projects/8",
   "provenance": "live",
-  "checkedAt": "2026-12-17T22:10:26.064Z",
-  "lastGoodAt": "2026-12-17T22:10:26.064Z",
+  "checkedAt": "2026-12-18T05:30:22.883Z",
+  "lastGoodAt": "2026-12-18T05:30:22.883Z",
   "board": {
     "public": true,
     "number": 8,
@@ -37,7 +37,7 @@
         "CI failed",
         "IPC"
       ],
-      "updatedAt": "2026-12-17T06:47:46.000Z",
+      "updatedAt": "2026-12-18T05:28:21.000Z",
       "author": {
         "handle": "ryanofsky",
         "name": "Ryan Ofsky",
@@ -53,9 +53,10 @@
       "repositoryPublic": true,
       "labels": [
         "GUI",
+        "Needs rebase",
         "RPC/REST/ZMQ"
       ],
-      "updatedAt": "2026-12-17T08:19:58.000Z",
+      "updatedAt": "2026-12-17T23:05:21.000Z",
       "author": {
         "handle": "ryanofsky",
         "name": "Ryan Ofsky",
@@ -71,10 +72,11 @@
       "repositoryPublic": true,
       "labels": [
         "Build system",
+        "Needs rebase",
         "Utils/log/libs",
         "Wallet"
       ],
-      "updatedAt": "2026-12-17T08:00:23.000Z",
+      "updatedAt": "2026-12-17T23:05:12.000Z",
       "author": {
         "handle": "ryanofsky",
         "name": "Ryan Ofsky",
@@ -91,9 +93,10 @@
       "labels": [
         "CI failed",
         "GUI",
+        "Needs rebase",
         "Utils/log/libs"
       ],
-      "updatedAt": "2026-12-17T07:56:53.000Z",
+      "updatedAt": "2026-12-17T23:05:10.000Z",
       "author": {
         "handle": "ryanofsky",
         "name": "Ryan Ofsky",
@@ -799,6 +802,74 @@
       "observedAt": "2026-12-17T13:16:35.799Z",
       "upstreamUpdatedAt": "2026-12-17T07:56:53.000Z",
       "changes": [
+        "Upstream item timestamp"
+      ]
+    },
+    {
+      "id": "109981376:447b768cb6e735e1926b4d1cd22e8c4350a0fc7e07699f3fe6f3bca4f5f16bb1",
+      "kind": "change-observed",
+      "title": "ipc: add windows support",
+      "url": "https://github.com/bitcoin/bitcoin/pull/32387",
+      "labels": [
+        "CI failed",
+        "IPC"
+      ],
+      "observedAt": "2026-12-18T05:30:22.883Z",
+      "upstreamUpdatedAt": "2026-12-18T05:28:21.000Z",
+      "changes": [
+        "Upstream item timestamp"
+      ]
+    },
+    {
+      "id": "27701334:d5a77ac2434844797ba11c7a7225ef3a2bbf2e2bca2a5ccf37a843c4c72db358",
+      "kind": "change-observed",
+      "title": "Multiprocess bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin/pull/10102",
+      "labels": [
+        "GUI",
+        "Needs rebase",
+        "RPC/REST/ZMQ"
+      ],
+      "observedAt": "2026-12-18T05:30:22.883Z",
+      "upstreamUpdatedAt": "2026-12-17T23:05:21.000Z",
+      "changes": [
+        "Labels",
+        "Upstream item timestamp"
+      ]
+    },
+    {
+      "id": "27701335:53bb32e778962fda8641c503a07642f8d4164ca10e20ce72caf0144fcac1ee2e",
+      "kind": "change-observed",
+      "title": "multiprocess: Add bitcoin-wallet -ipcconnect option",
+      "url": "https://github.com/bitcoin/bitcoin/pull/19460",
+      "labels": [
+        "Build system",
+        "Needs rebase",
+        "Utils/log/libs",
+        "Wallet"
+      ],
+      "observedAt": "2026-12-18T05:30:22.883Z",
+      "upstreamUpdatedAt": "2026-12-17T23:05:12.000Z",
+      "changes": [
+        "Labels",
+        "Upstream item timestamp"
+      ]
+    },
+    {
+      "id": "27701336:952243acb7ea613039f86ea9df1e295a0e3ca06fca50dc56d47e20185e35a75f",
+      "kind": "change-observed",
+      "title": "multiprocess: Add bitcoin-gui -ipcconnect option",
+      "url": "https://github.com/bitcoin/bitcoin/pull/19461",
+      "labels": [
+        "CI failed",
+        "GUI",
+        "Needs rebase",
+        "Utils/log/libs"
+      ],
+      "observedAt": "2026-12-18T05:30:22.883Z",
+      "upstreamUpdatedAt": "2026-12-17T23:05:10.000Z",
+      "changes": [
+        "Labels",
         "Upstream item timestamp"
       ]
     }
