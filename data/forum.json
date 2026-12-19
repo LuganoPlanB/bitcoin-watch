@@ -1,13 +1,178 @@
 {
   "version": 1,
   "provenance": "live",
-  "checkedAt": "2026-12-18T22:05:09.587Z",
-  "lastGoodAt": "2026-12-18T22:05:09.587Z",
+  "checkedAt": "2026-12-19T05:21:52.024Z",
+  "lastGoodAt": "2026-12-19T05:21:52.024Z",
   "coverageSince": "2026-12-06T06:06:50.864Z",
   "categoriesAt": "2026-12-16T21:09:08.661Z",
-  "lastPostId": 10928,
+  "lastPostId": 10947,
   "error": null,
   "posts": [
+    {
+      "id": 10947,
+      "topicId": 3802,
+      "categoryId": 7,
+      "slug": "is-public-key-confidentiality-desirable-important-or-even-possible",
+      "title": "Is public-key confidentiality desirable, important, or even possible?",
+      "number": 5,
+      "author": {
+        "handle": "Connoravila1",
+        "name": "Connor Avila",
+        "id": 2087
+      },
+      "createdAt": "2026-12-19T04:23:49.312Z",
+      "positive": 0
+    },
+    {
+      "id": 10944,
+      "topicId": 3802,
+      "categoryId": 7,
+      "slug": "is-public-key-confidentiality-desirable-important-or-even-possible",
+      "title": "Is public-key confidentiality desirable, important, or even possible?",
+      "number": 4,
+      "author": {
+        "handle": "dplusplus1024",
+        "name": "D++",
+        "id": 1920
+      },
+      "createdAt": "2026-12-19T02:52:43.724Z",
+      "positive": 1
+    },
+    {
+      "id": 10942,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 96,
+      "author": {
+        "handle": "suhailsaqan",
+        "name": "Suhail Saqan",
+        "id": 2230
+      },
+      "createdAt": "2026-12-19T02:52:22.844Z",
+      "positive": 0
+    },
+    {
+      "id": 10940,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 95,
+      "author": {
+        "handle": "dplusplus1024",
+        "name": "D++",
+        "id": 1920
+      },
+      "createdAt": "2026-12-19T02:21:10.035Z",
+      "positive": 1
+    },
+    {
+      "id": 10937,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 94,
+      "author": {
+        "handle": "sipa",
+        "name": "Pieter Wuille",
+        "id": 96
+      },
+      "createdAt": "2026-12-18T23:58:26.554Z",
+      "positive": 0
+    },
+    {
+      "id": 10936,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 93,
+      "author": {
+        "handle": "shafemtol",
+        "name": null,
+        "id": 413
+      },
+      "createdAt": "2026-12-18T23:26:50.208Z",
+      "positive": 0
+    },
+    {
+      "id": 10933,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 91,
+      "author": {
+        "handle": "darioAnongba",
+        "name": "Dario Nakamoto",
+        "id": 1960
+      },
+      "createdAt": "2026-12-18T22:51:39.404Z",
+      "positive": 0
+    },
+    {
+      "id": 10932,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 90,
+      "author": {
+        "handle": "gmaxwell",
+        "name": null,
+        "id": 699
+      },
+      "createdAt": "2026-12-18T22:44:41.859Z",
+      "positive": 0
+    },
+    {
+      "id": 10931,
+      "topicId": 87,
+      "categoryId": 2,
+      "slug": "public-archive-for-delving-bitcoin",
+      "title": "Public archive for Delving Bitcoin",
+      "number": 13,
+      "author": {
+        "handle": "0xB10C",
+        "name": "0xB10C",
+        "id": 16
+      },
+      "createdAt": "2026-12-18T22:44:12.656Z",
+      "positive": 1
+    },
+    {
+      "id": 10930,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 89,
+      "author": {
+        "handle": "gmaxwell",
+        "name": null,
+        "id": 699
+      },
+      "createdAt": "2026-12-18T22:41:24.125Z",
+      "positive": 0
+    },
+    {
+      "id": 10929,
+      "topicId": 3810,
+      "categoryId": 7,
+      "slug": "shrincs-slh-dsa-how-to-splain-your-randgen",
+      "title": "SHRINCS/SLH-DSA: How to 'Splain your RandGen",
+      "number": 3,
+      "author": {
+        "handle": "JeremyRubin",
+        "name": "Jeremy Rubin",
+        "id": 224
+      },
+      "createdAt": "2026-12-18T22:25:57.162Z",
+      "positive": 0
+    },
     {
       "id": 10928,
       "topicId": 3810,
@@ -36,7 +201,7 @@
         "id": 96
       },
       "createdAt": "2026-12-18T21:59:23.071Z",
-      "positive": 0
+      "positive": 2
     },
     {
       "id": 10926,
@@ -66,7 +231,7 @@
         "id": 1926
       },
       "createdAt": "2026-12-18T21:29:52.963Z",
-      "positive": 1
+      "positive": 3
     },
     {
       "id": 10924,
@@ -96,7 +261,7 @@
         "id": 71
       },
       "createdAt": "2026-12-18T21:02:25.342Z",
-      "positive": 0
+      "positive": 3
     },
     {
       "id": 10922,
@@ -366,7 +531,7 @@
         "id": 149
       },
       "createdAt": "2026-12-18T19:13:50.056Z",
-      "positive": 2
+      "positive": 4
     },
     {
       "id": 10902,
@@ -381,7 +546,7 @@
         "id": 343
       },
       "createdAt": "2026-12-18T19:00:39.761Z",
-      "positive": 1
+      "positive": 2
     },
     {
       "id": 10901,
@@ -471,7 +636,7 @@
         "id": 1926
       },
       "createdAt": "2026-12-18T17:43:20.355Z",
-      "positive": 2
+      "positive": 3
     },
     {
       "id": 10892,
@@ -501,7 +666,7 @@
         "id": 699
       },
       "createdAt": "2026-12-18T17:34:39.885Z",
-      "positive": 1
+      "positive": 2
     },
     {
       "id": 10890,
@@ -516,7 +681,7 @@
         "id": 333
       },
       "createdAt": "2026-12-18T17:18:00.161Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 10889,
@@ -531,7 +696,7 @@
         "id": 699
       },
       "createdAt": "2026-12-18T17:13:17.054Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 10888,
@@ -546,7 +711,7 @@
         "id": 96
       },
       "createdAt": "2026-12-18T17:10:27.222Z",
-      "positive": 12
+      "positive": 15
     },
     {
       "id": 10887,
@@ -561,7 +726,7 @@
         "id": 31
       },
       "createdAt": "2026-12-18T17:01:14.015Z",
-      "positive": 1
+      "positive": 2
     },
     {
       "id": 10886,
@@ -15027,6 +15192,10 @@
           "name": "wallet"
         }
       ]
+    },
+    {
+      "id": 87,
+      "tags": []
     }
   ],
   "categories": [
