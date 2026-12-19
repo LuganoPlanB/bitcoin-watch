@@ -1,13 +1,508 @@
 {
   "version": 1,
   "provenance": "live",
-  "checkedAt": "2026-12-19T12:21:18.647Z",
-  "lastGoodAt": "2026-12-19T12:21:18.647Z",
+  "checkedAt": "2026-12-19T21:25:13.416Z",
+  "lastGoodAt": "2026-12-19T21:25:13.416Z",
   "coverageSince": "2026-12-06T06:06:50.864Z",
   "categoriesAt": "2026-12-16T21:09:08.661Z",
-  "lastPostId": 10964,
+  "lastPostId": 11006,
   "error": null,
   "posts": [
+    {
+      "id": 11006,
+      "topicId": 3835,
+      "categoryId": 7,
+      "slug": "hashstone-hashcover-p-521",
+      "title": "Hashstone: Hashcover + P-521",
+      "number": 5,
+      "author": {
+        "handle": "MattCorallo",
+        "name": "Matt Corallo",
+        "id": 50
+      },
+      "createdAt": "2026-12-19T21:22:46.501Z",
+      "positive": 0
+    },
+    {
+      "id": 11005,
+      "topicId": 3834,
+      "categoryId": 7,
+      "slug": "unmigrated-coins-getting-the-data-on-the-table",
+      "title": "Unmigrated coins: getting the data on the table",
+      "number": 2,
+      "author": {
+        "handle": "Danblitz",
+        "name": null,
+        "id": 1989
+      },
+      "createdAt": "2026-12-19T21:18:04.530Z",
+      "positive": 0
+    },
+    {
+      "id": 11004,
+      "topicId": 3802,
+      "categoryId": 7,
+      "slug": "is-public-key-confidentiality-desirable-important-or-even-possible",
+      "title": "Is public-key confidentiality desirable, important, or even possible?",
+      "number": 14,
+      "author": {
+        "handle": "chris",
+        "name": "@coinjoined",
+        "id": 875
+      },
+      "createdAt": "2026-12-19T20:59:49.991Z",
+      "positive": 0
+    },
+    {
+      "id": 11003,
+      "topicId": 3835,
+      "categoryId": 7,
+      "slug": "hashstone-hashcover-p-521",
+      "title": "Hashstone: Hashcover + P-521",
+      "number": 4,
+      "author": {
+        "handle": "darioAnongba",
+        "name": "Dario Nakamoto",
+        "id": 1960
+      },
+      "createdAt": "2026-12-19T20:49:23.004Z",
+      "positive": 0
+    },
+    {
+      "id": 11002,
+      "topicId": 3802,
+      "categoryId": 7,
+      "slug": "is-public-key-confidentiality-desirable-important-or-even-possible",
+      "title": "Is public-key confidentiality desirable, important, or even possible?",
+      "number": 13,
+      "author": {
+        "handle": "shinobi",
+        "name": "Shinobi",
+        "id": 1153
+      },
+      "createdAt": "2026-12-19T20:33:52.919Z",
+      "positive": 0
+    },
+    {
+      "id": 11001,
+      "topicId": 3835,
+      "categoryId": 7,
+      "slug": "hashstone-hashcover-p-521",
+      "title": "Hashstone: Hashcover + P-521",
+      "number": 3,
+      "author": {
+        "handle": "FrancisPouliot",
+        "name": null,
+        "id": 2257
+      },
+      "createdAt": "2026-12-19T20:29:49.938Z",
+      "positive": 0
+    },
+    {
+      "id": 11000,
+      "topicId": 3835,
+      "categoryId": 7,
+      "slug": "hashstone-hashcover-p-521",
+      "title": "Hashstone: Hashcover + P-521",
+      "number": 2,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-19T20:19:03.334Z",
+      "positive": 0
+    },
+    {
+      "id": 10999,
+      "topicId": 3835,
+      "categoryId": 7,
+      "slug": "hashstone-hashcover-p-521",
+      "title": "Hashstone: Hashcover + P-521",
+      "number": 1,
+      "author": {
+        "handle": "jamesob",
+        "name": "James O'Beirne",
+        "id": 9
+      },
+      "createdAt": "2026-12-19T20:11:04.532Z",
+      "positive": 1
+    },
+    {
+      "id": 10998,
+      "topicId": 3802,
+      "categoryId": 7,
+      "slug": "is-public-key-confidentiality-desirable-important-or-even-possible",
+      "title": "Is public-key confidentiality desirable, important, or even possible?",
+      "number": 12,
+      "author": {
+        "handle": "chris",
+        "name": "@coinjoined",
+        "id": 875
+      },
+      "createdAt": "2026-12-19T20:02:51.039Z",
+      "positive": 1
+    },
+    {
+      "id": 10997,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 115,
+      "author": {
+        "handle": "sipa",
+        "name": "Pieter Wuille",
+        "id": 96
+      },
+      "createdAt": "2026-12-19T19:50:17.640Z",
+      "positive": 2
+    },
+    {
+      "id": 10996,
+      "topicId": 3834,
+      "categoryId": 7,
+      "slug": "unmigrated-coins-getting-the-data-on-the-table",
+      "title": "Unmigrated coins: getting the data on the table",
+      "number": 1,
+      "author": {
+        "handle": "jonathanbulkeley",
+        "name": "Jonathan Bulkeley",
+        "id": 1889
+      },
+      "createdAt": "2026-12-19T19:39:52.536Z",
+      "positive": 0
+    },
+    {
+      "id": 10995,
+      "topicId": 3833,
+      "categoryId": 8,
+      "slug": "sok-waystone-hashcover-and-hsm-support",
+      "title": "SoK: Waystone, Hashcover, and HSM support",
+      "number": 1,
+      "author": {
+        "handle": "arbedout",
+        "name": "arbedout",
+        "id": 1540
+      },
+      "createdAt": "2026-12-19T19:28:54.677Z",
+      "positive": 0
+    },
+    {
+      "id": 10992,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 114,
+      "author": {
+        "handle": "ekzyis",
+        "name": null,
+        "id": 1005
+      },
+      "createdAt": "2026-12-19T19:04:30.681Z",
+      "positive": 0
+    },
+    {
+      "id": 10991,
+      "topicId": 3802,
+      "categoryId": 7,
+      "slug": "is-public-key-confidentiality-desirable-important-or-even-possible",
+      "title": "Is public-key confidentiality desirable, important, or even possible?",
+      "number": 11,
+      "author": {
+        "handle": "shinobi",
+        "name": "Shinobi",
+        "id": 1153
+      },
+      "createdAt": "2026-12-19T19:03:09.313Z",
+      "positive": 1
+    },
+    {
+      "id": 10990,
+      "topicId": 3802,
+      "categoryId": 7,
+      "slug": "is-public-key-confidentiality-desirable-important-or-even-possible",
+      "title": "Is public-key confidentiality desirable, important, or even possible?",
+      "number": 10,
+      "author": {
+        "handle": "LearnBitcoin.com",
+        "name": null,
+        "id": 1532
+      },
+      "createdAt": "2026-12-19T18:52:36.471Z",
+      "positive": 0
+    },
+    {
+      "id": 10989,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 113,
+      "author": {
+        "handle": "sipa",
+        "name": "Pieter Wuille",
+        "id": 96
+      },
+      "createdAt": "2026-12-19T18:16:54.777Z",
+      "positive": 2
+    },
+    {
+      "id": 10988,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 112,
+      "author": {
+        "handle": "conicalflask",
+        "name": null,
+        "id": 2142
+      },
+      "createdAt": "2026-12-19T18:08:48.980Z",
+      "positive": 0
+    },
+    {
+      "id": 10987,
+      "topicId": 3720,
+      "categoryId": 7,
+      "slug": "bip-draft-psbt-fields-for-bip-445-frost-signing",
+      "title": "[BIP Draft] PSBT fields for BIP 445 FROST signing",
+      "number": 3,
+      "author": {
+        "handle": "bruce-104",
+        "name": "Bruce",
+        "id": 2155
+      },
+      "createdAt": "2026-12-19T18:07:15.550Z",
+      "positive": 0
+    },
+    {
+      "id": 10986,
+      "topicId": 3454,
+      "categoryId": 7,
+      "slug": "reducing-the-stateless-shrincs-signature-size-constructions-trade-offs-and-open-research",
+      "title": "Reducing the stateless SHRINCS signature size: constructions, trade-offs, and open research",
+      "number": 18,
+      "author": {
+        "handle": "moonsettler",
+        "name": "moonsettler",
+        "id": 48
+      },
+      "createdAt": "2026-12-19T17:56:43.031Z",
+      "positive": 0
+    },
+    {
+      "id": 10984,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 111,
+      "author": {
+        "handle": "moonsettler",
+        "name": "moonsettler",
+        "id": 48
+      },
+      "createdAt": "2026-12-19T17:26:17.303Z",
+      "positive": 1
+    },
+    {
+      "id": 10983,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 110,
+      "author": {
+        "handle": "mtnk2005",
+        "name": "Shan Huang",
+        "id": 2059
+      },
+      "createdAt": "2026-12-19T17:22:50.080Z",
+      "positive": 1
+    },
+    {
+      "id": 10981,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 109,
+      "author": {
+        "handle": "moonsettler",
+        "name": "moonsettler",
+        "id": 48
+      },
+      "createdAt": "2026-12-19T17:10:04.625Z",
+      "positive": 0
+    },
+    {
+      "id": 10980,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 108,
+      "author": {
+        "handle": "mtnk2005",
+        "name": "Shan Huang",
+        "id": 2059
+      },
+      "createdAt": "2026-12-19T17:06:08.531Z",
+      "positive": 1
+    },
+    {
+      "id": 10979,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 107,
+      "author": {
+        "handle": "sipa",
+        "name": "Pieter Wuille",
+        "id": 96
+      },
+      "createdAt": "2026-12-19T16:58:36.853Z",
+      "positive": 1
+    },
+    {
+      "id": 10978,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 106,
+      "author": {
+        "handle": "moonsettler",
+        "name": "moonsettler",
+        "id": 48
+      },
+      "createdAt": "2026-12-19T16:54:00.513Z",
+      "positive": 0
+    },
+    {
+      "id": 10977,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 105,
+      "author": {
+        "handle": "mtnk2005",
+        "name": "Shan Huang",
+        "id": 2059
+      },
+      "createdAt": "2026-12-19T16:50:04.768Z",
+      "positive": 1
+    },
+    {
+      "id": 10976,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 237,
+      "author": {
+        "handle": "moonsettler",
+        "name": "moonsettler",
+        "id": 48
+      },
+      "createdAt": "2026-12-19T16:43:13.821Z",
+      "positive": 1
+    },
+    {
+      "id": 10974,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 104,
+      "author": {
+        "handle": "ThomasV",
+        "name": "ThomasV",
+        "id": 425
+      },
+      "createdAt": "2026-12-19T15:03:00.282Z",
+      "positive": 3
+    },
+    {
+      "id": 10972,
+      "topicId": 3338,
+      "categoryId": 7,
+      "slug": "design-for-a-bitcoin-cryptography-upgrade",
+      "title": "Design for a Bitcoin cryptography upgrade",
+      "number": 236,
+      "author": {
+        "handle": "ThomasV",
+        "name": "ThomasV",
+        "id": 425
+      },
+      "createdAt": "2026-12-19T14:48:52.598Z",
+      "positive": 1
+    },
+    {
+      "id": 10969,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 103,
+      "author": {
+        "handle": "Nuh",
+        "name": "Nuh",
+        "id": 758
+      },
+      "createdAt": "2026-12-19T13:22:04.942Z",
+      "positive": 0
+    },
+    {
+      "id": 10968,
+      "topicId": 3199,
+      "categoryId": 7,
+      "slug": "2009-a-5-year-exit-for-the-early-p2pk-coins-instead-of-a-freeze-and-p2pk-spend-stats-2018-2026",
+      "title": "2009. a 5 year exit for the early P2PK coins instead of a freeze, and P2PK spend stats 2018-2026",
+      "number": 9,
+      "author": {
+        "handle": "jonathanbulkeley",
+        "name": "Jonathan Bulkeley",
+        "id": 1889
+      },
+      "createdAt": "2026-12-19T13:05:39.918Z",
+      "positive": 0
+    },
+    {
+      "id": 10967,
+      "topicId": 3454,
+      "categoryId": 7,
+      "slug": "reducing-the-stateless-shrincs-signature-size-constructions-trade-offs-and-open-research",
+      "title": "Reducing the stateless SHRINCS signature size: constructions, trade-offs, and open research",
+      "number": 17,
+      "author": {
+        "handle": "Faycal",
+        "name": null,
+        "id": 2026
+      },
+      "createdAt": "2026-12-19T12:45:00.270Z",
+      "positive": 0
+    },
+    {
+      "id": 10965,
+      "topicId": 3802,
+      "categoryId": 7,
+      "slug": "is-public-key-confidentiality-desirable-important-or-even-possible",
+      "title": "Is public-key confidentiality desirable, important, or even possible?",
+      "number": 9,
+      "author": {
+        "handle": "landabaso",
+        "name": "landabaso",
+        "id": 2014
+      },
+      "createdAt": "2026-12-19T12:22:59.384Z",
+      "positive": 0
+    },
     {
       "id": 10964,
       "topicId": 3266,
@@ -51,7 +546,7 @@
         "id": 343
       },
       "createdAt": "2026-12-19T09:42:35.510Z",
-      "positive": 1
+      "positive": 3
     },
     {
       "id": 10959,
@@ -15346,6 +15841,35 @@
     {
       "id": 87,
       "tags": []
+    },
+    {
+      "id": 3835,
+      "tags": []
+    },
+    {
+      "id": 3834,
+      "tags": [
+        {
+          "id": 39,
+          "slug": "post-quantum",
+          "name": "post-quantum"
+        }
+      ]
+    },
+    {
+      "id": 3833,
+      "tags": [
+        {
+          "id": 39,
+          "slug": "post-quantum",
+          "name": "post-quantum"
+        },
+        {
+          "id": 65,
+          "slug": "signing-devices",
+          "name": "signing-devices"
+        }
+      ]
     }
   ],
   "categories": [
