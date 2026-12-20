@@ -1,13 +1,418 @@
 {
   "version": 1,
   "provenance": "live",
-  "checkedAt": "2026-12-20T12:27:48.934Z",
-  "lastGoodAt": "2026-12-20T12:27:48.934Z",
+  "checkedAt": "2026-12-20T21:42:27.079Z",
+  "lastGoodAt": "2026-12-20T21:42:27.079Z",
   "coverageSince": "2026-12-06T06:06:50.864Z",
   "categoriesAt": "2026-12-16T21:09:08.661Z",
-  "lastPostId": 11058,
+  "lastPostId": 11095,
   "error": null,
   "posts": [
+    {
+      "id": 11095,
+      "topicId": 3199,
+      "categoryId": 7,
+      "slug": "2009-a-5-year-exit-for-the-early-p2pk-coins-instead-of-a-freeze-and-p2pk-spend-stats-2018-2026",
+      "title": "2009. a 5 year exit for the early P2PK coins instead of a freeze, and P2PK spend stats 2018-2026",
+      "number": 12,
+      "author": {
+        "handle": "shridlock",
+        "name": "Shridlock",
+        "id": 1824
+      },
+      "createdAt": "2026-12-20T21:31:33.316Z",
+      "positive": 0
+    },
+    {
+      "id": 11094,
+      "topicId": 3835,
+      "categoryId": 7,
+      "slug": "hashstone-hashcover-p-521",
+      "title": "Hashstone: Hashcover + P-521",
+      "number": 26,
+      "author": {
+        "handle": "MattCorallo",
+        "name": "Matt Corallo",
+        "id": 50
+      },
+      "createdAt": "2026-12-20T21:15:09.325Z",
+      "positive": 0
+    },
+    {
+      "id": 11093,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 129,
+      "author": {
+        "handle": "shafemtol",
+        "name": null,
+        "id": 413
+      },
+      "createdAt": "2026-12-20T21:12:12.215Z",
+      "positive": 0
+    },
+    {
+      "id": 11092,
+      "topicId": 3863,
+      "categoryId": 7,
+      "slug": "bip-drafts-opcode-free-hash-locks-trifold-hash-based-signatures-running-on-a-live-fork",
+      "title": "[BIP drafts] Opcode-free hash locks + Trifold hash-based signatures — running on a live fork",
+      "number": 1,
+      "author": {
+        "handle": "Holedozer1229",
+        "name": "Travis Jones",
+        "id": 2275
+      },
+      "createdAt": "2026-12-20T20:56:36.826Z",
+      "positive": 0
+    },
+    {
+      "id": 11091,
+      "topicId": 3862,
+      "categoryId": 8,
+      "slug": "a-cryptographic-bill-of-materials-cbom-for-bitcoin-core-v32-1",
+      "title": "A cryptographic bill of materials (CBOM) for Bitcoin Core v32.1",
+      "number": 1,
+      "author": {
+        "handle": "sorinb",
+        "name": null,
+        "id": 2252
+      },
+      "createdAt": "2026-12-20T20:48:05.161Z",
+      "positive": 0
+    },
+    {
+      "id": 11090,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 128,
+      "author": {
+        "handle": "ThomasV",
+        "name": "ThomasV",
+        "id": 425
+      },
+      "createdAt": "2026-12-20T20:45:17.713Z",
+      "positive": 0
+    },
+    {
+      "id": 11089,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 127,
+      "author": {
+        "handle": "vnprc",
+        "name": "Evan",
+        "id": 503
+      },
+      "createdAt": "2026-12-20T20:36:30.864Z",
+      "positive": 0
+    },
+    {
+      "id": 11088,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 126,
+      "author": {
+        "handle": "ThomasV",
+        "name": "ThomasV",
+        "id": 425
+      },
+      "createdAt": "2026-12-20T20:35:40.540Z",
+      "positive": 0
+    },
+    {
+      "id": 11087,
+      "topicId": 3861,
+      "categoryId": 8,
+      "slug": "private-proofs-of-p2mr-spending-rules-before-the-first-deposit",
+      "title": "Private proofs of P2MR spending rules before the first deposit",
+      "number": 1,
+      "author": {
+        "handle": "vnprc",
+        "name": "Evan",
+        "id": 503
+      },
+      "createdAt": "2026-12-20T20:31:32.075Z",
+      "positive": 0
+    },
+    {
+      "id": 11086,
+      "topicId": 3720,
+      "categoryId": 7,
+      "slug": "bip-draft-psbt-fields-for-bip-445-frost-signing",
+      "title": "[BIP Draft] PSBT fields for BIP 445 FROST signing",
+      "number": 4,
+      "author": {
+        "handle": "jeanpablojp",
+        "name": "JP",
+        "id": 1356
+      },
+      "createdAt": "2026-12-20T20:02:19.133Z",
+      "positive": 0
+    },
+    {
+      "id": 11083,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 125,
+      "author": {
+        "handle": "shinobi",
+        "name": "Shinobi",
+        "id": 1153
+      },
+      "createdAt": "2026-12-20T19:20:41.687Z",
+      "positive": 0
+    },
+    {
+      "id": 11082,
+      "topicId": 3858,
+      "categoryId": 7,
+      "slug": "querying-for-balances-without-public-keys",
+      "title": "Querying For Balances Without Public Keys",
+      "number": 1,
+      "author": {
+        "handle": "shinobi",
+        "name": "Shinobi",
+        "id": 1153
+      },
+      "createdAt": "2026-12-20T18:32:33.163Z",
+      "positive": 0
+    },
+    {
+      "id": 11078,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 124,
+      "author": {
+        "handle": "conicalflask",
+        "name": null,
+        "id": 2142
+      },
+      "createdAt": "2026-12-20T17:43:09.013Z",
+      "positive": 0
+    },
+    {
+      "id": 11077,
+      "topicId": 3835,
+      "categoryId": 7,
+      "slug": "hashstone-hashcover-p-521",
+      "title": "Hashstone: Hashcover + P-521",
+      "number": 25,
+      "author": {
+        "handle": "bkeroack",
+        "name": "epoch",
+        "id": 1468
+      },
+      "createdAt": "2026-12-20T17:32:46.730Z",
+      "positive": 0
+    },
+    {
+      "id": 11076,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 123,
+      "author": {
+        "handle": "sipa",
+        "name": "Pieter Wuille",
+        "id": 96
+      },
+      "createdAt": "2026-12-20T17:27:17.038Z",
+      "positive": 2
+    },
+    {
+      "id": 11073,
+      "topicId": 3835,
+      "categoryId": 7,
+      "slug": "hashstone-hashcover-p-521",
+      "title": "Hashstone: Hashcover + P-521",
+      "number": 24,
+      "author": {
+        "handle": "ekzyis",
+        "name": null,
+        "id": 1005
+      },
+      "createdAt": "2026-12-20T17:02:49.208Z",
+      "positive": 0
+    },
+    {
+      "id": 11072,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 122,
+      "author": {
+        "handle": "ekzyis",
+        "name": null,
+        "id": 1005
+      },
+      "createdAt": "2026-12-20T16:53:47.557Z",
+      "positive": 0
+    },
+    {
+      "id": 11071,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 121,
+      "author": {
+        "handle": "sipa",
+        "name": "Pieter Wuille",
+        "id": 96
+      },
+      "createdAt": "2026-12-20T16:37:39.107Z",
+      "positive": 1
+    },
+    {
+      "id": 11070,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 120,
+      "author": {
+        "handle": "esneider",
+        "name": "Dario Sneidermanis",
+        "id": 167
+      },
+      "createdAt": "2026-12-20T16:28:27.240Z",
+      "positive": 4
+    },
+    {
+      "id": 11069,
+      "topicId": 3835,
+      "categoryId": 7,
+      "slug": "hashstone-hashcover-p-521",
+      "title": "Hashstone: Hashcover + P-521",
+      "number": 23,
+      "author": {
+        "handle": "moonsettler",
+        "name": "moonsettler",
+        "id": 48
+      },
+      "createdAt": "2026-12-20T15:21:14.226Z",
+      "positive": 0
+    },
+    {
+      "id": 11068,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 119,
+      "author": {
+        "handle": "ThomasV",
+        "name": "ThomasV",
+        "id": 425
+      },
+      "createdAt": "2026-12-20T15:15:14.918Z",
+      "positive": 2
+    },
+    {
+      "id": 11067,
+      "topicId": 3834,
+      "categoryId": 7,
+      "slug": "unmigrated-coins-getting-the-data-on-the-table",
+      "title": "Unmigrated coins: getting the data on the table",
+      "number": 6,
+      "author": {
+        "handle": "jonathanbulkeley",
+        "name": "Jonathan Bulkeley",
+        "id": 1889
+      },
+      "createdAt": "2026-12-20T14:13:32.873Z",
+      "positive": 0
+    },
+    {
+      "id": 11066,
+      "topicId": 3838,
+      "categoryId": 7,
+      "slug": "stonehedge-secp256k1-on-waystone-with-spend-time-optional-tripwire",
+      "title": "Stonehedge: secp256k1 on Waystone with spend-time-optional Tripwire",
+      "number": 8,
+      "author": {
+        "handle": "moonsettler",
+        "name": "moonsettler",
+        "id": 48
+      },
+      "createdAt": "2026-12-20T13:58:06.378Z",
+      "positive": 0
+    },
+    {
+      "id": 11064,
+      "topicId": 3838,
+      "categoryId": 7,
+      "slug": "stonehedge-secp256k1-on-waystone-with-spend-time-optional-tripwire",
+      "title": "Stonehedge: secp256k1 on Waystone with spend-time-optional Tripwire",
+      "number": 7,
+      "author": {
+        "handle": "shafemtol",
+        "name": null,
+        "id": 413
+      },
+      "createdAt": "2026-12-20T13:51:28.586Z",
+      "positive": 0
+    },
+    {
+      "id": 11061,
+      "topicId": 3758,
+      "categoryId": 7,
+      "slug": "bip-q-day-discussion-draft-can-bitcoin-s-block-history-serve-as-a-second-factor",
+      "title": "BIP Q-Day discussion draft: Can Bitcoin’s block history serve as a second factor?",
+      "number": 4,
+      "author": {
+        "handle": "Danblitz",
+        "name": null,
+        "id": 1989
+      },
+      "createdAt": "2026-12-20T12:52:32.081Z",
+      "positive": 0
+    },
+    {
+      "id": 11060,
+      "topicId": 3835,
+      "categoryId": 7,
+      "slug": "hashstone-hashcover-p-521",
+      "title": "Hashstone: Hashcover + P-521",
+      "number": 22,
+      "author": {
+        "handle": "Danblitz",
+        "name": null,
+        "id": 1989
+      },
+      "createdAt": "2026-12-20T12:47:24.263Z",
+      "positive": 0
+    },
+    {
+      "id": 11059,
+      "topicId": 3834,
+      "categoryId": 7,
+      "slug": "unmigrated-coins-getting-the-data-on-the-table",
+      "title": "Unmigrated coins: getting the data on the table",
+      "number": 5,
+      "author": {
+        "handle": "Danblitz",
+        "name": null,
+        "id": 1989
+      },
+      "createdAt": "2026-12-20T12:38:04.160Z",
+      "positive": 1
+    },
     {
       "id": 11058,
       "topicId": 3838,
@@ -126,7 +531,7 @@
         "id": 758
       },
       "createdAt": "2026-12-20T07:53:13.163Z",
-      "positive": 0
+      "positive": 2
     },
     {
       "id": 11044,
@@ -141,7 +546,7 @@
         "id": 14
       },
       "createdAt": "2026-12-20T07:13:07.789Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 11043,
@@ -321,7 +726,7 @@
         "id": 14
       },
       "createdAt": "2026-12-20T01:21:52.942Z",
-      "positive": 1
+      "positive": 2
     },
     {
       "id": 11025,
@@ -16450,6 +16855,44 @@
           "name": "post-quantum"
         }
       ]
+    },
+    {
+      "id": 3863,
+      "tags": []
+    },
+    {
+      "id": 3862,
+      "tags": [
+        {
+          "id": 39,
+          "slug": "post-quantum",
+          "name": "post-quantum"
+        }
+      ]
+    },
+    {
+      "id": 3861,
+      "tags": [
+        {
+          "id": 3,
+          "slug": "softfork",
+          "name": "softfork"
+        },
+        {
+          "id": 39,
+          "slug": "post-quantum",
+          "name": "post-quantum"
+        },
+        {
+          "id": 6,
+          "slug": "miniscript",
+          "name": "miniscript"
+        }
+      ]
+    },
+    {
+      "id": 3858,
+      "tags": []
     }
   ],
   "categories": [
