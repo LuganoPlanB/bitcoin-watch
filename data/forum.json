@@ -1,13 +1,388 @@
 {
   "version": 1,
   "provenance": "live",
-  "checkedAt": "2026-12-19T21:25:13.416Z",
-  "lastGoodAt": "2026-12-19T21:25:13.416Z",
+  "checkedAt": "2026-12-20T05:10:54.925Z",
+  "lastGoodAt": "2026-12-20T05:10:54.925Z",
   "coverageSince": "2026-12-06T06:06:50.864Z",
   "categoriesAt": "2026-12-16T21:09:08.661Z",
-  "lastPostId": 11006,
+  "lastPostId": 11035,
   "error": null,
   "posts": [
+    {
+      "id": 11035,
+      "topicId": 3838,
+      "categoryId": 7,
+      "slug": "stonehedge-secp256k1-on-waystone-with-spend-time-optional-tripwire",
+      "title": "Stonehedge: secp256k1 on Waystone with spend-time-optional Tripwire",
+      "number": 5,
+      "author": {
+        "handle": "shafemtol",
+        "name": null,
+        "id": 413
+      },
+      "createdAt": "2026-12-20T04:26:22.047Z",
+      "positive": 1
+    },
+    {
+      "id": 11034,
+      "topicId": 3838,
+      "categoryId": 7,
+      "slug": "stonehedge-secp256k1-on-waystone-with-spend-time-optional-tripwire",
+      "title": "Stonehedge: secp256k1 on Waystone with spend-time-optional Tripwire",
+      "number": 4,
+      "author": {
+        "handle": "moonsettler",
+        "name": "moonsettler",
+        "id": 48
+      },
+      "createdAt": "2026-12-20T04:17:05.476Z",
+      "positive": 0
+    },
+    {
+      "id": 11033,
+      "topicId": 3838,
+      "categoryId": 7,
+      "slug": "stonehedge-secp256k1-on-waystone-with-spend-time-optional-tripwire",
+      "title": "Stonehedge: secp256k1 on Waystone with spend-time-optional Tripwire",
+      "number": 3,
+      "author": {
+        "handle": "shafemtol",
+        "name": null,
+        "id": 413
+      },
+      "createdAt": "2026-12-20T04:09:57.868Z",
+      "positive": 1
+    },
+    {
+      "id": 11032,
+      "topicId": 3838,
+      "categoryId": 7,
+      "slug": "stonehedge-secp256k1-on-waystone-with-spend-time-optional-tripwire",
+      "title": "Stonehedge: secp256k1 on Waystone with spend-time-optional Tripwire",
+      "number": 2,
+      "author": {
+        "handle": "moonsettler",
+        "name": "moonsettler",
+        "id": 48
+      },
+      "createdAt": "2026-12-20T03:48:06.679Z",
+      "positive": 0
+    },
+    {
+      "id": 11030,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 117,
+      "author": {
+        "handle": "shafemtol",
+        "name": null,
+        "id": 413
+      },
+      "createdAt": "2026-12-20T02:10:43.811Z",
+      "positive": 1
+    },
+    {
+      "id": 11029,
+      "topicId": 3802,
+      "categoryId": 7,
+      "slug": "is-public-key-confidentiality-desirable-important-or-even-possible",
+      "title": "Is public-key confidentiality desirable, important, or even possible?",
+      "number": 17,
+      "author": {
+        "handle": "cykros",
+        "name": "Cykros",
+        "id": 1959
+      },
+      "createdAt": "2026-12-20T02:01:32.069Z",
+      "positive": 0
+    },
+    {
+      "id": 11028,
+      "topicId": 3838,
+      "categoryId": 7,
+      "slug": "stonehedge-secp256k1-on-waystone-with-spend-time-optional-tripwire",
+      "title": "Stonehedge: secp256k1 on Waystone with spend-time-optional Tripwire",
+      "number": 1,
+      "author": {
+        "handle": "shafemtol",
+        "name": null,
+        "id": 413
+      },
+      "createdAt": "2026-12-20T02:01:00.860Z",
+      "positive": 0
+    },
+    {
+      "id": 11027,
+      "topicId": 3802,
+      "categoryId": 7,
+      "slug": "is-public-key-confidentiality-desirable-important-or-even-possible",
+      "title": "Is public-key confidentiality desirable, important, or even possible?",
+      "number": 16,
+      "author": {
+        "handle": "sanket1729",
+        "name": "Sanket Kanjalkar",
+        "id": 14
+      },
+      "createdAt": "2026-12-20T01:21:52.942Z",
+      "positive": 0
+    },
+    {
+      "id": 11025,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 116,
+      "author": {
+        "handle": "Faycal",
+        "name": null,
+        "id": 2026
+      },
+      "createdAt": "2026-12-20T01:08:57.095Z",
+      "positive": 0
+    },
+    {
+      "id": 11024,
+      "topicId": 3758,
+      "categoryId": 7,
+      "slug": "bip-q-day-discussion-draft-can-bitcoin-s-block-history-serve-as-a-second-factor",
+      "title": "BIP Q-Day discussion draft: Can Bitcoin’s block history serve as a second factor?",
+      "number": 2,
+      "author": {
+        "handle": "Faycal",
+        "name": null,
+        "id": 2026
+      },
+      "createdAt": "2026-12-20T00:55:15.232Z",
+      "positive": 0
+    },
+    {
+      "id": 11023,
+      "topicId": 3835,
+      "categoryId": 7,
+      "slug": "hashstone-hashcover-p-521",
+      "title": "Hashstone: Hashcover + P-521",
+      "number": 17,
+      "author": {
+        "handle": "jonasschnelli",
+        "name": "Jonas Schnelli",
+        "id": 1957
+      },
+      "createdAt": "2026-12-20T00:54:28.888Z",
+      "positive": 1
+    },
+    {
+      "id": 11022,
+      "topicId": 3199,
+      "categoryId": 7,
+      "slug": "2009-a-5-year-exit-for-the-early-p2pk-coins-instead-of-a-freeze-and-p2pk-spend-stats-2018-2026",
+      "title": "2009. a 5 year exit for the early P2PK coins instead of a freeze, and P2PK spend stats 2018-2026",
+      "number": 10,
+      "author": {
+        "handle": "shridlock",
+        "name": "Shridlock",
+        "id": 1824
+      },
+      "createdAt": "2026-12-20T00:20:00.169Z",
+      "positive": 0
+    },
+    {
+      "id": 11020,
+      "topicId": 3835,
+      "categoryId": 7,
+      "slug": "hashstone-hashcover-p-521",
+      "title": "Hashstone: Hashcover + P-521",
+      "number": 16,
+      "author": {
+        "handle": "conicalflask",
+        "name": null,
+        "id": 2142
+      },
+      "createdAt": "2026-12-19T23:50:40.138Z",
+      "positive": 0
+    },
+    {
+      "id": 11019,
+      "topicId": 3835,
+      "categoryId": 7,
+      "slug": "hashstone-hashcover-p-521",
+      "title": "Hashstone: Hashcover + P-521",
+      "number": 15,
+      "author": {
+        "handle": "MattCorallo",
+        "name": "Matt Corallo",
+        "id": 50
+      },
+      "createdAt": "2026-12-19T23:27:32.413Z",
+      "positive": 0
+    },
+    {
+      "id": 11018,
+      "topicId": 3835,
+      "categoryId": 7,
+      "slug": "hashstone-hashcover-p-521",
+      "title": "Hashstone: Hashcover + P-521",
+      "number": 14,
+      "author": {
+        "handle": "conicalflask",
+        "name": null,
+        "id": 2142
+      },
+      "createdAt": "2026-12-19T23:22:53.673Z",
+      "positive": 0
+    },
+    {
+      "id": 11017,
+      "topicId": 3835,
+      "categoryId": 7,
+      "slug": "hashstone-hashcover-p-521",
+      "title": "Hashstone: Hashcover + P-521",
+      "number": 13,
+      "author": {
+        "handle": "MattCorallo",
+        "name": "Matt Corallo",
+        "id": 50
+      },
+      "createdAt": "2026-12-19T23:17:52.089Z",
+      "positive": 1
+    },
+    {
+      "id": 11016,
+      "topicId": 3835,
+      "categoryId": 7,
+      "slug": "hashstone-hashcover-p-521",
+      "title": "Hashstone: Hashcover + P-521",
+      "number": 12,
+      "author": {
+        "handle": "AdamISZ",
+        "name": "Adam Gibson",
+        "id": 343
+      },
+      "createdAt": "2026-12-19T23:12:30.654Z",
+      "positive": 1
+    },
+    {
+      "id": 11015,
+      "topicId": 3835,
+      "categoryId": 7,
+      "slug": "hashstone-hashcover-p-521",
+      "title": "Hashstone: Hashcover + P-521",
+      "number": 11,
+      "author": {
+        "handle": "conicalflask",
+        "name": null,
+        "id": 2142
+      },
+      "createdAt": "2026-12-19T23:11:24.301Z",
+      "positive": 0
+    },
+    {
+      "id": 11014,
+      "topicId": 3835,
+      "categoryId": 7,
+      "slug": "hashstone-hashcover-p-521",
+      "title": "Hashstone: Hashcover + P-521",
+      "number": 10,
+      "author": {
+        "handle": "MattCorallo",
+        "name": "Matt Corallo",
+        "id": 50
+      },
+      "createdAt": "2026-12-19T22:45:57.366Z",
+      "positive": 1
+    },
+    {
+      "id": 11013,
+      "topicId": 3835,
+      "categoryId": 7,
+      "slug": "hashstone-hashcover-p-521",
+      "title": "Hashstone: Hashcover + P-521",
+      "number": 9,
+      "author": {
+        "handle": "conicalflask",
+        "name": null,
+        "id": 2142
+      },
+      "createdAt": "2026-12-19T22:32:59.442Z",
+      "positive": 0
+    },
+    {
+      "id": 11012,
+      "topicId": 3835,
+      "categoryId": 7,
+      "slug": "hashstone-hashcover-p-521",
+      "title": "Hashstone: Hashcover + P-521",
+      "number": 8,
+      "author": {
+        "handle": "AdamISZ",
+        "name": "Adam Gibson",
+        "id": 343
+      },
+      "createdAt": "2026-12-19T22:28:15.823Z",
+      "positive": 1
+    },
+    {
+      "id": 11011,
+      "topicId": 3835,
+      "categoryId": 7,
+      "slug": "hashstone-hashcover-p-521",
+      "title": "Hashstone: Hashcover + P-521",
+      "number": 7,
+      "author": {
+        "handle": "MattCorallo",
+        "name": "Matt Corallo",
+        "id": 50
+      },
+      "createdAt": "2026-12-19T22:23:20.877Z",
+      "positive": 0
+    },
+    {
+      "id": 11010,
+      "topicId": 3835,
+      "categoryId": 7,
+      "slug": "hashstone-hashcover-p-521",
+      "title": "Hashstone: Hashcover + P-521",
+      "number": 6,
+      "author": {
+        "handle": "darioAnongba",
+        "name": "Dario Nakamoto",
+        "id": 1960
+      },
+      "createdAt": "2026-12-19T22:16:54.766Z",
+      "positive": 0
+    },
+    {
+      "id": 11008,
+      "topicId": 3802,
+      "categoryId": 7,
+      "slug": "is-public-key-confidentiality-desirable-important-or-even-possible",
+      "title": "Is public-key confidentiality desirable, important, or even possible?",
+      "number": 15,
+      "author": {
+        "handle": "conicalflask",
+        "name": null,
+        "id": 2142
+      },
+      "createdAt": "2026-12-19T21:37:25.072Z",
+      "positive": 2
+    },
+    {
+      "id": 11007,
+      "topicId": 3588,
+      "categoryId": 7,
+      "slug": "why-bitcoin-needs-to-move-off-secp256k1-quickly",
+      "title": "Why Bitcoin needs to move off secp256k1 quickly",
+      "number": 85,
+      "author": {
+        "handle": "sjors",
+        "name": "Sjors Provoost",
+        "id": 71
+      },
+      "createdAt": "2026-12-19T21:25:44.048Z",
+      "positive": 0
+    },
     {
       "id": 11006,
       "topicId": 3835,
@@ -21,7 +396,7 @@
         "id": 50
       },
       "createdAt": "2026-12-19T21:22:46.501Z",
-      "positive": 0
+      "positive": 2
     },
     {
       "id": 11005,
@@ -81,7 +456,7 @@
         "id": 1153
       },
       "createdAt": "2026-12-19T20:33:52.919Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 11001,
@@ -126,7 +501,7 @@
         "id": 9
       },
       "createdAt": "2026-12-19T20:11:04.532Z",
-      "positive": 1
+      "positive": 3
     },
     {
       "id": 10998,
@@ -156,7 +531,7 @@
         "id": 96
       },
       "createdAt": "2026-12-19T19:50:17.640Z",
-      "positive": 2
+      "positive": 3
     },
     {
       "id": 10996,
@@ -186,7 +561,7 @@
         "id": 1540
       },
       "createdAt": "2026-12-19T19:28:54.677Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 10992,
@@ -201,7 +576,7 @@
         "id": 1005
       },
       "createdAt": "2026-12-19T19:04:30.681Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 10991,
@@ -216,7 +591,7 @@
         "id": 1153
       },
       "createdAt": "2026-12-19T19:03:09.313Z",
-      "positive": 1
+      "positive": 2
     },
     {
       "id": 10990,
@@ -231,7 +606,7 @@
         "id": 1532
       },
       "createdAt": "2026-12-19T18:52:36.471Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 10989,
@@ -246,7 +621,7 @@
         "id": 96
       },
       "createdAt": "2026-12-19T18:16:54.777Z",
-      "positive": 2
+      "positive": 3
     },
     {
       "id": 10988,
@@ -15868,6 +16243,16 @@
           "id": 65,
           "slug": "signing-devices",
           "name": "signing-devices"
+        }
+      ]
+    },
+    {
+      "id": 3838,
+      "tags": [
+        {
+          "id": 39,
+          "slug": "post-quantum",
+          "name": "post-quantum"
         }
       ]
     }
