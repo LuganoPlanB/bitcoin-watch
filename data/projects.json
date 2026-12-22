@@ -2,8 +2,8 @@
   "version": 1,
   "projectUrl": "https://github.com/orgs/bitcoin/projects/8",
   "provenance": "live",
-  "checkedAt": "2026-12-21T15:36:27.126Z",
-  "lastGoodAt": "2026-12-21T15:36:27.126Z",
+  "checkedAt": "2026-12-22T00:43:10.727Z",
+  "lastGoodAt": "2026-12-22T00:43:10.727Z",
   "board": {
     "public": true,
     "number": 8,
@@ -229,7 +229,7 @@
       "labels": [
         "GUI"
       ],
-      "updatedAt": "2024-01-25T21:57:43.000Z",
+      "updatedAt": "2026-12-21T18:33:41.000Z",
       "author": {
         "handle": "ryanofsky",
         "name": "Ryan Ofsky",
@@ -317,7 +317,7 @@
         "Refactoring",
         "Wallet"
       ],
-      "updatedAt": "2024-01-25T21:57:43.000Z",
+      "updatedAt": "2026-12-21T18:43:54.000Z",
       "author": {
         "handle": "ryanofsky",
         "name": "Ryan Ofsky",
@@ -870,6 +870,35 @@
       "upstreamUpdatedAt": "2026-12-17T23:05:10.000Z",
       "changes": [
         "Labels",
+        "Upstream item timestamp"
+      ]
+    },
+    {
+      "id": "27701339:da69aacbb6c514357663ea4d5dc936468b56f38cc45e601fc0b46cbdf22088aa",
+      "kind": "change-observed",
+      "title": "Refactor: separate gui from wallet and node",
+      "url": "https://github.com/bitcoin/bitcoin/pull/10244",
+      "labels": [
+        "GUI"
+      ],
+      "observedAt": "2026-12-22T00:43:10.727Z",
+      "upstreamUpdatedAt": "2026-12-21T18:33:41.000Z",
+      "changes": [
+        "Upstream item timestamp"
+      ]
+    },
+    {
+      "id": "27701344:19e772d8ecb6189adc1b9f8e02d52c6c3cbc871efcb1392da2a7f575ad2866cf",
+      "kind": "change-observed",
+      "title": "Refactor: Start to separate wallet from node",
+      "url": "https://github.com/bitcoin/bitcoin/pull/14437",
+      "labels": [
+        "Refactoring",
+        "Wallet"
+      ],
+      "observedAt": "2026-12-22T00:43:10.727Z",
+      "upstreamUpdatedAt": "2026-12-21T18:43:54.000Z",
+      "changes": [
         "Upstream item timestamp"
       ]
     }
