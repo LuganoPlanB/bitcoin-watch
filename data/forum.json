@@ -1,13 +1,358 @@
 {
   "version": 1,
   "provenance": "live",
-  "checkedAt": "2026-12-23T06:08:35.929Z",
-  "lastGoodAt": "2026-12-23T06:08:35.929Z",
+  "checkedAt": "2026-12-23T13:56:17.229Z",
+  "lastGoodAt": "2026-12-23T13:56:17.229Z",
   "coverageSince": "2026-12-06T06:06:50.864Z",
   "categoriesAt": "2026-12-16T21:09:08.661Z",
-  "lastPostId": 11595,
+  "lastPostId": 11625,
   "error": null,
   "posts": [
+    {
+      "id": 11625,
+      "topicId": 3758,
+      "categoryId": 7,
+      "slug": "bip-q-day-discussion-draft-can-bitcoin-s-block-history-serve-as-a-second-factor",
+      "title": "BIP Q-Day discussion draft: Can Bitcoin’s block history serve as a second factor?",
+      "number": 8,
+      "author": {
+        "handle": "cykros",
+        "name": "Cykros",
+        "id": 1959
+      },
+      "createdAt": "2026-12-23T13:54:48.033Z",
+      "positive": 0
+    },
+    {
+      "id": 11624,
+      "topicId": 2985,
+      "categoryId": 7,
+      "slug": "we-made-the-bitcoin-dev-mailing-list-readable-15-years-24-699-messages",
+      "title": "We made the bitcoin-dev mailing list readable: 15 years, 24,699 messages",
+      "number": 11,
+      "author": {
+        "handle": "LearnBitcoin.com",
+        "name": null,
+        "id": 1532
+      },
+      "createdAt": "2026-12-23T13:51:42.084Z",
+      "positive": 0
+    },
+    {
+      "id": 11623,
+      "topicId": 3867,
+      "categoryId": 8,
+      "slug": "bitcoin-quantum-upgrade",
+      "title": "Bitcoin quantum upgrade",
+      "number": 9,
+      "author": {
+        "handle": "cykros",
+        "name": "Cykros",
+        "id": 1959
+      },
+      "createdAt": "2026-12-23T13:48:19.949Z",
+      "positive": 0
+    },
+    {
+      "id": 11622,
+      "topicId": 3942,
+      "categoryId": 7,
+      "slug": "washstone-secp160k1-192k1-canary-wallets-for-pre-quantum-alignment",
+      "title": "Washstone: secp160k1/192k1 canary wallets for pre-quantum alignment",
+      "number": 3,
+      "author": {
+        "handle": "AdamISZ",
+        "name": "Adam Gibson",
+        "id": 343
+      },
+      "createdAt": "2026-12-23T13:47:03.274Z",
+      "positive": 0
+    },
+    {
+      "id": 11621,
+      "topicId": 3974,
+      "categoryId": 7,
+      "slug": "how-much-memory-should-bitcoin-validation-require",
+      "title": "How much memory should Bitcoin validation require?",
+      "number": 2,
+      "author": {
+        "handle": "Julian",
+        "name": null,
+        "id": 962
+      },
+      "createdAt": "2026-12-23T13:42:52.169Z",
+      "positive": 0
+    },
+    {
+      "id": 11620,
+      "topicId": 3942,
+      "categoryId": 7,
+      "slug": "washstone-secp160k1-192k1-canary-wallets-for-pre-quantum-alignment",
+      "title": "Washstone: secp160k1/192k1 canary wallets for pre-quantum alignment",
+      "number": 2,
+      "author": {
+        "handle": "cykros",
+        "name": "Cykros",
+        "id": 1959
+      },
+      "createdAt": "2026-12-23T13:41:24.369Z",
+      "positive": 0
+    },
+    {
+      "id": 11619,
+      "topicId": 3980,
+      "categoryId": 7,
+      "slug": "waystone-in-the-fog-of-war",
+      "title": "Waystone in the Fog of War",
+      "number": 10,
+      "author": {
+        "handle": "AdamISZ",
+        "name": "Adam Gibson",
+        "id": 343
+      },
+      "createdAt": "2026-12-23T13:30:09.314Z",
+      "positive": 0
+    },
+    {
+      "id": 11618,
+      "topicId": 3980,
+      "categoryId": 7,
+      "slug": "waystone-in-the-fog-of-war",
+      "title": "Waystone in the Fog of War",
+      "number": 9,
+      "author": {
+        "handle": "Phlebas",
+        "name": null,
+        "id": 1842
+      },
+      "createdAt": "2026-12-23T13:29:58.529Z",
+      "positive": 0
+    },
+    {
+      "id": 11617,
+      "topicId": 3980,
+      "categoryId": 7,
+      "slug": "waystone-in-the-fog-of-war",
+      "title": "Waystone in the Fog of War",
+      "number": 8,
+      "author": {
+        "handle": "AdamISZ",
+        "name": "Adam Gibson",
+        "id": 343
+      },
+      "createdAt": "2026-12-23T13:22:47.696Z",
+      "positive": 1
+    },
+    {
+      "id": 11616,
+      "topicId": 3980,
+      "categoryId": 7,
+      "slug": "waystone-in-the-fog-of-war",
+      "title": "Waystone in the Fog of War",
+      "number": 7,
+      "author": {
+        "handle": "moonsettler",
+        "name": "moonsettler",
+        "id": 48
+      },
+      "createdAt": "2026-12-23T13:21:10.537Z",
+      "positive": 0
+    },
+    {
+      "id": 11615,
+      "topicId": 3809,
+      "categoryId": 8,
+      "slug": "shrincs-signing-performance-on-hardware-wallets",
+      "title": "SHRINCS Signing Performance on Hardware Wallets",
+      "number": 2,
+      "author": {
+        "handle": "liamjackson",
+        "name": null,
+        "id": 1782
+      },
+      "createdAt": "2026-12-23T13:19:21.628Z",
+      "positive": 0
+    },
+    {
+      "id": 11614,
+      "topicId": 3980,
+      "categoryId": 7,
+      "slug": "waystone-in-the-fog-of-war",
+      "title": "Waystone in the Fog of War",
+      "number": 6,
+      "author": {
+        "handle": "Phlebas",
+        "name": null,
+        "id": 1842
+      },
+      "createdAt": "2026-12-23T13:03:04.309Z",
+      "positive": 0
+    },
+    {
+      "id": 11613,
+      "topicId": 3835,
+      "categoryId": 7,
+      "slug": "hashstone-hashcover-p-521",
+      "title": "Hashstone: Hashcover + P-521",
+      "number": 243,
+      "author": {
+        "handle": "bruno",
+        "name": "Bruno Garcia",
+        "id": 72
+      },
+      "createdAt": "2026-12-23T12:19:56.186Z",
+      "positive": 1
+    },
+    {
+      "id": 11612,
+      "topicId": 3834,
+      "categoryId": 7,
+      "slug": "unmigrated-coins-getting-the-data-on-the-table",
+      "title": "Unmigrated coins: getting the data on the table",
+      "number": 31,
+      "author": {
+        "handle": "jonathanbulkeley",
+        "name": "Jonathan Bulkeley",
+        "id": 1889
+      },
+      "createdAt": "2026-12-23T11:43:07.901Z",
+      "positive": 1
+    },
+    {
+      "id": 11611,
+      "topicId": 3834,
+      "categoryId": 7,
+      "slug": "unmigrated-coins-getting-the-data-on-the-table",
+      "title": "Unmigrated coins: getting the data on the table",
+      "number": 30,
+      "author": {
+        "handle": "duncan0k",
+        "name": "Duncan0k",
+        "id": 1406
+      },
+      "createdAt": "2026-12-23T11:29:40.276Z",
+      "positive": 0
+    },
+    {
+      "id": 11608,
+      "topicId": 3980,
+      "categoryId": 7,
+      "slug": "waystone-in-the-fog-of-war",
+      "title": "Waystone in the Fog of War",
+      "number": 5,
+      "author": {
+        "handle": "AdamISZ",
+        "name": "Adam Gibson",
+        "id": 343
+      },
+      "createdAt": "2026-12-23T10:51:43.041Z",
+      "positive": 5
+    },
+    {
+      "id": 11605,
+      "topicId": 3834,
+      "categoryId": 7,
+      "slug": "unmigrated-coins-getting-the-data-on-the-table",
+      "title": "Unmigrated coins: getting the data on the table",
+      "number": 29,
+      "author": {
+        "handle": "jonathanbulkeley",
+        "name": "Jonathan Bulkeley",
+        "id": 1889
+      },
+      "createdAt": "2026-12-23T10:00:56.912Z",
+      "positive": 1
+    },
+    {
+      "id": 11602,
+      "topicId": 3980,
+      "categoryId": 7,
+      "slug": "waystone-in-the-fog-of-war",
+      "title": "Waystone in the Fog of War",
+      "number": 4,
+      "author": {
+        "handle": "zkchesterton",
+        "name": null,
+        "id": 1979
+      },
+      "createdAt": "2026-12-23T09:34:38.813Z",
+      "positive": 0
+    },
+    {
+      "id": 11601,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 163,
+      "author": {
+        "handle": "AntoineP",
+        "name": "Antoine Poinsot",
+        "id": 12
+      },
+      "createdAt": "2026-12-23T09:27:25.779Z",
+      "positive": 1
+    },
+    {
+      "id": 11600,
+      "topicId": 3980,
+      "categoryId": 7,
+      "slug": "waystone-in-the-fog-of-war",
+      "title": "Waystone in the Fog of War",
+      "number": 3,
+      "author": {
+        "handle": "zkchesterton",
+        "name": null,
+        "id": 1979
+      },
+      "createdAt": "2026-12-23T09:22:39.978Z",
+      "positive": 4
+    },
+    {
+      "id": 11599,
+      "topicId": 3980,
+      "categoryId": 7,
+      "slug": "waystone-in-the-fog-of-war",
+      "title": "Waystone in the Fog of War",
+      "number": 2,
+      "author": {
+        "handle": "real-or-random",
+        "name": "Tim Ruffing",
+        "id": 340
+      },
+      "createdAt": "2026-12-23T09:02:48.059Z",
+      "positive": 5
+    },
+    {
+      "id": 11598,
+      "topicId": 3835,
+      "categoryId": 7,
+      "slug": "hashstone-hashcover-p-521",
+      "title": "Hashstone: Hashcover + P-521",
+      "number": 242,
+      "author": {
+        "handle": "0300dbdd1b",
+        "name": "LesLie",
+        "id": 1151
+      },
+      "createdAt": "2026-12-23T08:46:55.250Z",
+      "positive": 0
+    },
+    {
+      "id": 11597,
+      "topicId": 3972,
+      "categoryId": 7,
+      "slug": "anthropics-note-on-the-december-7-design-a-readers-map-with-measured-block-space-data",
+      "title": "Anthropic's note on the December 7 design: a reader's map, with measured block-space data",
+      "number": 2,
+      "author": {
+        "handle": "joostjager",
+        "name": "Joost",
+        "id": 662
+      },
+      "createdAt": "2026-12-23T07:48:09.596Z",
+      "positive": 0
+    },
     {
       "id": 11595,
       "topicId": 3980,
@@ -21,7 +366,7 @@
         "id": 675
       },
       "createdAt": "2026-12-23T05:10:45.960Z",
-      "positive": 0
+      "positive": 9
     },
     {
       "id": 11594,
@@ -51,7 +396,7 @@
         "id": 2026
       },
       "createdAt": "2026-12-23T02:58:45.345Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 11590,
@@ -66,7 +411,7 @@
         "id": 48
       },
       "createdAt": "2026-12-23T02:44:29.690Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 11588,
@@ -81,7 +426,7 @@
         "id": 3
       },
       "createdAt": "2026-12-23T02:20:34.960Z",
-      "positive": 0
+      "positive": 2
     },
     {
       "id": 11587,
@@ -96,7 +441,7 @@
         "id": 224
       },
       "createdAt": "2026-12-23T02:04:02.940Z",
-      "positive": 2
+      "positive": 3
     },
     {
       "id": 11585,
@@ -126,7 +471,7 @@
         "id": 1824
       },
       "createdAt": "2026-12-23T00:16:31.793Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 11583,
@@ -186,7 +531,7 @@
         "id": 9
       },
       "createdAt": "2026-12-22T23:14:24.634Z",
-      "positive": 12
+      "positive": 14
     },
     {
       "id": 11575,
@@ -201,7 +546,7 @@
         "id": 1920
       },
       "createdAt": "2026-12-22T22:22:53.143Z",
-      "positive": 2
+      "positive": 3
     },
     {
       "id": 11573,
@@ -216,7 +561,7 @@
         "id": 1962
       },
       "createdAt": "2026-12-22T21:42:54.631Z",
-      "positive": 1
+      "positive": 2
     },
     {
       "id": 11572,
