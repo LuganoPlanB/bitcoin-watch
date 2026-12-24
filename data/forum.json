@@ -1,13 +1,178 @@
 {
   "version": 1,
   "provenance": "live",
-  "checkedAt": "2026-12-23T23:05:11.628Z",
-  "lastGoodAt": "2026-12-23T23:05:11.628Z",
+  "checkedAt": "2026-12-24T06:15:13.790Z",
+  "lastGoodAt": "2026-12-24T06:15:13.790Z",
   "coverageSince": "2026-12-06T06:06:50.864Z",
   "categoriesAt": "2026-12-23T23:05:11.628Z",
-  "lastPostId": 11673,
+  "lastPostId": 11710,
   "error": null,
   "posts": [
+    {
+      "id": 11710,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 169,
+      "author": {
+        "handle": "gmaxwell",
+        "name": null,
+        "id": 699
+      },
+      "createdAt": "2026-12-24T06:04:53.635Z",
+      "positive": 0
+    },
+    {
+      "id": 11709,
+      "topicId": 3921,
+      "categoryId": 7,
+      "slug": "hybrid-post-quantum-bolt-8",
+      "title": "Hybrid Post-Quantum BOLT 8",
+      "number": 3,
+      "author": {
+        "handle": "kaloudis",
+        "name": "Evan Kaloudis",
+        "id": 2300
+      },
+      "createdAt": "2026-12-24T04:31:29.214Z",
+      "positive": 0
+    },
+    {
+      "id": 11708,
+      "topicId": 3980,
+      "categoryId": 7,
+      "slug": "waystone-in-the-fog-of-war",
+      "title": "Waystone in the Fog of War",
+      "number": 33,
+      "author": {
+        "handle": "xstoicunicornx",
+        "name": null,
+        "id": 1156
+      },
+      "createdAt": "2026-12-24T04:10:58.244Z",
+      "positive": 2
+    },
+    {
+      "id": 11706,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 168,
+      "author": {
+        "handle": "ajtowns",
+        "name": "Anthony Towns",
+        "id": 3
+      },
+      "createdAt": "2026-12-24T03:22:40.178Z",
+      "positive": 3
+    },
+    {
+      "id": 11705,
+      "topicId": 3972,
+      "categoryId": 7,
+      "slug": "anthropics-note-on-the-december-7-design-a-readers-map-with-measured-block-space-data",
+      "title": "Anthropic's note on the December 7 design: a reader's map, with measured block-space data",
+      "number": 5,
+      "author": {
+        "handle": "Faycal",
+        "name": null,
+        "id": 2026
+      },
+      "createdAt": "2026-12-24T02:52:56.794Z",
+      "positive": 0
+    },
+    {
+      "id": 11703,
+      "topicId": 3997,
+      "categoryId": 7,
+      "slug": "satp521d1-a-transparently-generated-replacement-for-p-521-in-hashstone-and-waystone",
+      "title": "Satp521d1: a transparently generated replacement for P-521 in Hashstone and Waystone",
+      "number": 5,
+      "author": {
+        "handle": "HypnoKitty",
+        "name": null,
+        "id": 2328
+      },
+      "createdAt": "2026-12-24T02:41:26.346Z",
+      "positive": 0
+    },
+    {
+      "id": 11702,
+      "topicId": 3997,
+      "categoryId": 7,
+      "slug": "satp521d1-a-transparently-generated-replacement-for-p-521-in-hashstone-and-waystone",
+      "title": "Satp521d1: a transparently generated replacement for P-521 in Hashstone and Waystone",
+      "number": 4,
+      "author": {
+        "handle": "rysk",
+        "name": "user1",
+        "id": 1382
+      },
+      "createdAt": "2026-12-24T02:34:35.044Z",
+      "positive": 0
+    },
+    {
+      "id": 11698,
+      "topicId": 3997,
+      "categoryId": 7,
+      "slug": "satp521d1-a-transparently-generated-replacement-for-p-521-in-hashstone-and-waystone",
+      "title": "Satp521d1: a transparently generated replacement for P-521 in Hashstone and Waystone",
+      "number": 2,
+      "author": {
+        "handle": "HypnoKitty",
+        "name": null,
+        "id": 2328
+      },
+      "createdAt": "2026-12-24T01:54:30.098Z",
+      "positive": 0
+    },
+    {
+      "id": 11697,
+      "topicId": 3980,
+      "categoryId": 7,
+      "slug": "waystone-in-the-fog-of-war",
+      "title": "Waystone in the Fog of War",
+      "number": 32,
+      "author": {
+        "handle": "hugomofn",
+        "name": null,
+        "id": 2302
+      },
+      "createdAt": "2026-12-24T01:38:12.279Z",
+      "positive": 2
+    },
+    {
+      "id": 11677,
+      "topicId": 3980,
+      "categoryId": 7,
+      "slug": "waystone-in-the-fog-of-war",
+      "title": "Waystone in the Fog of War",
+      "number": 31,
+      "author": {
+        "handle": "Rob1Ham",
+        "name": "Rob Hamilton",
+        "id": 218
+      },
+      "createdAt": "2026-12-24T00:38:41.965Z",
+      "positive": 7
+    },
+    {
+      "id": 11676,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 167,
+      "author": {
+        "handle": "benthecarman",
+        "name": "benthecarman",
+        "id": 178
+      },
+      "createdAt": "2026-12-24T00:08:01.699Z",
+      "positive": 1
+    },
     {
       "id": 11673,
       "topicId": 3980,
@@ -66,7 +231,7 @@
         "id": 1979
       },
       "createdAt": "2026-12-23T22:17:46.285Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 11669,
@@ -96,7 +261,7 @@
         "id": 1989
       },
       "createdAt": "2026-12-23T22:02:37.398Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 11667,
@@ -111,7 +276,7 @@
         "id": 1979
       },
       "createdAt": "2026-12-23T22:02:31.673Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 11665,
@@ -216,7 +381,7 @@
         "id": 1979
       },
       "createdAt": "2026-12-23T19:33:51.454Z",
-      "positive": 1
+      "positive": 2
     },
     {
       "id": 11657,
@@ -231,7 +396,7 @@
         "id": 2142
       },
       "createdAt": "2026-12-23T19:24:11.404Z",
-      "positive": 2
+      "positive": 3
     },
     {
       "id": 11656,
@@ -321,7 +486,7 @@
         "id": 48
       },
       "createdAt": "2026-12-23T19:02:16.749Z",
-      "positive": 3
+      "positive": 4
     },
     {
       "id": 11650,
@@ -486,7 +651,7 @@
         "id": 1153
       },
       "createdAt": "2026-12-23T16:24:17.172Z",
-      "positive": 3
+      "positive": 4
     },
     {
       "id": 11638,
