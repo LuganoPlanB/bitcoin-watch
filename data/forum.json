@@ -1,13 +1,1168 @@
 {
   "version": 1,
   "provenance": "live",
-  "checkedAt": "2026-12-24T14:05:23.694Z",
-  "lastGoodAt": "2026-12-24T14:05:23.694Z",
+  "checkedAt": "2026-12-24T23:00:25.771Z",
+  "lastGoodAt": "2026-12-24T23:00:25.771Z",
   "coverageSince": "2026-12-06T06:06:50.864Z",
   "categoriesAt": "2026-12-23T23:05:11.628Z",
-  "lastPostId": 11730,
+  "lastPostId": 11818,
   "error": null,
   "posts": [
+    {
+      "id": 11818,
+      "topicId": 3980,
+      "categoryId": 7,
+      "slug": "waystone-in-the-fog-of-war",
+      "title": "Waystone in the Fog of War",
+      "number": 50,
+      "author": {
+        "handle": "Danblitz",
+        "name": null,
+        "id": 1989
+      },
+      "createdAt": "2026-12-24T23:00:16.402Z",
+      "positive": 0
+    },
+    {
+      "id": 11817,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 225,
+      "author": {
+        "handle": "Danblitz",
+        "name": null,
+        "id": 1989
+      },
+      "createdAt": "2026-12-24T22:52:56.882Z",
+      "positive": 0
+    },
+    {
+      "id": 11816,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 224,
+      "author": {
+        "handle": "xstoicunicornx",
+        "name": null,
+        "id": 1156
+      },
+      "createdAt": "2026-12-24T22:50:03.098Z",
+      "positive": 1
+    },
+    {
+      "id": 11815,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 223,
+      "author": {
+        "handle": "Danblitz",
+        "name": null,
+        "id": 1989
+      },
+      "createdAt": "2026-12-24T22:48:45.391Z",
+      "positive": 0
+    },
+    {
+      "id": 11814,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 222,
+      "author": {
+        "handle": "xstoicunicornx",
+        "name": null,
+        "id": 1156
+      },
+      "createdAt": "2026-12-24T22:42:23.011Z",
+      "positive": 0
+    },
+    {
+      "id": 11813,
+      "topicId": 3980,
+      "categoryId": 7,
+      "slug": "waystone-in-the-fog-of-war",
+      "title": "Waystone in the Fog of War",
+      "number": 49,
+      "author": {
+        "handle": "shinobi",
+        "name": "Shinobi",
+        "id": 1153
+      },
+      "createdAt": "2026-12-24T22:35:01.818Z",
+      "positive": 0
+    },
+    {
+      "id": 11812,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 221,
+      "author": {
+        "handle": "xstoicunicornx",
+        "name": null,
+        "id": 1156
+      },
+      "createdAt": "2026-12-24T22:34:43.816Z",
+      "positive": 1
+    },
+    {
+      "id": 11811,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 220,
+      "author": {
+        "handle": "Franky",
+        "name": null,
+        "id": 2286
+      },
+      "createdAt": "2026-12-24T22:34:37.171Z",
+      "positive": 0
+    },
+    {
+      "id": 11810,
+      "topicId": 3980,
+      "categoryId": 7,
+      "slug": "waystone-in-the-fog-of-war",
+      "title": "Waystone in the Fog of War",
+      "number": 48,
+      "author": {
+        "handle": "shinobi",
+        "name": "Shinobi",
+        "id": 1153
+      },
+      "createdAt": "2026-12-24T22:28:57.126Z",
+      "positive": 0
+    },
+    {
+      "id": 11809,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 219,
+      "author": {
+        "handle": "Danblitz",
+        "name": null,
+        "id": 1989
+      },
+      "createdAt": "2026-12-24T21:57:23.542Z",
+      "positive": 0
+    },
+    {
+      "id": 11808,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 218,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-24T21:53:43.497Z",
+      "positive": 1
+    },
+    {
+      "id": 11807,
+      "topicId": 3975,
+      "categoryId": 6,
+      "slug": "what-does-an-ecc-break-involve-in-engineering-terms",
+      "title": "What does an ECC break involve in engineering terms?",
+      "number": 4,
+      "author": {
+        "handle": "Danblitz",
+        "name": null,
+        "id": 1989
+      },
+      "createdAt": "2026-12-24T21:53:40.386Z",
+      "positive": 0
+    },
+    {
+      "id": 11806,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 217,
+      "author": {
+        "handle": "Danblitz",
+        "name": null,
+        "id": 1989
+      },
+      "createdAt": "2026-12-24T21:41:50.125Z",
+      "positive": 0
+    },
+    {
+      "id": 11804,
+      "topicId": 3975,
+      "categoryId": 6,
+      "slug": "what-does-an-ecc-break-involve-in-engineering-terms",
+      "title": "What does an ECC break involve in engineering terms?",
+      "number": 3,
+      "author": {
+        "handle": "noego",
+        "name": null,
+        "id": 2206
+      },
+      "createdAt": "2026-12-24T21:38:24.782Z",
+      "positive": 0
+    },
+    {
+      "id": 11803,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 216,
+      "author": {
+        "handle": "gmaxwell",
+        "name": null,
+        "id": 699
+      },
+      "createdAt": "2026-12-24T21:26:06.469Z",
+      "positive": 2
+    },
+    {
+      "id": 11802,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 215,
+      "author": {
+        "handle": "oryhp",
+        "name": null,
+        "id": 2110
+      },
+      "createdAt": "2026-12-24T20:43:06.889Z",
+      "positive": 1
+    },
+    {
+      "id": 11801,
+      "topicId": 3835,
+      "categoryId": 7,
+      "slug": "hashstone-hashcover-p-521",
+      "title": "Hashstone: Hashcover + P-521",
+      "number": 249,
+      "author": {
+        "handle": "gmaxwell",
+        "name": null,
+        "id": 699
+      },
+      "createdAt": "2026-12-24T20:31:38.965Z",
+      "positive": 1
+    },
+    {
+      "id": 11800,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 214,
+      "author": {
+        "handle": "Danblitz",
+        "name": null,
+        "id": 1989
+      },
+      "createdAt": "2026-12-24T20:29:50.827Z",
+      "positive": 1
+    },
+    {
+      "id": 11799,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 213,
+      "author": {
+        "handle": "xstoicunicornx",
+        "name": null,
+        "id": 1156
+      },
+      "createdAt": "2026-12-24T20:17:00.049Z",
+      "positive": 1
+    },
+    {
+      "id": 11798,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 212,
+      "author": {
+        "handle": "Danblitz",
+        "name": null,
+        "id": 1989
+      },
+      "createdAt": "2026-12-24T20:01:22.233Z",
+      "positive": 0
+    },
+    {
+      "id": 11797,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 211,
+      "author": {
+        "handle": "xstoicunicornx",
+        "name": null,
+        "id": 1156
+      },
+      "createdAt": "2026-12-24T19:48:51.589Z",
+      "positive": 1
+    },
+    {
+      "id": 11795,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 210,
+      "author": {
+        "handle": "xstoicunicornx",
+        "name": null,
+        "id": 1156
+      },
+      "createdAt": "2026-12-24T19:27:54.205Z",
+      "positive": 1
+    },
+    {
+      "id": 11794,
+      "topicId": 3835,
+      "categoryId": 7,
+      "slug": "hashstone-hashcover-p-521",
+      "title": "Hashstone: Hashcover + P-521",
+      "number": 248,
+      "author": {
+        "handle": "Danblitz",
+        "name": null,
+        "id": 1989
+      },
+      "createdAt": "2026-12-24T18:13:35.708Z",
+      "positive": 0
+    },
+    {
+      "id": 11793,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 209,
+      "author": {
+        "handle": "shinobi",
+        "name": "Shinobi",
+        "id": 1153
+      },
+      "createdAt": "2026-12-24T18:07:58.828Z",
+      "positive": 3
+    },
+    {
+      "id": 11792,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 208,
+      "author": {
+        "handle": "Danblitz",
+        "name": null,
+        "id": 1989
+      },
+      "createdAt": "2026-12-24T18:02:43.507Z",
+      "positive": 0
+    },
+    {
+      "id": 11791,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 207,
+      "author": {
+        "handle": "oryhp",
+        "name": null,
+        "id": 2110
+      },
+      "createdAt": "2026-12-24T17:54:16.013Z",
+      "positive": 0
+    },
+    {
+      "id": 11790,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 206,
+      "author": {
+        "handle": "tidwell",
+        "name": "Tidwell",
+        "id": 783
+      },
+      "createdAt": "2026-12-24T17:51:32.870Z",
+      "positive": 4
+    },
+    {
+      "id": 11789,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 205,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-24T17:51:08.974Z",
+      "positive": 0
+    },
+    {
+      "id": 11787,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 204,
+      "author": {
+        "handle": "adam3us",
+        "name": "Adam Back",
+        "id": 1299
+      },
+      "createdAt": "2026-12-24T17:50:24.278Z",
+      "positive": 0
+    },
+    {
+      "id": 11784,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 203,
+      "author": {
+        "handle": "shinobi",
+        "name": "Shinobi",
+        "id": 1153
+      },
+      "createdAt": "2026-12-24T17:49:21.173Z",
+      "positive": 0
+    },
+    {
+      "id": 11783,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 202,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-24T17:48:51.106Z",
+      "positive": 0
+    },
+    {
+      "id": 11782,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 201,
+      "author": {
+        "handle": "zkchesterton",
+        "name": null,
+        "id": 1979
+      },
+      "createdAt": "2026-12-24T17:47:55.808Z",
+      "positive": 1
+    },
+    {
+      "id": 11781,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 200,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-24T17:45:11.913Z",
+      "positive": 0
+    },
+    {
+      "id": 11780,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 199,
+      "author": {
+        "handle": "shinobi",
+        "name": "Shinobi",
+        "id": 1153
+      },
+      "createdAt": "2026-12-24T17:44:37.519Z",
+      "positive": 1
+    },
+    {
+      "id": 11779,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 198,
+      "author": {
+        "handle": "adam3us",
+        "name": "Adam Back",
+        "id": 1299
+      },
+      "createdAt": "2026-12-24T17:42:42.502Z",
+      "positive": 1
+    },
+    {
+      "id": 11777,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 197,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-24T17:40:40.027Z",
+      "positive": 0
+    },
+    {
+      "id": 11776,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 196,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-24T17:38:32.752Z",
+      "positive": 0
+    },
+    {
+      "id": 11775,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 195,
+      "author": {
+        "handle": "zkchesterton",
+        "name": null,
+        "id": 1979
+      },
+      "createdAt": "2026-12-24T17:35:01.781Z",
+      "positive": 2
+    },
+    {
+      "id": 11774,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 194,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-24T17:34:33.258Z",
+      "positive": 0
+    },
+    {
+      "id": 11773,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 193,
+      "author": {
+        "handle": "shinobi",
+        "name": "Shinobi",
+        "id": 1153
+      },
+      "createdAt": "2026-12-24T17:32:33.956Z",
+      "positive": 2
+    },
+    {
+      "id": 11771,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 192,
+      "author": {
+        "handle": "zkchesterton",
+        "name": null,
+        "id": 1979
+      },
+      "createdAt": "2026-12-24T17:30:58.813Z",
+      "positive": 2
+    },
+    {
+      "id": 11770,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 191,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-24T17:25:17.410Z",
+      "positive": 0
+    },
+    {
+      "id": 11769,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 190,
+      "author": {
+        "handle": "shinobi",
+        "name": "Shinobi",
+        "id": 1153
+      },
+      "createdAt": "2026-12-24T17:18:54.484Z",
+      "positive": 1
+    },
+    {
+      "id": 11768,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 189,
+      "author": {
+        "handle": "shinobi",
+        "name": "Shinobi",
+        "id": 1153
+      },
+      "createdAt": "2026-12-24T17:15:53.881Z",
+      "positive": 0
+    },
+    {
+      "id": 11767,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 188,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-24T17:15:37.565Z",
+      "positive": 0
+    },
+    {
+      "id": 11766,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 187,
+      "author": {
+        "handle": "MattCorallo",
+        "name": "Matt Corallo",
+        "id": 50
+      },
+      "createdAt": "2026-12-24T17:14:37.194Z",
+      "positive": 0
+    },
+    {
+      "id": 11765,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 186,
+      "author": {
+        "handle": "adam3us",
+        "name": "Adam Back",
+        "id": 1299
+      },
+      "createdAt": "2026-12-24T17:14:10.049Z",
+      "positive": 2
+    },
+    {
+      "id": 11764,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 185,
+      "author": {
+        "handle": "zkchesterton",
+        "name": null,
+        "id": 1979
+      },
+      "createdAt": "2026-12-24T17:10:33.359Z",
+      "positive": 2
+    },
+    {
+      "id": 11763,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 184,
+      "author": {
+        "handle": "shinobi",
+        "name": "Shinobi",
+        "id": 1153
+      },
+      "createdAt": "2026-12-24T17:10:19.623Z",
+      "positive": 0
+    },
+    {
+      "id": 11762,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 183,
+      "author": {
+        "handle": "shinobi",
+        "name": "Shinobi",
+        "id": 1153
+      },
+      "createdAt": "2026-12-24T17:08:26.781Z",
+      "positive": 3
+    },
+    {
+      "id": 11761,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 182,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-24T17:07:35.112Z",
+      "positive": 0
+    },
+    {
+      "id": 11760,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 181,
+      "author": {
+        "handle": "shinobi",
+        "name": "Shinobi",
+        "id": 1153
+      },
+      "createdAt": "2026-12-24T17:05:27.030Z",
+      "positive": 1
+    },
+    {
+      "id": 11759,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 180,
+      "author": {
+        "handle": "MattCorallo",
+        "name": "Matt Corallo",
+        "id": 50
+      },
+      "createdAt": "2026-12-24T17:05:11.689Z",
+      "positive": 0
+    },
+    {
+      "id": 11758,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 179,
+      "author": {
+        "handle": "shinobi",
+        "name": "Shinobi",
+        "id": 1153
+      },
+      "createdAt": "2026-12-24T17:02:50.723Z",
+      "positive": 0
+    },
+    {
+      "id": 11757,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 178,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-24T17:00:34.921Z",
+      "positive": 0
+    },
+    {
+      "id": 11756,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 177,
+      "author": {
+        "handle": "josh",
+        "name": null,
+        "id": 98
+      },
+      "createdAt": "2026-12-24T17:00:26.341Z",
+      "positive": 0
+    },
+    {
+      "id": 11755,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 176,
+      "author": {
+        "handle": "darioAnongba",
+        "name": "Dario Nakamoto",
+        "id": 1960
+      },
+      "createdAt": "2026-12-24T17:00:10.866Z",
+      "positive": 0
+    },
+    {
+      "id": 11754,
+      "topicId": 3835,
+      "categoryId": 7,
+      "slug": "hashstone-hashcover-p-521",
+      "title": "Hashstone: Hashcover + P-521",
+      "number": 247,
+      "author": {
+        "handle": "zkchesterton",
+        "name": null,
+        "id": 1979
+      },
+      "createdAt": "2026-12-24T17:00:00.013Z",
+      "positive": 0
+    },
+    {
+      "id": 11753,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 175,
+      "author": {
+        "handle": "zkchesterton",
+        "name": null,
+        "id": 1979
+      },
+      "createdAt": "2026-12-24T16:58:47.150Z",
+      "positive": 3
+    },
+    {
+      "id": 11752,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 174,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-24T16:58:05.572Z",
+      "positive": 0
+    },
+    {
+      "id": 11751,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 173,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-24T16:50:26.803Z",
+      "positive": 3
+    },
+    {
+      "id": 11750,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 172,
+      "author": {
+        "handle": "shinobi",
+        "name": "Shinobi",
+        "id": 1153
+      },
+      "createdAt": "2026-12-24T16:48:55.336Z",
+      "positive": 5
+    },
+    {
+      "id": 11749,
+      "topicId": 3980,
+      "categoryId": 7,
+      "slug": "waystone-in-the-fog-of-war",
+      "title": "Waystone in the Fog of War",
+      "number": 47,
+      "author": {
+        "handle": "AntoineP",
+        "name": "Antoine Poinsot",
+        "id": 12
+      },
+      "createdAt": "2026-12-24T16:39:45.685Z",
+      "positive": 0
+    },
+    {
+      "id": 11748,
+      "topicId": 3835,
+      "categoryId": 7,
+      "slug": "hashstone-hashcover-p-521",
+      "title": "Hashstone: Hashcover + P-521",
+      "number": 246,
+      "author": {
+        "handle": "pinheadmz",
+        "name": "Matthew Zipkin",
+        "id": 120
+      },
+      "createdAt": "2026-12-24T16:30:05.278Z",
+      "positive": 0
+    },
+    {
+      "id": 11747,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 171,
+      "author": {
+        "handle": "MattCorallo",
+        "name": "Matt Corallo",
+        "id": 50
+      },
+      "createdAt": "2026-12-24T15:53:00.098Z",
+      "positive": 2
+    },
+    {
+      "id": 11746,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 170,
+      "author": {
+        "handle": "sipa",
+        "name": "Pieter Wuille",
+        "id": 96
+      },
+      "createdAt": "2026-12-24T15:45:14.763Z",
+      "positive": 7
+    },
+    {
+      "id": 11745,
+      "topicId": 3754,
+      "categoryId": 7,
+      "slug": "crabs-an-idea-for-dealerless-coalition-signatures-for-shrincs",
+      "title": "CRABS: An idea for dealerless coalition signatures for SHRINCS",
+      "number": 7,
+      "author": {
+        "handle": "arbedout",
+        "name": "arbedout",
+        "id": 1540
+      },
+      "createdAt": "2026-12-24T15:38:14.305Z",
+      "positive": 0
+    },
+    {
+      "id": 11744,
+      "topicId": 3995,
+      "categoryId": 7,
+      "slug": "implementing-opt-in-tripwire-via-utxo-existence-op-utxoexists-canary-outpoints",
+      "title": "Implementing Opt-In Tripwire via UTXO Existence (`OP_UTXOEXISTS` / Canary Outpoints)",
+      "number": 4,
+      "author": {
+        "handle": "JeremyRubin",
+        "name": "Jeremy Rubin",
+        "id": 224
+      },
+      "createdAt": "2026-12-24T15:17:04.048Z",
+      "positive": 0
+    },
+    {
+      "id": 11743,
+      "topicId": 3980,
+      "categoryId": 7,
+      "slug": "waystone-in-the-fog-of-war",
+      "title": "Waystone in the Fog of War",
+      "number": 46,
+      "author": {
+        "handle": "btchodler",
+        "name": null,
+        "id": 2065
+      },
+      "createdAt": "2026-12-24T15:11:21.114Z",
+      "positive": 0
+    },
+    {
+      "id": 11742,
+      "topicId": 3972,
+      "categoryId": 7,
+      "slug": "anthropics-note-on-the-december-7-design-a-readers-map-with-measured-block-space-data",
+      "title": "Anthropic's note on the December 7 design: a reader's map, with measured block-space data",
+      "number": 6,
+      "author": {
+        "handle": "LearnBitcoin.com",
+        "name": null,
+        "id": 1532
+      },
+      "createdAt": "2026-12-24T15:04:00.654Z",
+      "positive": 0
+    },
+    {
+      "id": 11741,
+      "topicId": 3980,
+      "categoryId": 7,
+      "slug": "waystone-in-the-fog-of-war",
+      "title": "Waystone in the Fog of War",
+      "number": 45,
+      "author": {
+        "handle": "zkchesterton",
+        "name": null,
+        "id": 1979
+      },
+      "createdAt": "2026-12-24T14:57:51.140Z",
+      "positive": 0
+    },
+    {
+      "id": 11740,
+      "topicId": 3980,
+      "categoryId": 7,
+      "slug": "waystone-in-the-fog-of-war",
+      "title": "Waystone in the Fog of War",
+      "number": 44,
+      "author": {
+        "handle": "btchodler",
+        "name": null,
+        "id": 2065
+      },
+      "createdAt": "2026-12-24T14:56:14.215Z",
+      "positive": 0
+    },
+    {
+      "id": 11739,
+      "topicId": 3980,
+      "categoryId": 7,
+      "slug": "waystone-in-the-fog-of-war",
+      "title": "Waystone in the Fog of War",
+      "number": 43,
+      "author": {
+        "handle": "zkchesterton",
+        "name": null,
+        "id": 1979
+      },
+      "createdAt": "2026-12-24T14:51:32.880Z",
+      "positive": 0
+    },
+    {
+      "id": 11738,
+      "topicId": 3980,
+      "categoryId": 7,
+      "slug": "waystone-in-the-fog-of-war",
+      "title": "Waystone in the Fog of War",
+      "number": 42,
+      "author": {
+        "handle": "ajtowns",
+        "name": "Anthony Towns",
+        "id": 3
+      },
+      "createdAt": "2026-12-24T14:50:24.455Z",
+      "positive": 2
+    },
+    {
+      "id": 11736,
+      "topicId": 3980,
+      "categoryId": 7,
+      "slug": "waystone-in-the-fog-of-war",
+      "title": "Waystone in the Fog of War",
+      "number": 41,
+      "author": {
+        "handle": "btchodler",
+        "name": null,
+        "id": 2065
+      },
+      "createdAt": "2026-12-24T14:44:59.543Z",
+      "positive": 0
+    },
+    {
+      "id": 11734,
+      "topicId": 3980,
+      "categoryId": 7,
+      "slug": "waystone-in-the-fog-of-war",
+      "title": "Waystone in the Fog of War",
+      "number": 40,
+      "author": {
+        "handle": "zkchesterton",
+        "name": null,
+        "id": 1979
+      },
+      "createdAt": "2026-12-24T14:16:40.222Z",
+      "positive": 4
+    },
+    {
+      "id": 11732,
+      "topicId": 3835,
+      "categoryId": 7,
+      "slug": "hashstone-hashcover-p-521",
+      "title": "Hashstone: Hashcover + P-521",
+      "number": 245,
+      "author": {
+        "handle": "paz",
+        "name": null,
+        "id": 2321
+      },
+      "createdAt": "2026-12-24T14:12:56.638Z",
+      "positive": 0
+    },
     {
       "id": 11730,
       "topicId": 3835,
@@ -66,7 +1221,7 @@
         "id": 1960
       },
       "createdAt": "2026-12-24T12:39:22.115Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 11726,
@@ -96,7 +1251,7 @@
         "id": 12
       },
       "createdAt": "2026-12-24T11:11:20.720Z",
-      "positive": 0
+      "positive": 2
     },
     {
       "id": 11723,
@@ -126,7 +1281,7 @@
         "id": 12
       },
       "createdAt": "2026-12-24T09:54:58.087Z",
-      "positive": 1
+      "positive": 2
     },
     {
       "id": 11716,
@@ -171,7 +1326,7 @@
         "id": 699
       },
       "createdAt": "2026-12-24T06:33:10.812Z",
-      "positive": 1
+      "positive": 3
     },
     {
       "id": 11710,
@@ -186,7 +1341,7 @@
         "id": 699
       },
       "createdAt": "2026-12-24T06:04:53.635Z",
-      "positive": 4
+      "positive": 7
     },
     {
       "id": 11709,
