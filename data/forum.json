@@ -1,13 +1,103 @@
 {
   "version": 1,
   "provenance": "live",
-  "checkedAt": "2026-12-24T23:00:25.771Z",
-  "lastGoodAt": "2026-12-24T23:00:25.771Z",
+  "checkedAt": "2026-12-25T06:14:05.683Z",
+  "lastGoodAt": "2026-12-25T06:14:05.683Z",
   "coverageSince": "2026-12-06T06:06:50.864Z",
   "categoriesAt": "2026-12-23T23:05:11.628Z",
-  "lastPostId": 11818,
+  "lastPostId": 11826,
   "error": null,
   "posts": [
+    {
+      "id": 11826,
+      "topicId": 3995,
+      "categoryId": 7,
+      "slug": "implementing-opt-in-tripwire-via-utxo-existence-op-utxoexists-canary-outpoints",
+      "title": "Implementing Opt-In Tripwire via UTXO Existence (`OP_UTXOEXISTS` / Canary Outpoints)",
+      "number": 5,
+      "author": {
+        "handle": "moonsettler",
+        "name": "moonsettler",
+        "id": 48
+      },
+      "createdAt": "2026-12-25T05:30:35.274Z",
+      "positive": 0
+    },
+    {
+      "id": 11823,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 230,
+      "author": {
+        "handle": "arik",
+        "name": "Arik",
+        "id": 51
+      },
+      "createdAt": "2026-12-25T00:50:27.906Z",
+      "positive": 0
+    },
+    {
+      "id": 11822,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 229,
+      "author": {
+        "handle": "gmaxwell",
+        "name": null,
+        "id": 699
+      },
+      "createdAt": "2026-12-25T00:42:24.110Z",
+      "positive": 4
+    },
+    {
+      "id": 11821,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 228,
+      "author": {
+        "handle": "Danblitz",
+        "name": null,
+        "id": 1989
+      },
+      "createdAt": "2026-12-25T00:00:58.121Z",
+      "positive": 1
+    },
+    {
+      "id": 11820,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 227,
+      "author": {
+        "handle": "Franky",
+        "name": null,
+        "id": 2286
+      },
+      "createdAt": "2026-12-24T23:53:48.999Z",
+      "positive": 0
+    },
+    {
+      "id": 11819,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 226,
+      "author": {
+        "handle": "xstoicunicornx",
+        "name": null,
+        "id": 1156
+      },
+      "createdAt": "2026-12-24T23:02:46.610Z",
+      "positive": 2
+    },
     {
       "id": 11818,
       "topicId": 3980,
@@ -96,7 +186,7 @@
         "id": 1153
       },
       "createdAt": "2026-12-24T22:35:01.818Z",
-      "positive": 0
+      "positive": 3
     },
     {
       "id": 11812,
@@ -111,7 +201,7 @@
         "id": 1156
       },
       "createdAt": "2026-12-24T22:34:43.816Z",
-      "positive": 1
+      "positive": 2
     },
     {
       "id": 11811,
@@ -141,7 +231,7 @@
         "id": 1153
       },
       "createdAt": "2026-12-24T22:28:57.126Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 11809,
@@ -171,7 +261,7 @@
         "id": 1926
       },
       "createdAt": "2026-12-24T21:53:43.497Z",
-      "positive": 1
+      "positive": 2
     },
     {
       "id": 11807,
@@ -261,7 +351,7 @@
         "id": 699
       },
       "createdAt": "2026-12-24T20:31:38.965Z",
-      "positive": 1
+      "positive": 2
     },
     {
       "id": 11800,
@@ -441,7 +531,7 @@
         "id": 1299
       },
       "createdAt": "2026-12-24T17:50:24.278Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 11784,
@@ -471,7 +561,7 @@
         "id": 1926
       },
       "createdAt": "2026-12-24T17:48:51.106Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 11782,
@@ -531,7 +621,7 @@
         "id": 1299
       },
       "createdAt": "2026-12-24T17:42:42.502Z",
-      "positive": 1
+      "positive": 2
     },
     {
       "id": 11777,
@@ -561,7 +651,7 @@
         "id": 1926
       },
       "createdAt": "2026-12-24T17:38:32.752Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 11775,
@@ -651,7 +741,7 @@
         "id": 1153
       },
       "createdAt": "2026-12-24T17:18:54.484Z",
-      "positive": 1
+      "positive": 3
     },
     {
       "id": 11768,
