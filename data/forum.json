@@ -1,13 +1,178 @@
 {
   "version": 1,
   "provenance": "live",
-  "checkedAt": "2026-12-25T14:00:07.640Z",
-  "lastGoodAt": "2026-12-25T14:00:07.640Z",
+  "checkedAt": "2026-12-25T22:59:56.159Z",
+  "lastGoodAt": "2026-12-25T22:59:56.159Z",
   "coverageSince": "2026-12-06T06:06:50.864Z",
   "categoriesAt": "2026-12-23T23:05:11.628Z",
-  "lastPostId": 11845,
+  "lastPostId": 11862,
   "error": null,
   "posts": [
+    {
+      "id": 11862,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 244,
+      "author": {
+        "handle": "harding",
+        "name": "David A. Harding",
+        "id": 6
+      },
+      "createdAt": "2026-12-25T22:32:03.440Z",
+      "positive": 0
+    },
+    {
+      "id": 11860,
+      "topicId": 3809,
+      "categoryId": 8,
+      "slug": "shrincs-signing-performance-on-hardware-wallets",
+      "title": "SHRINCS Signing Performance on Hardware Wallets",
+      "number": 4,
+      "author": {
+        "handle": "joaozinhom",
+        "name": "joaozinho.m",
+        "id": 1206
+      },
+      "createdAt": "2026-12-25T19:33:29.321Z",
+      "positive": 0
+    },
+    {
+      "id": 11858,
+      "topicId": 3995,
+      "categoryId": 7,
+      "slug": "implementing-opt-in-tripwire-via-utxo-existence-op-utxoexists-canary-outpoints",
+      "title": "Implementing Opt-In Tripwire via UTXO Existence (`OP_UTXOEXISTS` / Canary Outpoints)",
+      "number": 7,
+      "author": {
+        "handle": "josh",
+        "name": null,
+        "id": 98
+      },
+      "createdAt": "2026-12-25T16:52:56.174Z",
+      "positive": 0
+    },
+    {
+      "id": 11857,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 243,
+      "author": {
+        "handle": "hugomofn",
+        "name": null,
+        "id": 2302
+      },
+      "createdAt": "2026-12-25T16:39:00.888Z",
+      "positive": 3
+    },
+    {
+      "id": 11854,
+      "topicId": 3975,
+      "categoryId": 6,
+      "slug": "what-does-an-ecc-break-involve-in-engineering-terms",
+      "title": "What does an ECC break involve in engineering terms?",
+      "number": 6,
+      "author": {
+        "handle": "rgrant",
+        "name": null,
+        "id": 146
+      },
+      "createdAt": "2026-12-25T16:21:39.128Z",
+      "positive": 0
+    },
+    {
+      "id": 11853,
+      "topicId": 3995,
+      "categoryId": 7,
+      "slug": "implementing-opt-in-tripwire-via-utxo-existence-op-utxoexists-canary-outpoints",
+      "title": "Implementing Opt-In Tripwire via UTXO Existence (`OP_UTXOEXISTS` / Canary Outpoints)",
+      "number": 6,
+      "author": {
+        "handle": "shesek",
+        "name": null,
+        "id": 393
+      },
+      "createdAt": "2026-12-25T16:15:11.817Z",
+      "positive": 2
+    },
+    {
+      "id": 11852,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 242,
+      "author": {
+        "handle": "Danblitz",
+        "name": null,
+        "id": 1989
+      },
+      "createdAt": "2026-12-25T16:04:31.193Z",
+      "positive": 1
+    },
+    {
+      "id": 11851,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 241,
+      "author": {
+        "handle": "xstoicunicornx",
+        "name": null,
+        "id": 1156
+      },
+      "createdAt": "2026-12-25T15:55:57.364Z",
+      "positive": 1
+    },
+    {
+      "id": 11850,
+      "topicId": 3980,
+      "categoryId": 7,
+      "slug": "waystone-in-the-fog-of-war",
+      "title": "Waystone in the Fog of War",
+      "number": 54,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-25T14:50:02.011Z",
+      "positive": 1
+    },
+    {
+      "id": 11849,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 240,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-25T14:32:25.999Z",
+      "positive": 3
+    },
+    {
+      "id": 11848,
+      "topicId": 3980,
+      "categoryId": 7,
+      "slug": "waystone-in-the-fog-of-war",
+      "title": "Waystone in the Fog of War",
+      "number": 53,
+      "author": {
+        "handle": "Danblitz",
+        "name": null,
+        "id": 1989
+      },
+      "createdAt": "2026-12-25T14:24:52.405Z",
+      "positive": 0
+    },
     {
       "id": 11845,
       "topicId": 3980,
@@ -261,7 +426,7 @@
         "id": 699
       },
       "createdAt": "2026-12-25T00:42:24.110Z",
-      "positive": 5
+      "positive": 7
     },
     {
       "id": 11821,
@@ -531,7 +696,7 @@
         "id": 699
       },
       "createdAt": "2026-12-24T21:26:06.469Z",
-      "positive": 2
+      "positive": 3
     },
     {
       "id": 11802,
@@ -561,7 +726,7 @@
         "id": 699
       },
       "createdAt": "2026-12-24T20:31:38.965Z",
-      "positive": 2
+      "positive": 3
     },
     {
       "id": 11800,
