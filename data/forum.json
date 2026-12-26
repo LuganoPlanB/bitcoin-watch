@@ -1,13 +1,178 @@
 {
   "version": 1,
   "provenance": "live",
-  "checkedAt": "2026-12-26T06:02:04.333Z",
-  "lastGoodAt": "2026-12-26T06:02:04.333Z",
+  "checkedAt": "2026-12-26T13:16:29.486Z",
+  "lastGoodAt": "2026-12-26T13:16:29.486Z",
   "coverageSince": "2026-12-06T06:06:50.864Z",
   "categoriesAt": "2026-12-23T23:05:11.628Z",
-  "lastPostId": 11868,
+  "lastPostId": 11882,
   "error": null,
   "posts": [
+    {
+      "id": 11882,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 257,
+      "author": {
+        "handle": "rgrant",
+        "name": null,
+        "id": 146
+      },
+      "createdAt": "2026-12-26T12:20:09.585Z",
+      "positive": 0
+    },
+    {
+      "id": 11881,
+      "topicId": 3995,
+      "categoryId": 7,
+      "slug": "implementing-opt-in-tripwire-via-utxo-existence-op-utxoexists-canary-outpoints",
+      "title": "Implementing Opt-In Tripwire via UTXO Existence (`OP_UTXOEXISTS` / Canary Outpoints)",
+      "number": 9,
+      "author": {
+        "handle": "conicalflask",
+        "name": null,
+        "id": 2142
+      },
+      "createdAt": "2026-12-26T11:51:43.121Z",
+      "positive": 0
+    },
+    {
+      "id": 11880,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 256,
+      "author": {
+        "handle": "Franky",
+        "name": null,
+        "id": 2286
+      },
+      "createdAt": "2026-12-26T11:40:30.296Z",
+      "positive": 1
+    },
+    {
+      "id": 11879,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 255,
+      "author": {
+        "handle": "hugomofn",
+        "name": null,
+        "id": 2302
+      },
+      "createdAt": "2026-12-26T11:39:04.493Z",
+      "positive": 0
+    },
+    {
+      "id": 11878,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 254,
+      "author": {
+        "handle": "Danblitz",
+        "name": null,
+        "id": 1989
+      },
+      "createdAt": "2026-12-26T11:29:03.286Z",
+      "positive": 0
+    },
+    {
+      "id": 11877,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 253,
+      "author": {
+        "handle": "sohibit",
+        "name": null,
+        "id": 2272
+      },
+      "createdAt": "2026-12-26T11:17:16.581Z",
+      "positive": 1
+    },
+    {
+      "id": 11876,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 252,
+      "author": {
+        "handle": "Danblitz",
+        "name": null,
+        "id": 1989
+      },
+      "createdAt": "2026-12-26T11:10:11.870Z",
+      "positive": 0
+    },
+    {
+      "id": 11875,
+      "topicId": 3654,
+      "categoryId": 7,
+      "slug": "subject-question-about-the-technical-direction-of-bitcoin-s-post-quantum-upgrade",
+      "title": "Subject: Question About the Technical Direction of Bitcoin’s Post-Quantum Upgrade",
+      "number": 8,
+      "author": {
+        "handle": "Citrullin",
+        "name": "Philipp Blum",
+        "id": 2078
+      },
+      "createdAt": "2026-12-26T10:09:11.474Z",
+      "positive": 0
+    },
+    {
+      "id": 11874,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 251,
+      "author": {
+        "handle": "Phlebas",
+        "name": null,
+        "id": 1842
+      },
+      "createdAt": "2026-12-26T09:58:25.069Z",
+      "positive": 1
+    },
+    {
+      "id": 11873,
+      "topicId": 3834,
+      "categoryId": 7,
+      "slug": "unmigrated-coins-getting-the-data-on-the-table",
+      "title": "Unmigrated coins: getting the data on the table",
+      "number": 33,
+      "author": {
+        "handle": "Ali.Mizani",
+        "name": null,
+        "id": 2256
+      },
+      "createdAt": "2026-12-26T08:39:48.918Z",
+      "positive": 0
+    },
+    {
+      "id": 11869,
+      "topicId": 3995,
+      "categoryId": 7,
+      "slug": "implementing-opt-in-tripwire-via-utxo-existence-op-utxoexists-canary-outpoints",
+      "title": "Implementing Opt-In Tripwire via UTXO Existence (`OP_UTXOEXISTS` / Canary Outpoints)",
+      "number": 8,
+      "author": {
+        "handle": "0300dbdd1b",
+        "name": "LesLie",
+        "id": 1151
+      },
+      "createdAt": "2026-12-26T07:40:45.854Z",
+      "positive": 0
+    },
     {
       "id": 11868,
       "topicId": 3789,
@@ -36,7 +201,7 @@
         "id": 2302
       },
       "createdAt": "2026-12-26T04:37:32.059Z",
-      "positive": 0
+      "positive": 3
     },
     {
       "id": 11866,
@@ -66,7 +231,7 @@
         "id": 1926
       },
       "createdAt": "2026-12-26T00:35:45.710Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 11864,
@@ -516,7 +681,7 @@
         "id": 699
       },
       "createdAt": "2026-12-25T00:42:24.110Z",
-      "positive": 8
+      "positive": 9
     },
     {
       "id": 11821,
