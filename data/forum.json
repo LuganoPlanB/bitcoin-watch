@@ -1,13 +1,238 @@
 {
   "version": 1,
   "provenance": "live",
-  "checkedAt": "2026-12-29T07:16:26.875Z",
-  "lastGoodAt": "2026-12-29T07:16:26.875Z",
+  "checkedAt": "2026-12-29T20:03:06.339Z",
+  "lastGoodAt": "2026-12-29T20:03:06.339Z",
   "coverageSince": "2026-12-06T06:06:50.864Z",
   "categoriesAt": "2026-12-23T23:05:11.628Z",
-  "lastPostId": 12081,
+  "lastPostId": 12110,
   "error": null,
   "posts": [
+    {
+      "id": 12110,
+      "topicId": 3808,
+      "categoryId": 7,
+      "slug": "shrincs-sf-sl-key-review",
+      "title": "SHRINCS SF+SL Key Review",
+      "number": 12,
+      "author": {
+        "handle": "JeremyRubin",
+        "name": "Jeremy Rubin",
+        "id": 224
+      },
+      "createdAt": "2026-12-29T18:57:47.497Z",
+      "positive": 0
+    },
+    {
+      "id": 12108,
+      "topicId": 3808,
+      "categoryId": 7,
+      "slug": "shrincs-sf-sl-key-review",
+      "title": "SHRINCS SF+SL Key Review",
+      "number": 11,
+      "author": {
+        "handle": "JeremyRubin",
+        "name": "Jeremy Rubin",
+        "id": 224
+      },
+      "createdAt": "2026-12-29T17:47:32.882Z",
+      "positive": 0
+    },
+    {
+      "id": 12107,
+      "topicId": 3835,
+      "categoryId": 7,
+      "slug": "hashstone-hashcover-p-521",
+      "title": "Hashstone: Hashcover + P-521",
+      "number": 270,
+      "author": {
+        "handle": "ajtowns",
+        "name": "Anthony Towns",
+        "id": 3
+      },
+      "createdAt": "2026-12-29T17:31:45.629Z",
+      "positive": 1
+    },
+    {
+      "id": 12106,
+      "topicId": 4090,
+      "categoryId": 7,
+      "slug": "post-quantum-payjoin-message-encryption",
+      "title": "Post-Quantum Payjoin Message Encryption",
+      "number": 1,
+      "author": {
+        "handle": "bitgould",
+        "name": "Dan Gould",
+        "id": 17
+      },
+      "createdAt": "2026-12-29T17:30:40.129Z",
+      "positive": 0
+    },
+    {
+      "id": 12105,
+      "topicId": 3980,
+      "categoryId": 7,
+      "slug": "waystone-in-the-fog-of-war",
+      "title": "Waystone in the Fog of War",
+      "number": 69,
+      "author": {
+        "handle": "andrewtoth",
+        "name": "Andrew Toth",
+        "id": 438
+      },
+      "createdAt": "2026-12-29T17:00:22.537Z",
+      "positive": 0
+    },
+    {
+      "id": 12099,
+      "topicId": 3980,
+      "categoryId": 7,
+      "slug": "waystone-in-the-fog-of-war",
+      "title": "Waystone in the Fog of War",
+      "number": 68,
+      "author": {
+        "handle": "zkchesterton",
+        "name": null,
+        "id": 1979
+      },
+      "createdAt": "2026-12-29T15:42:37.877Z",
+      "positive": 1
+    },
+    {
+      "id": 12098,
+      "topicId": 4062,
+      "categoryId": 7,
+      "slug": "rate-limit-exposed-key-coins-after-the-sunset-instead-of-freezing-them",
+      "title": "Rate-limit exposed-key coins after the sunset instead of freezing them",
+      "number": 17,
+      "author": {
+        "handle": "overdoingism",
+        "name": null,
+        "id": 1953
+      },
+      "createdAt": "2026-12-29T14:56:13.825Z",
+      "positive": 0
+    },
+    {
+      "id": 12097,
+      "topicId": 3808,
+      "categoryId": 7,
+      "slug": "shrincs-sf-sl-key-review",
+      "title": "SHRINCS SF+SL Key Review",
+      "number": 10,
+      "author": {
+        "handle": "jonasnick",
+        "name": null,
+        "id": 632
+      },
+      "createdAt": "2026-12-29T14:51:39.813Z",
+      "positive": 0
+    },
+    {
+      "id": 12096,
+      "topicId": 3980,
+      "categoryId": 7,
+      "slug": "waystone-in-the-fog-of-war",
+      "title": "Waystone in the Fog of War",
+      "number": 67,
+      "author": {
+        "handle": "cykros",
+        "name": "Cykros",
+        "id": 1959
+      },
+      "createdAt": "2026-12-29T14:47:12.922Z",
+      "positive": 1
+    },
+    {
+      "id": 12093,
+      "topicId": 4062,
+      "categoryId": 7,
+      "slug": "rate-limit-exposed-key-coins-after-the-sunset-instead-of-freezing-them",
+      "title": "Rate-limit exposed-key coins after the sunset instead of freezing them",
+      "number": 16,
+      "author": {
+        "handle": "cykros",
+        "name": "Cykros",
+        "id": 1959
+      },
+      "createdAt": "2026-12-29T14:45:03.830Z",
+      "positive": 0
+    },
+    {
+      "id": 12090,
+      "topicId": 3835,
+      "categoryId": 7,
+      "slug": "hashstone-hashcover-p-521",
+      "title": "Hashstone: Hashcover + P-521",
+      "number": 269,
+      "author": {
+        "handle": "Phlebas",
+        "name": null,
+        "id": 1842
+      },
+      "createdAt": "2026-12-29T14:00:36.054Z",
+      "positive": 1
+    },
+    {
+      "id": 12088,
+      "topicId": 3615,
+      "categoryId": 7,
+      "slug": "evidence-graded-settlement-handling-quantum-vulnerable-coins-without-a-freeze-spec-prototype-second-implementation",
+      "title": "Evidence-graded settlement: handling quantum-vulnerable coins without a freeze (spec, prototype, second implementation)",
+      "number": 13,
+      "author": {
+        "handle": "jonathanbulkeley",
+        "name": "Jonathan Bulkeley",
+        "id": 1889
+      },
+      "createdAt": "2026-12-29T10:53:40.142Z",
+      "positive": 0
+    },
+    {
+      "id": 12087,
+      "topicId": 3835,
+      "categoryId": 7,
+      "slug": "hashstone-hashcover-p-521",
+      "title": "Hashstone: Hashcover + P-521",
+      "number": 268,
+      "author": {
+        "handle": "KaixuanZ",
+        "name": "Kaixuan Zhang",
+        "id": 2137
+      },
+      "createdAt": "2026-12-29T10:51:29.930Z",
+      "positive": 0
+    },
+    {
+      "id": 12086,
+      "topicId": 3980,
+      "categoryId": 7,
+      "slug": "waystone-in-the-fog-of-war",
+      "title": "Waystone in the Fog of War",
+      "number": 66,
+      "author": {
+        "handle": "janb84",
+        "name": null,
+        "id": 686
+      },
+      "createdAt": "2026-12-29T10:11:09.766Z",
+      "positive": 1
+    },
+    {
+      "id": 12082,
+      "topicId": 4062,
+      "categoryId": 7,
+      "slug": "rate-limit-exposed-key-coins-after-the-sunset-instead-of-freezing-them",
+      "title": "Rate-limit exposed-key coins after the sunset instead of freezing them",
+      "number": 15,
+      "author": {
+        "handle": "jonathanbulkeley",
+        "name": "Jonathan Bulkeley",
+        "id": 1889
+      },
+      "createdAt": "2026-12-29T08:03:33.456Z",
+      "positive": 0
+    },
     {
       "id": 12081,
       "topicId": 4062,
@@ -66,7 +291,7 @@
         "id": 675
       },
       "createdAt": "2026-12-29T02:13:44.282Z",
-      "positive": 0
+      "positive": 2
     },
     {
       "id": 12071,
@@ -81,7 +306,7 @@
         "id": 48
       },
       "createdAt": "2026-12-28T23:53:57.115Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 12070,
@@ -246,7 +471,7 @@
         "id": 699
       },
       "createdAt": "2026-12-28T18:53:43.742Z",
-      "positive": 7
+      "positive": 9
     },
     {
       "id": 12053,
@@ -426,7 +651,7 @@
         "id": 1005
       },
       "createdAt": "2026-12-28T16:57:05.142Z",
-      "positive": 1
+      "positive": 2
     },
     {
       "id": 12041,
@@ -456,7 +681,7 @@
         "id": 48
       },
       "createdAt": "2026-12-28T16:38:21.754Z",
-      "positive": 1
+      "positive": 2
     },
     {
       "id": 12039,
@@ -516,7 +741,7 @@
         "id": 146
       },
       "createdAt": "2026-12-28T16:05:22.755Z",
-      "positive": 2
+      "positive": 4
     },
     {
       "id": 12034,
@@ -27811,6 +28036,10 @@
           "name": "ecc"
         }
       ]
+    },
+    {
+      "id": 4090,
+      "tags": []
     }
   ],
   "categories": [
