@@ -1,13 +1,133 @@
 {
   "version": 1,
   "provenance": "live",
-  "checkedAt": "2026-12-28T22:34:26.414Z",
-  "lastGoodAt": "2026-12-28T22:34:26.414Z",
+  "checkedAt": "2026-12-29T07:16:26.875Z",
+  "lastGoodAt": "2026-12-29T07:16:26.875Z",
   "coverageSince": "2026-12-06T06:06:50.864Z",
   "categoriesAt": "2026-12-23T23:05:11.628Z",
-  "lastPostId": 12067,
+  "lastPostId": 12081,
   "error": null,
   "posts": [
+    {
+      "id": 12081,
+      "topicId": 4062,
+      "categoryId": 7,
+      "slug": "rate-limit-exposed-key-coins-after-the-sunset-instead-of-freezing-them",
+      "title": "Rate-limit exposed-key coins after the sunset instead of freezing them",
+      "number": 14,
+      "author": {
+        "handle": "overdoingism",
+        "name": null,
+        "id": 1953
+      },
+      "createdAt": "2026-12-29T06:48:42.335Z",
+      "positive": 0
+    },
+    {
+      "id": 12080,
+      "topicId": 3863,
+      "categoryId": 7,
+      "slug": "bip-drafts-opcode-free-hash-locks-trifold-hash-based-signatures-running-on-a-live-fork",
+      "title": "[BIP drafts] Opcode-free hash locks + Trifold hash-based signatures — running on a live fork",
+      "number": 2,
+      "author": {
+        "handle": "Holedozer1229",
+        "name": "Travis Jones",
+        "id": 2275
+      },
+      "createdAt": "2026-12-29T06:43:02.220Z",
+      "positive": 0
+    },
+    {
+      "id": 12079,
+      "topicId": 4062,
+      "categoryId": 7,
+      "slug": "rate-limit-exposed-key-coins-after-the-sunset-instead-of-freezing-them",
+      "title": "Rate-limit exposed-key coins after the sunset instead of freezing them",
+      "number": 13,
+      "author": {
+        "handle": "jonathanbulkeley",
+        "name": "Jonathan Bulkeley",
+        "id": 1889
+      },
+      "createdAt": "2026-12-29T05:37:48.864Z",
+      "positive": 0
+    },
+    {
+      "id": 12074,
+      "topicId": 3980,
+      "categoryId": 7,
+      "slug": "waystone-in-the-fog-of-war",
+      "title": "Waystone in the Fog of War",
+      "number": 65,
+      "author": {
+        "handle": "7d5x9",
+        "name": null,
+        "id": 675
+      },
+      "createdAt": "2026-12-29T02:13:44.282Z",
+      "positive": 0
+    },
+    {
+      "id": 12071,
+      "topicId": 3835,
+      "categoryId": 7,
+      "slug": "hashstone-hashcover-p-521",
+      "title": "Hashstone: Hashcover + P-521",
+      "number": 267,
+      "author": {
+        "handle": "moonsettler",
+        "name": "moonsettler",
+        "id": 48
+      },
+      "createdAt": "2026-12-28T23:53:57.115Z",
+      "positive": 0
+    },
+    {
+      "id": 12070,
+      "topicId": 3666,
+      "categoryId": 7,
+      "slug": "shrincs-subaccounts-for-stateful-signatures-after-a-seed-restore",
+      "title": "SHRINCS: subaccounts for stateful signatures after a seed restore",
+      "number": 29,
+      "author": {
+        "handle": "conduition",
+        "name": null,
+        "id": 129
+      },
+      "createdAt": "2026-12-28T23:50:57.134Z",
+      "positive": 0
+    },
+    {
+      "id": 12069,
+      "topicId": 3808,
+      "categoryId": 7,
+      "slug": "shrincs-sf-sl-key-review",
+      "title": "SHRINCS SF+SL Key Review",
+      "number": 9,
+      "author": {
+        "handle": "conduition",
+        "name": null,
+        "id": 129
+      },
+      "createdAt": "2026-12-28T23:14:26.648Z",
+      "positive": 0
+    },
+    {
+      "id": 12068,
+      "topicId": 4062,
+      "categoryId": 7,
+      "slug": "rate-limit-exposed-key-coins-after-the-sunset-instead-of-freezing-them",
+      "title": "Rate-limit exposed-key coins after the sunset instead of freezing them",
+      "number": 12,
+      "author": {
+        "handle": "overdoingism",
+        "name": null,
+        "id": 1953
+      },
+      "createdAt": "2026-12-28T22:37:43.364Z",
+      "positive": 0
+    },
     {
       "id": 12067,
       "topicId": 4062,
@@ -441,7 +561,7 @@
         "id": 2355
       },
       "createdAt": "2026-12-28T15:42:35.951Z",
-      "positive": 2
+      "positive": 3
     },
     {
       "id": 12014,
