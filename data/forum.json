@@ -1,13 +1,238 @@
 {
   "version": 1,
   "provenance": "live",
-  "checkedAt": "2026-12-30T06:39:36.095Z",
-  "lastGoodAt": "2026-12-30T06:39:36.095Z",
+  "checkedAt": "2026-12-30T19:38:32.118Z",
+  "lastGoodAt": "2026-12-30T19:38:32.118Z",
   "coverageSince": "2026-12-06T06:06:50.864Z",
   "categoriesAt": "2026-12-23T23:05:11.628Z",
-  "lastPostId": 12119,
+  "lastPostId": 12148,
   "error": null,
   "posts": [
+    {
+      "id": 12148,
+      "topicId": 3980,
+      "categoryId": 7,
+      "slug": "waystone-in-the-fog-of-war",
+      "title": "Waystone in the Fog of War",
+      "number": 80,
+      "author": {
+        "handle": "moonsettler",
+        "name": "moonsettler",
+        "id": 48
+      },
+      "createdAt": "2026-12-30T18:00:29.205Z",
+      "positive": 0
+    },
+    {
+      "id": 12147,
+      "topicId": 4106,
+      "categoryId": 7,
+      "slug": "a-census-for-home-mining",
+      "title": "A census for home mining",
+      "number": 1,
+      "author": {
+        "handle": "0xf0xx0",
+        "name": "Hexfox",
+        "id": 2356
+      },
+      "createdAt": "2026-12-30T17:50:49.016Z",
+      "positive": 0
+    },
+    {
+      "id": 12144,
+      "topicId": 3835,
+      "categoryId": 7,
+      "slug": "hashstone-hashcover-p-521",
+      "title": "Hashstone: Hashcover + P-521",
+      "number": 275,
+      "author": {
+        "handle": "ChiliChilton",
+        "name": "Chili Chilton",
+        "id": 2212
+      },
+      "createdAt": "2026-12-30T17:09:03.277Z",
+      "positive": 0
+    },
+    {
+      "id": 12143,
+      "topicId": 3980,
+      "categoryId": 7,
+      "slug": "waystone-in-the-fog-of-war",
+      "title": "Waystone in the Fog of War",
+      "number": 79,
+      "author": {
+        "handle": "cryptoquick",
+        "name": "Hunter Beast",
+        "id": 65
+      },
+      "createdAt": "2026-12-30T16:40:58.724Z",
+      "positive": 1
+    },
+    {
+      "id": 12142,
+      "topicId": 3980,
+      "categoryId": 7,
+      "slug": "waystone-in-the-fog-of-war",
+      "title": "Waystone in the Fog of War",
+      "number": 78,
+      "author": {
+        "handle": "btchodler",
+        "name": null,
+        "id": 2065
+      },
+      "createdAt": "2026-12-30T15:53:08.167Z",
+      "positive": 0
+    },
+    {
+      "id": 12141,
+      "topicId": 3980,
+      "categoryId": 7,
+      "slug": "waystone-in-the-fog-of-war",
+      "title": "Waystone in the Fog of War",
+      "number": 77,
+      "author": {
+        "handle": "zkchesterton",
+        "name": null,
+        "id": 1979
+      },
+      "createdAt": "2026-12-30T15:52:37.829Z",
+      "positive": 3
+    },
+    {
+      "id": 12140,
+      "topicId": 3980,
+      "categoryId": 7,
+      "slug": "waystone-in-the-fog-of-war",
+      "title": "Waystone in the Fog of War",
+      "number": 76,
+      "author": {
+        "handle": "moonsettler",
+        "name": "moonsettler",
+        "id": 48
+      },
+      "createdAt": "2026-12-30T15:43:39.245Z",
+      "positive": 0
+    },
+    {
+      "id": 12137,
+      "topicId": 3980,
+      "categoryId": 7,
+      "slug": "waystone-in-the-fog-of-war",
+      "title": "Waystone in the Fog of War",
+      "number": 75,
+      "author": {
+        "handle": "btchodler",
+        "name": null,
+        "id": 2065
+      },
+      "createdAt": "2026-12-30T15:17:28.644Z",
+      "positive": 0
+    },
+    {
+      "id": 12136,
+      "topicId": 3980,
+      "categoryId": 7,
+      "slug": "waystone-in-the-fog-of-war",
+      "title": "Waystone in the Fog of War",
+      "number": 74,
+      "author": {
+        "handle": "l0rinc",
+        "name": "l0rinc",
+        "id": 580
+      },
+      "createdAt": "2026-12-30T15:13:34.668Z",
+      "positive": 15
+    },
+    {
+      "id": 12134,
+      "topicId": 4051,
+      "categoryId": 7,
+      "slug": "bip-draft-p2mr-fields-for-psbt",
+      "title": "[BIP Draft] P2MR fields for PSBT",
+      "number": 2,
+      "author": {
+        "handle": "AntPower",
+        "name": "antPower",
+        "id": 1974
+      },
+      "createdAt": "2026-12-30T14:34:05.892Z",
+      "positive": 0
+    },
+    {
+      "id": 12133,
+      "topicId": 4092,
+      "categoryId": 8,
+      "slug": "evaluating-shrincs-on-diy-hardware-wallets-part-1-signing-performance-optimizations-and-stateful-counter-constraints",
+      "title": "Evaluating SHRINCS on DIY Hardware Wallets (Part 1): Signing Performance, Optimizations, and Stateful Counter Constraints",
+      "number": 2,
+      "author": {
+        "handle": "liamjackson",
+        "name": null,
+        "id": 1782
+      },
+      "createdAt": "2026-12-30T14:02:13.614Z",
+      "positive": 0
+    },
+    {
+      "id": 12131,
+      "topicId": 3980,
+      "categoryId": 7,
+      "slug": "waystone-in-the-fog-of-war",
+      "title": "Waystone in the Fog of War",
+      "number": 73,
+      "author": {
+        "handle": "moonsettler",
+        "name": "moonsettler",
+        "id": 48
+      },
+      "createdAt": "2026-12-30T11:53:23.833Z",
+      "positive": 0
+    },
+    {
+      "id": 12129,
+      "topicId": 3834,
+      "categoryId": 7,
+      "slug": "unmigrated-coins-getting-the-data-on-the-table",
+      "title": "Unmigrated coins: getting the data on the table",
+      "number": 39,
+      "author": {
+        "handle": "jonathanbulkeley",
+        "name": "Jonathan Bulkeley",
+        "id": 1889
+      },
+      "createdAt": "2026-12-30T10:19:21.129Z",
+      "positive": 0
+    },
+    {
+      "id": 12123,
+      "topicId": 3835,
+      "categoryId": 7,
+      "slug": "hashstone-hashcover-p-521",
+      "title": "Hashstone: Hashcover + P-521",
+      "number": 274,
+      "author": {
+        "handle": "Phlebas",
+        "name": null,
+        "id": 1842
+      },
+      "createdAt": "2026-12-30T07:46:54.359Z",
+      "positive": 0
+    },
+    {
+      "id": 12122,
+      "topicId": 3980,
+      "categoryId": 7,
+      "slug": "waystone-in-the-fog-of-war",
+      "title": "Waystone in the Fog of War",
+      "number": 72,
+      "author": {
+        "handle": "ajtowns",
+        "name": "Anthony Towns",
+        "id": 3
+      },
+      "createdAt": "2026-12-30T07:30:25.144Z",
+      "positive": 0
+    },
     {
       "id": 12119,
       "topicId": 3980,
@@ -96,7 +321,7 @@
         "id": 1206
       },
       "createdAt": "2026-12-29T22:09:09.066Z",
-      "positive": 1
+      "positive": 2
     },
     {
       "id": 12111,
@@ -111,7 +336,7 @@
         "id": 699
       },
       "createdAt": "2026-12-29T21:09:57.910Z",
-      "positive": 4
+      "positive": 5
     },
     {
       "id": 12110,
@@ -186,7 +411,7 @@
         "id": 438
       },
       "createdAt": "2026-12-29T17:00:22.537Z",
-      "positive": 2
+      "positive": 3
     },
     {
       "id": 12099,
@@ -396,7 +621,7 @@
         "id": 675
       },
       "createdAt": "2026-12-29T02:13:44.282Z",
-      "positive": 3
+      "positive": 4
     },
     {
       "id": 12071,
@@ -28163,6 +28388,16 @@
           "id": 65,
           "slug": "signing-devices",
           "name": "signing-devices"
+        }
+      ]
+    },
+    {
+      "id": 4106,
+      "tags": [
+        {
+          "id": 28,
+          "slug": "mining-pools",
+          "name": "mining-pools"
         }
       ]
     }
