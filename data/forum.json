@@ -1,13 +1,463 @@
 {
   "version": 1,
   "provenance": "live",
-  "checkedAt": "2026-12-30T19:38:32.118Z",
-  "lastGoodAt": "2026-12-30T19:38:32.118Z",
+  "checkedAt": "2026-12-31T06:35:17.161Z",
+  "lastGoodAt": "2026-12-31T06:35:17.161Z",
   "coverageSince": "2026-12-06T06:06:50.864Z",
-  "categoriesAt": "2026-12-23T23:05:11.628Z",
-  "lastPostId": 12148,
+  "categoriesAt": "2026-12-31T06:35:17.161Z",
+  "lastPostId": 12210,
   "error": null,
   "posts": [
+    {
+      "id": 12210,
+      "topicId": 3665,
+      "categoryId": 7,
+      "slug": "hiding-pqc-delegation-in-ec-private-keys",
+      "title": "Hiding PQC delegation in EC private keys",
+      "number": 2,
+      "author": {
+        "handle": "adam3us",
+        "name": "Adam Back",
+        "id": 1299
+      },
+      "createdAt": "2026-12-31T06:34:19.944Z",
+      "positive": 0
+    },
+    {
+      "id": 12203,
+      "topicId": 4135,
+      "categoryId": 7,
+      "slug": "what-is-the-shape-of-bitcoins-full-pq-migration",
+      "title": "What is the shape of Bitcoin's full PQ migration?",
+      "number": 1,
+      "author": {
+        "handle": "show1225",
+        "name": "Sho",
+        "id": 985
+      },
+      "createdAt": "2026-12-31T03:55:48.552Z",
+      "positive": 2
+    },
+    {
+      "id": 12200,
+      "topicId": 4108,
+      "categoryId": 7,
+      "slug": "waystone-updates",
+      "title": "Waystone Updates",
+      "number": 18,
+      "author": {
+        "handle": "ekzyis",
+        "name": null,
+        "id": 1005
+      },
+      "createdAt": "2026-12-31T03:35:59.121Z",
+      "positive": 0
+    },
+    {
+      "id": 12197,
+      "topicId": 4108,
+      "categoryId": 7,
+      "slug": "waystone-updates",
+      "title": "Waystone Updates",
+      "number": 17,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-31T01:35:39.648Z",
+      "positive": 0
+    },
+    {
+      "id": 12195,
+      "topicId": 4108,
+      "categoryId": 7,
+      "slug": "waystone-updates",
+      "title": "Waystone Updates",
+      "number": 16,
+      "author": {
+        "handle": "MattCorallo",
+        "name": "Matt Corallo",
+        "id": 50
+      },
+      "createdAt": "2026-12-31T01:21:14.350Z",
+      "positive": 1
+    },
+    {
+      "id": 12192,
+      "topicId": 4108,
+      "categoryId": 7,
+      "slug": "waystone-updates",
+      "title": "Waystone Updates",
+      "number": 15,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-31T00:32:21.688Z",
+      "positive": 1
+    },
+    {
+      "id": 12191,
+      "topicId": 3835,
+      "categoryId": 7,
+      "slug": "hashstone-hashcover-p-521",
+      "title": "Hashstone: Hashcover + P-521",
+      "number": 277,
+      "author": {
+        "handle": "yancy",
+        "name": null,
+        "id": 1207
+      },
+      "createdAt": "2026-12-30T23:50:18.001Z",
+      "positive": 1
+    },
+    {
+      "id": 12190,
+      "topicId": 4111,
+      "categoryId": 7,
+      "slug": "predicated-shrincs",
+      "title": "Predicated SHRINCS",
+      "number": 2,
+      "author": {
+        "handle": "moonsettler",
+        "name": "moonsettler",
+        "id": 48
+      },
+      "createdAt": "2026-12-30T23:38:10.871Z",
+      "positive": 0
+    },
+    {
+      "id": 12189,
+      "topicId": 4108,
+      "categoryId": 7,
+      "slug": "waystone-updates",
+      "title": "Waystone Updates",
+      "number": 14,
+      "author": {
+        "handle": "MattCorallo",
+        "name": "Matt Corallo",
+        "id": 50
+      },
+      "createdAt": "2026-12-30T23:31:26.605Z",
+      "positive": 3
+    },
+    {
+      "id": 12187,
+      "topicId": 4127,
+      "categoryId": 7,
+      "slug": "treadstone-maximal-optionality-with-supreme-security-via-decentralized-tripwires",
+      "title": "TREADSTONE - Maximal optionality with supreme security via decentralized tripwires!",
+      "number": 1,
+      "author": {
+        "handle": "kryptomacht",
+        "name": null,
+        "id": 2307
+      },
+      "createdAt": "2026-12-30T23:21:28.480Z",
+      "positive": 0
+    },
+    {
+      "id": 12186,
+      "topicId": 4108,
+      "categoryId": 7,
+      "slug": "waystone-updates",
+      "title": "Waystone Updates",
+      "number": 13,
+      "author": {
+        "handle": "ramenbased",
+        "name": "Ramenbased",
+        "id": 2245
+      },
+      "createdAt": "2026-12-30T23:11:07.800Z",
+      "positive": 1
+    },
+    {
+      "id": 12183,
+      "topicId": 3808,
+      "categoryId": 7,
+      "slug": "shrincs-sf-sl-key-review",
+      "title": "SHRINCS SF+SL Key Review",
+      "number": 13,
+      "author": {
+        "handle": "conduition",
+        "name": null,
+        "id": 129
+      },
+      "createdAt": "2026-12-30T23:00:42.286Z",
+      "positive": 0
+    },
+    {
+      "id": 12182,
+      "topicId": 4108,
+      "categoryId": 7,
+      "slug": "waystone-updates",
+      "title": "Waystone Updates",
+      "number": 12,
+      "author": {
+        "handle": "Franky",
+        "name": null,
+        "id": 2286
+      },
+      "createdAt": "2026-12-30T22:52:41.397Z",
+      "positive": 0
+    },
+    {
+      "id": 12172,
+      "topicId": 4108,
+      "categoryId": 7,
+      "slug": "waystone-updates",
+      "title": "Waystone Updates",
+      "number": 11,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-30T22:36:28.041Z",
+      "positive": 0
+    },
+    {
+      "id": 12171,
+      "topicId": 4108,
+      "categoryId": 7,
+      "slug": "waystone-updates",
+      "title": "Waystone Updates",
+      "number": 10,
+      "author": {
+        "handle": "shinobi",
+        "name": "Shinobi",
+        "id": 1153
+      },
+      "createdAt": "2026-12-30T22:35:24.008Z",
+      "positive": 1
+    },
+    {
+      "id": 12170,
+      "topicId": 4108,
+      "categoryId": 7,
+      "slug": "waystone-updates",
+      "title": "Waystone Updates",
+      "number": 9,
+      "author": {
+        "handle": "Franky",
+        "name": null,
+        "id": 2286
+      },
+      "createdAt": "2026-12-30T22:31:33.659Z",
+      "positive": 0
+    },
+    {
+      "id": 12169,
+      "topicId": 4108,
+      "categoryId": 7,
+      "slug": "waystone-updates",
+      "title": "Waystone Updates",
+      "number": 8,
+      "author": {
+        "handle": "AdamISZ",
+        "name": "Adam Gibson",
+        "id": 343
+      },
+      "createdAt": "2026-12-30T22:31:29.545Z",
+      "positive": 0
+    },
+    {
+      "id": 12166,
+      "topicId": 4108,
+      "categoryId": 7,
+      "slug": "waystone-updates",
+      "title": "Waystone Updates",
+      "number": 7,
+      "author": {
+        "handle": "adam3us",
+        "name": "Adam Back",
+        "id": 1299
+      },
+      "createdAt": "2026-12-30T21:54:48.828Z",
+      "positive": 3
+    },
+    {
+      "id": 12163,
+      "topicId": 4108,
+      "categoryId": 7,
+      "slug": "waystone-updates",
+      "title": "Waystone Updates",
+      "number": 6,
+      "author": {
+        "handle": "darioAnongba",
+        "name": "Dario Nakamoto",
+        "id": 1960
+      },
+      "createdAt": "2026-12-30T21:35:30.114Z",
+      "positive": 0
+    },
+    {
+      "id": 12162,
+      "topicId": 4113,
+      "categoryId": 8,
+      "slug": "introducing-shrincs-zk-post-quantum-bitcoin-upgrade-bip-draft-reference-implementation",
+      "title": "Introducing SHRINCS-ZK: Post-Quantum Bitcoin Upgrade (BIP Draft & Reference Implementation)",
+      "number": 1,
+      "author": {
+        "handle": "sku31",
+        "name": "Sku31",
+        "id": 2371
+      },
+      "createdAt": "2026-12-30T21:31:46.408Z",
+      "positive": 0
+    },
+    {
+      "id": 12160,
+      "topicId": 4108,
+      "categoryId": 7,
+      "slug": "waystone-updates",
+      "title": "Waystone Updates",
+      "number": 5,
+      "author": {
+        "handle": "cbspears",
+        "name": "charlie spears",
+        "id": 11
+      },
+      "createdAt": "2026-12-30T21:15:43.712Z",
+      "positive": 0
+    },
+    {
+      "id": 12159,
+      "topicId": 4108,
+      "categoryId": 7,
+      "slug": "waystone-updates",
+      "title": "Waystone Updates",
+      "number": 4,
+      "author": {
+        "handle": "Specter1",
+        "name": null,
+        "id": 1926
+      },
+      "createdAt": "2026-12-30T21:13:51.080Z",
+      "positive": 2
+    },
+    {
+      "id": 12158,
+      "topicId": 4111,
+      "categoryId": 7,
+      "slug": "predicated-shrincs",
+      "title": "Predicated SHRINCS",
+      "number": 1,
+      "author": {
+        "handle": "adam3us",
+        "name": "Adam Back",
+        "id": 1299
+      },
+      "createdAt": "2026-12-30T21:09:27.031Z",
+      "positive": 3
+    },
+    {
+      "id": 12157,
+      "topicId": 4108,
+      "categoryId": 7,
+      "slug": "waystone-updates",
+      "title": "Waystone Updates",
+      "number": 3,
+      "author": {
+        "handle": "zkchesterton",
+        "name": null,
+        "id": 1979
+      },
+      "createdAt": "2026-12-30T21:07:59.885Z",
+      "positive": 3
+    },
+    {
+      "id": 12156,
+      "topicId": 4107,
+      "categoryId": 7,
+      "slug": "should-p2mr-support-odd-valued-leaf-versions",
+      "title": "Should P2MR support odd-valued leaf versions?",
+      "number": 2,
+      "author": {
+        "handle": "AntoineP",
+        "name": "Antoine Poinsot",
+        "id": 12
+      },
+      "createdAt": "2026-12-30T20:53:50.896Z",
+      "positive": 1
+    },
+    {
+      "id": 12155,
+      "topicId": 4108,
+      "categoryId": 7,
+      "slug": "waystone-updates",
+      "title": "Waystone Updates",
+      "number": 2,
+      "author": {
+        "handle": "chris",
+        "name": "@coinjoined",
+        "id": 875
+      },
+      "createdAt": "2026-12-30T20:49:59.574Z",
+      "positive": 0
+    },
+    {
+      "id": 12152,
+      "topicId": 4108,
+      "categoryId": 7,
+      "slug": "waystone-updates",
+      "title": "Waystone Updates",
+      "number": 1,
+      "author": {
+        "handle": "MattCorallo",
+        "name": "Matt Corallo",
+        "id": 50
+      },
+      "createdAt": "2026-12-30T20:41:35.490Z",
+      "positive": 35
+    },
+    {
+      "id": 12151,
+      "topicId": 4107,
+      "categoryId": 7,
+      "slug": "should-p2mr-support-odd-valued-leaf-versions",
+      "title": "Should P2MR support odd-valued leaf versions?",
+      "number": 1,
+      "author": {
+        "handle": "josh",
+        "name": null,
+        "id": 98
+      },
+      "createdAt": "2026-12-30T20:22:04.193Z",
+      "positive": 0
+    },
+    {
+      "id": 12150,
+      "topicId": 3454,
+      "categoryId": 7,
+      "slug": "reducing-the-stateless-shrincs-signature-size-constructions-trade-offs-and-open-research",
+      "title": "Reducing the stateless SHRINCS signature size: constructions, trade-offs, and open research",
+      "number": 19,
+      "author": {
+        "handle": "Faycal",
+        "name": null,
+        "id": 2026
+      },
+      "createdAt": "2026-12-30T20:11:54.187Z",
+      "positive": 0
+    },
+    {
+      "id": 12149,
+      "topicId": 3835,
+      "categoryId": 7,
+      "slug": "hashstone-hashcover-p-521",
+      "title": "Hashstone: Hashcover + P-521",
+      "number": 276,
+      "author": {
+        "handle": "adam3us",
+        "name": "Adam Back",
+        "id": 1299
+      },
+      "createdAt": "2026-12-30T20:07:28.065Z",
+      "positive": 0
+    },
     {
       "id": 12148,
       "topicId": 3980,
@@ -66,7 +516,7 @@
         "id": 65
       },
       "createdAt": "2026-12-30T16:40:58.724Z",
-      "positive": 1
+      "positive": 2
     },
     {
       "id": 12142,
@@ -96,7 +546,7 @@
         "id": 1979
       },
       "createdAt": "2026-12-30T15:52:37.829Z",
-      "positive": 3
+      "positive": 4
     },
     {
       "id": 12140,
@@ -141,7 +591,7 @@
         "id": 580
       },
       "createdAt": "2026-12-30T15:13:34.668Z",
-      "positive": 15
+      "positive": 22
     },
     {
       "id": 12134,
@@ -28398,6 +28848,59 @@
           "id": 28,
           "slug": "mining-pools",
           "name": "mining-pools"
+        }
+      ]
+    },
+    {
+      "id": 4135,
+      "tags": [
+        {
+          "id": 39,
+          "slug": "post-quantum",
+          "name": "post-quantum"
+        }
+      ]
+    },
+    {
+      "id": 4108,
+      "tags": []
+    },
+    {
+      "id": 4111,
+      "tags": [
+        {
+          "id": 39,
+          "slug": "post-quantum",
+          "name": "post-quantum"
+        }
+      ]
+    },
+    {
+      "id": 4127,
+      "tags": []
+    },
+    {
+      "id": 4113,
+      "tags": [
+        {
+          "id": 39,
+          "slug": "post-quantum",
+          "name": "post-quantum"
+        }
+      ]
+    },
+    {
+      "id": 4107,
+      "tags": [
+        {
+          "id": 3,
+          "slug": "softfork",
+          "name": "softfork"
+        },
+        {
+          "id": 78,
+          "slug": "p2mr",
+          "name": "p2mr"
         }
       ]
     }
