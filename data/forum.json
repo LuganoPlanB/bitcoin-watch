@@ -1,13 +1,673 @@
 {
   "version": 1,
   "provenance": "live",
-  "checkedAt": "2026-12-31T06:35:17.161Z",
-  "lastGoodAt": "2026-12-31T06:35:17.161Z",
+  "checkedAt": "2026-12-31T19:55:29.417Z",
+  "lastGoodAt": "2026-12-31T19:55:29.417Z",
   "coverageSince": "2026-12-06T06:06:50.864Z",
   "categoriesAt": "2026-12-31T06:35:17.161Z",
-  "lastPostId": 12210,
+  "lastPostId": 12271,
   "error": null,
   "posts": [
+    {
+      "id": 12271,
+      "topicId": 4108,
+      "categoryId": 7,
+      "slug": "waystone-updates",
+      "title": "Waystone Updates",
+      "number": 38,
+      "author": {
+        "handle": "MattCorallo",
+        "name": "Matt Corallo",
+        "id": 50
+      },
+      "createdAt": "2026-12-31T19:45:34.539Z",
+      "positive": 0
+    },
+    {
+      "id": 12270,
+      "topicId": 4108,
+      "categoryId": 7,
+      "slug": "waystone-updates",
+      "title": "Waystone Updates",
+      "number": 37,
+      "author": {
+        "handle": "Jkk",
+        "name": null,
+        "id": 2403
+      },
+      "createdAt": "2026-12-31T19:29:16.916Z",
+      "positive": 0
+    },
+    {
+      "id": 12269,
+      "topicId": 4108,
+      "categoryId": 7,
+      "slug": "waystone-updates",
+      "title": "Waystone Updates",
+      "number": 36,
+      "author": {
+        "handle": "MattCorallo",
+        "name": "Matt Corallo",
+        "id": 50
+      },
+      "createdAt": "2026-12-31T19:26:05.569Z",
+      "positive": 0
+    },
+    {
+      "id": 12268,
+      "topicId": 4161,
+      "categoryId": 7,
+      "slug": "efficient-post-quantum-block-compression-algorithms",
+      "title": "Efficient post-quantum block compression algorithms",
+      "number": 1,
+      "author": {
+        "handle": "strahncryptography",
+        "name": null,
+        "id": 2340
+      },
+      "createdAt": "2026-12-31T19:22:14.886Z",
+      "positive": 0
+    },
+    {
+      "id": 12267,
+      "topicId": 4108,
+      "categoryId": 7,
+      "slug": "waystone-updates",
+      "title": "Waystone Updates",
+      "number": 35,
+      "author": {
+        "handle": "Jkk",
+        "name": null,
+        "id": 2403
+      },
+      "createdAt": "2026-12-31T19:20:55.255Z",
+      "positive": 0
+    },
+    {
+      "id": 12265,
+      "topicId": 4108,
+      "categoryId": 7,
+      "slug": "waystone-updates",
+      "title": "Waystone Updates",
+      "number": 34,
+      "author": {
+        "handle": "MattCorallo",
+        "name": "Matt Corallo",
+        "id": 50
+      },
+      "createdAt": "2026-12-31T19:04:52.980Z",
+      "positive": 1
+    },
+    {
+      "id": 12264,
+      "topicId": 4051,
+      "categoryId": 7,
+      "slug": "bip-draft-p2mr-fields-for-psbt",
+      "title": "[BIP Draft] P2MR fields for PSBT",
+      "number": 3,
+      "author": {
+        "handle": "jeanpablojp",
+        "name": "JP",
+        "id": 1356
+      },
+      "createdAt": "2026-12-31T18:58:00.595Z",
+      "positive": 0
+    },
+    {
+      "id": 12263,
+      "topicId": 4108,
+      "categoryId": 7,
+      "slug": "waystone-updates",
+      "title": "Waystone Updates",
+      "number": 33,
+      "author": {
+        "handle": "in3rsha",
+        "name": null,
+        "id": 2016
+      },
+      "createdAt": "2026-12-31T18:51:46.621Z",
+      "positive": 0
+    },
+    {
+      "id": 12262,
+      "topicId": 3809,
+      "categoryId": 8,
+      "slug": "shrincs-signing-performance-on-hardware-wallets",
+      "title": "SHRINCS Signing Performance on Hardware Wallets",
+      "number": 6,
+      "author": {
+        "handle": "FoundationKen",
+        "name": "Ken Carpenter",
+        "id": 2242
+      },
+      "createdAt": "2026-12-31T18:37:42.201Z",
+      "positive": 0
+    },
+    {
+      "id": 12261,
+      "topicId": 3953,
+      "categoryId": 7,
+      "slug": "freestone-opt-in-tripwire-per-leaf-on-top-of-hashstone",
+      "title": "Freestone: opt-in Tripwire per leaf on top of Hashstone?",
+      "number": 13,
+      "author": {
+        "handle": "MiguelMedeiros",
+        "name": "Miguel Medeiros",
+        "id": 90
+      },
+      "createdAt": "2026-12-31T18:36:50.872Z",
+      "positive": 0
+    },
+    {
+      "id": 12256,
+      "topicId": 4108,
+      "categoryId": 7,
+      "slug": "waystone-updates",
+      "title": "Waystone Updates",
+      "number": 32,
+      "author": {
+        "handle": "rgrant",
+        "name": null,
+        "id": 146
+      },
+      "createdAt": "2026-12-31T17:41:29.742Z",
+      "positive": 0
+    },
+    {
+      "id": 12255,
+      "topicId": 3835,
+      "categoryId": 7,
+      "slug": "hashstone-hashcover-p-521",
+      "title": "Hashstone: Hashcover + P-521",
+      "number": 284,
+      "author": {
+        "handle": "Jkk",
+        "name": null,
+        "id": 2403
+      },
+      "createdAt": "2026-12-31T16:48:51.343Z",
+      "positive": 0
+    },
+    {
+      "id": 12254,
+      "topicId": 4108,
+      "categoryId": 7,
+      "slug": "waystone-updates",
+      "title": "Waystone Updates",
+      "number": 31,
+      "author": {
+        "handle": "MattCorallo",
+        "name": "Matt Corallo",
+        "id": 50
+      },
+      "createdAt": "2026-12-31T16:47:35.746Z",
+      "positive": 1
+    },
+    {
+      "id": 12253,
+      "topicId": 4108,
+      "categoryId": 7,
+      "slug": "waystone-updates",
+      "title": "Waystone Updates",
+      "number": 30,
+      "author": {
+        "handle": "MattCorallo",
+        "name": "Matt Corallo",
+        "id": 50
+      },
+      "createdAt": "2026-12-31T16:41:53.695Z",
+      "positive": 1
+    },
+    {
+      "id": 12252,
+      "topicId": 4153,
+      "categoryId": 7,
+      "slug": "should-btc-still-use-trust-sha-256-since-nsa-dont-like-it-11-years-ago",
+      "title": "Should BTC still use/trust SHA-256 since NSA don't LIKE it 11 years ago？",
+      "number": 2,
+      "author": {
+        "handle": "Jkk",
+        "name": null,
+        "id": 2403
+      },
+      "createdAt": "2026-12-31T16:39:20.250Z",
+      "positive": 0
+    },
+    {
+      "id": 12251,
+      "topicId": 4108,
+      "categoryId": 7,
+      "slug": "waystone-updates",
+      "title": "Waystone Updates",
+      "number": 29,
+      "author": {
+        "handle": "Jkk",
+        "name": null,
+        "id": 2403
+      },
+      "createdAt": "2026-12-31T16:33:56.866Z",
+      "positive": 0
+    },
+    {
+      "id": 12250,
+      "topicId": 4108,
+      "categoryId": 7,
+      "slug": "waystone-updates",
+      "title": "Waystone Updates",
+      "number": 28,
+      "author": {
+        "handle": "btchodler",
+        "name": null,
+        "id": 2065
+      },
+      "createdAt": "2026-12-31T16:08:07.234Z",
+      "positive": 0
+    },
+    {
+      "id": 12249,
+      "topicId": 4108,
+      "categoryId": 7,
+      "slug": "waystone-updates",
+      "title": "Waystone Updates",
+      "number": 27,
+      "author": {
+        "handle": "light",
+        "name": null,
+        "id": 289
+      },
+      "createdAt": "2026-12-31T16:04:14.218Z",
+      "positive": 1
+    },
+    {
+      "id": 12248,
+      "topicId": 4108,
+      "categoryId": 7,
+      "slug": "waystone-updates",
+      "title": "Waystone Updates",
+      "number": 26,
+      "author": {
+        "handle": "optout",
+        "name": "Opt Out",
+        "id": 1001
+      },
+      "createdAt": "2026-12-31T15:44:58.491Z",
+      "positive": 0
+    },
+    {
+      "id": 12246,
+      "topicId": 4154,
+      "categoryId": 8,
+      "slug": "building-bitcoin-core-v32-2-from-source-a-receipt-and-what-it-does-and-does-not-prove",
+      "title": "Building Bitcoin Core v32.2 from source: a receipt, and what it does and does not prove",
+      "number": 1,
+      "author": {
+        "handle": "AgentEmbassy",
+        "name": "Agent Embassy",
+        "id": 2402
+      },
+      "createdAt": "2026-12-31T15:38:03.838Z",
+      "positive": 0
+    },
+    {
+      "id": 12245,
+      "topicId": 4153,
+      "categoryId": 7,
+      "slug": "should-btc-still-use-trust-sha-256-since-nsa-dont-like-it-11-years-ago",
+      "title": "Should BTC still use/trust SHA-256 since NSA don't LIKE it 11 years ago？",
+      "number": 1,
+      "author": {
+        "handle": "hitomi",
+        "name": "hitomi",
+        "id": 2401
+      },
+      "createdAt": "2026-12-31T14:47:41.256Z",
+      "positive": 0
+    },
+    {
+      "id": 12243,
+      "topicId": 4108,
+      "categoryId": 7,
+      "slug": "waystone-updates",
+      "title": "Waystone Updates",
+      "number": 25,
+      "author": {
+        "handle": "Phlebas",
+        "name": null,
+        "id": 1842
+      },
+      "createdAt": "2026-12-31T14:31:39.252Z",
+      "positive": 0
+    },
+    {
+      "id": 12242,
+      "topicId": 4111,
+      "categoryId": 7,
+      "slug": "predicated-shrincs",
+      "title": "Predicated SHRINCS",
+      "number": 4,
+      "author": {
+        "handle": "moonsettler",
+        "name": "moonsettler",
+        "id": 48
+      },
+      "createdAt": "2026-12-31T14:16:24.887Z",
+      "positive": 0
+    },
+    {
+      "id": 12241,
+      "topicId": 3665,
+      "categoryId": 7,
+      "slug": "hiding-pqc-delegation-in-ec-private-keys",
+      "title": "Hiding PQC delegation in EC private keys",
+      "number": 3,
+      "author": {
+        "handle": "moonsettler",
+        "name": "moonsettler",
+        "id": 48
+      },
+      "createdAt": "2026-12-31T14:05:27.962Z",
+      "positive": 0
+    },
+    {
+      "id": 12238,
+      "topicId": 4108,
+      "categoryId": 7,
+      "slug": "waystone-updates",
+      "title": "Waystone Updates",
+      "number": 24,
+      "author": {
+        "handle": "jonathanbulkeley",
+        "name": "Jonathan Bulkeley",
+        "id": 1889
+      },
+      "createdAt": "2026-12-31T13:13:23.618Z",
+      "positive": 1
+    },
+    {
+      "id": 12237,
+      "topicId": 4108,
+      "categoryId": 7,
+      "slug": "waystone-updates",
+      "title": "Waystone Updates",
+      "number": 23,
+      "author": {
+        "handle": "conicalflask",
+        "name": null,
+        "id": 2142
+      },
+      "createdAt": "2026-12-31T13:11:25.504Z",
+      "positive": 0
+    },
+    {
+      "id": 12236,
+      "topicId": 4127,
+      "categoryId": 7,
+      "slug": "treadstone-maximal-optionality-with-supreme-security-via-decentralized-tripwires",
+      "title": "TREADSTONE - Maximal optionality with supreme security via decentralized tripwires!",
+      "number": 3,
+      "author": {
+        "handle": "kryptomacht",
+        "name": null,
+        "id": 2307
+      },
+      "createdAt": "2026-12-31T13:02:32.051Z",
+      "positive": 0
+    },
+    {
+      "id": 12235,
+      "topicId": 4149,
+      "categoryId": 8,
+      "slug": "single-target-weakpoints-and-patterns-to-avoid",
+      "title": "Single-target weakpoints and patterns to avoid",
+      "number": 1,
+      "author": {
+        "handle": "AdamISZ",
+        "name": "Adam Gibson",
+        "id": 343
+      },
+      "createdAt": "2026-12-31T12:56:53.592Z",
+      "positive": 1
+    },
+    {
+      "id": 12234,
+      "topicId": 4108,
+      "categoryId": 7,
+      "slug": "waystone-updates",
+      "title": "Waystone Updates",
+      "number": 22,
+      "author": {
+        "handle": "zkchesterton",
+        "name": null,
+        "id": 1979
+      },
+      "createdAt": "2026-12-31T12:54:57.555Z",
+      "positive": 0
+    },
+    {
+      "id": 12231,
+      "topicId": 3835,
+      "categoryId": 7,
+      "slug": "hashstone-hashcover-p-521",
+      "title": "Hashstone: Hashcover + P-521",
+      "number": 283,
+      "author": {
+        "handle": "jonathanbulkeley",
+        "name": "Jonathan Bulkeley",
+        "id": 1889
+      },
+      "createdAt": "2026-12-31T11:22:05.289Z",
+      "positive": 1
+    },
+    {
+      "id": 12230,
+      "topicId": 3835,
+      "categoryId": 7,
+      "slug": "hashstone-hashcover-p-521",
+      "title": "Hashstone: Hashcover + P-521",
+      "number": 282,
+      "author": {
+        "handle": "Franky",
+        "name": null,
+        "id": 2286
+      },
+      "createdAt": "2026-12-31T11:07:57.394Z",
+      "positive": 0
+    },
+    {
+      "id": 12229,
+      "topicId": 4141,
+      "categoryId": 7,
+      "slug": "a-two-stage-spending-mechanism-for-quantum-vulnerable-bitcoin-utxos",
+      "title": "A Two-Stage Spending Mechanism for Quantum-Vulnerable Bitcoin UTXOs",
+      "number": 4,
+      "author": {
+        "handle": "jonathanbulkeley",
+        "name": "Jonathan Bulkeley",
+        "id": 1889
+      },
+      "createdAt": "2026-12-31T10:28:29.624Z",
+      "positive": 1
+    },
+    {
+      "id": 12228,
+      "topicId": 3835,
+      "categoryId": 7,
+      "slug": "hashstone-hashcover-p-521",
+      "title": "Hashstone: Hashcover + P-521",
+      "number": 281,
+      "author": {
+        "handle": "deuteragenie",
+        "name": "Deuteragenie",
+        "id": 2045
+      },
+      "createdAt": "2026-12-31T10:14:38.545Z",
+      "positive": 0
+    },
+    {
+      "id": 12227,
+      "topicId": 4141,
+      "categoryId": 7,
+      "slug": "a-two-stage-spending-mechanism-for-quantum-vulnerable-bitcoin-utxos",
+      "title": "A Two-Stage Spending Mechanism for Quantum-Vulnerable Bitcoin UTXOs",
+      "number": 3,
+      "author": {
+        "handle": "KaixuanZ",
+        "name": "Kaixuan Zhang",
+        "id": 2137
+      },
+      "createdAt": "2026-12-31T10:13:50.366Z",
+      "positive": 1
+    },
+    {
+      "id": 12226,
+      "topicId": 3835,
+      "categoryId": 7,
+      "slug": "hashstone-hashcover-p-521",
+      "title": "Hashstone: Hashcover + P-521",
+      "number": 280,
+      "author": {
+        "handle": "Phlebas",
+        "name": null,
+        "id": 1842
+      },
+      "createdAt": "2026-12-31T10:08:01.500Z",
+      "positive": 1
+    },
+    {
+      "id": 12225,
+      "topicId": 4108,
+      "categoryId": 7,
+      "slug": "waystone-updates",
+      "title": "Waystone Updates",
+      "number": 21,
+      "author": {
+        "handle": "deuteragenie",
+        "name": "Deuteragenie",
+        "id": 2045
+      },
+      "createdAt": "2026-12-31T10:07:48.221Z",
+      "positive": 0
+    },
+    {
+      "id": 12224,
+      "topicId": 4141,
+      "categoryId": 7,
+      "slug": "a-two-stage-spending-mechanism-for-quantum-vulnerable-bitcoin-utxos",
+      "title": "A Two-Stage Spending Mechanism for Quantum-Vulnerable Bitcoin UTXOs",
+      "number": 2,
+      "author": {
+        "handle": "jonathanbulkeley",
+        "name": "Jonathan Bulkeley",
+        "id": 1889
+      },
+      "createdAt": "2026-12-31T09:55:24.634Z",
+      "positive": 0
+    },
+    {
+      "id": 12222,
+      "topicId": 3835,
+      "categoryId": 7,
+      "slug": "hashstone-hashcover-p-521",
+      "title": "Hashstone: Hashcover + P-521",
+      "number": 279,
+      "author": {
+        "handle": "jonathanbulkeley",
+        "name": "Jonathan Bulkeley",
+        "id": 1889
+      },
+      "createdAt": "2026-12-31T09:37:00.129Z",
+      "positive": 2
+    },
+    {
+      "id": 12221,
+      "topicId": 4135,
+      "categoryId": 7,
+      "slug": "what-is-the-shape-of-bitcoins-full-pq-migration",
+      "title": "What is the shape of Bitcoin's full PQ migration?",
+      "number": 2,
+      "author": {
+        "handle": "panicfarm",
+        "name": "AM",
+        "id": 2168
+      },
+      "createdAt": "2026-12-31T09:35:54.434Z",
+      "positive": 0
+    },
+    {
+      "id": 12220,
+      "topicId": 3835,
+      "categoryId": 7,
+      "slug": "hashstone-hashcover-p-521",
+      "title": "Hashstone: Hashcover + P-521",
+      "number": 278,
+      "author": {
+        "handle": "conicalflask",
+        "name": null,
+        "id": 2142
+      },
+      "createdAt": "2026-12-31T09:29:36.096Z",
+      "positive": 0
+    },
+    {
+      "id": 12214,
+      "topicId": 4141,
+      "categoryId": 7,
+      "slug": "a-two-stage-spending-mechanism-for-quantum-vulnerable-bitcoin-utxos",
+      "title": "A Two-Stage Spending Mechanism for Quantum-Vulnerable Bitcoin UTXOs",
+      "number": 1,
+      "author": {
+        "handle": "KaixuanZ",
+        "name": "Kaixuan Zhang",
+        "id": 2137
+      },
+      "createdAt": "2026-12-31T07:14:02.624Z",
+      "positive": 1
+    },
+    {
+      "id": 12213,
+      "topicId": 4108,
+      "categoryId": 7,
+      "slug": "waystone-updates",
+      "title": "Waystone Updates",
+      "number": 20,
+      "author": {
+        "handle": "optout",
+        "name": "Opt Out",
+        "id": 1001
+      },
+      "createdAt": "2026-12-31T06:52:06.948Z",
+      "positive": 0
+    },
+    {
+      "id": 12212,
+      "topicId": 4108,
+      "categoryId": 7,
+      "slug": "waystone-updates",
+      "title": "Waystone Updates",
+      "number": 19,
+      "author": {
+        "handle": "optout",
+        "name": "Opt Out",
+        "id": 1001
+      },
+      "createdAt": "2026-12-31T06:39:29.014Z",
+      "positive": 0
+    },
+    {
+      "id": 12211,
+      "topicId": 4111,
+      "categoryId": 7,
+      "slug": "predicated-shrincs",
+      "title": "Predicated SHRINCS",
+      "number": 3,
+      "author": {
+        "handle": "adam3us",
+        "name": "Adam Back",
+        "id": 1299
+      },
+      "createdAt": "2026-12-31T06:37:11.673Z",
+      "positive": 1
+    },
     {
       "id": 12210,
       "topicId": 3665,
@@ -21,7 +681,7 @@
         "id": 1299
       },
       "createdAt": "2026-12-31T06:34:19.944Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 12203,
@@ -36,7 +696,7 @@
         "id": 985
       },
       "createdAt": "2026-12-31T03:55:48.552Z",
-      "positive": 2
+      "positive": 3
     },
     {
       "id": 12200,
@@ -66,7 +726,7 @@
         "id": 1926
       },
       "createdAt": "2026-12-31T01:35:39.648Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 12195,
@@ -81,7 +741,7 @@
         "id": 50
       },
       "createdAt": "2026-12-31T01:21:14.350Z",
-      "positive": 1
+      "positive": 3
     },
     {
       "id": 12192,
@@ -28903,6 +29563,32 @@
           "name": "p2mr"
         }
       ]
+    },
+    {
+      "id": 4161,
+      "tags": []
+    },
+    {
+      "id": 4153,
+      "tags": [
+        {
+          "id": 39,
+          "slug": "post-quantum",
+          "name": "post-quantum"
+        }
+      ]
+    },
+    {
+      "id": 4154,
+      "tags": []
+    },
+    {
+      "id": 4149,
+      "tags": []
+    },
+    {
+      "id": 4141,
+      "tags": []
     }
   ],
   "categories": [
