@@ -2,7 +2,7 @@
   "version": 1,
   "projectUrl": "https://github.com/orgs/bitcoin/projects/8",
   "provenance": "live",
-  "checkedAt": "2026-12-31T19:55:28.070Z",
+  "checkedAt": "2027-01-01T07:03:49.216Z",
   "lastGoodAt": "2026-12-31T19:55:28.070Z",
   "board": {
     "public": true,
@@ -908,6 +908,6 @@
     "returned": 20,
     "hasNextPage": true
   },
-  "error": null,
-  "state": "ok"
+  "error": "rate-limit",
+  "state": "stale"
 }

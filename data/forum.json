@@ -1,13 +1,283 @@
 {
   "version": 1,
   "provenance": "live",
-  "checkedAt": "2026-12-31T19:55:29.417Z",
-  "lastGoodAt": "2026-12-31T19:55:29.417Z",
+  "checkedAt": "2027-01-01T07:03:49.370Z",
+  "lastGoodAt": "2027-01-01T07:03:49.370Z",
   "coverageSince": "2026-12-06T06:06:50.864Z",
   "categoriesAt": "2026-12-31T06:35:17.161Z",
-  "lastPostId": 12271,
+  "lastPostId": 12305,
   "error": null,
   "posts": [
+    {
+      "id": 12305,
+      "topicId": 4177,
+      "categoryId": 8,
+      "slug": "disclosure-gossip-stall-vulnerability-fixed-in-lnd-v0-20-6-and-v0-21-0",
+      "title": "Disclosure: Gossip stall vulnerability fixed in LND v0.20.6 and v0.21.0",
+      "number": 1,
+      "author": {
+        "handle": "NishantBansal2003",
+        "name": "Nishant Bansal",
+        "id": 1041
+      },
+      "createdAt": "2027-01-01T07:03:37.270Z",
+      "positive": 0
+    },
+    {
+      "id": 12304,
+      "topicId": 3864,
+      "categoryId": 7,
+      "slug": "bip-draft-psbt-sign-all-methods-or-none",
+      "title": "[BIP Draft] PSBT: sign all methods or none",
+      "number": 2,
+      "author": {
+        "handle": "AntPower",
+        "name": "antPower",
+        "id": 1974
+      },
+      "createdAt": "2027-01-01T06:50:37.041Z",
+      "positive": 0
+    },
+    {
+      "id": 12303,
+      "topicId": 4051,
+      "categoryId": 7,
+      "slug": "bip-draft-p2mr-fields-for-psbt",
+      "title": "[BIP Draft] P2MR fields for PSBT",
+      "number": 4,
+      "author": {
+        "handle": "AntPower",
+        "name": "antPower",
+        "id": 1974
+      },
+      "createdAt": "2027-01-01T06:46:48.058Z",
+      "positive": 0
+    },
+    {
+      "id": 12299,
+      "topicId": 3835,
+      "categoryId": 7,
+      "slug": "hashstone-hashcover-p-521",
+      "title": "Hashstone: Hashcover + P-521",
+      "number": 286,
+      "author": {
+        "handle": "Jkk",
+        "name": null,
+        "id": 2403
+      },
+      "createdAt": "2027-01-01T01:55:34.181Z",
+      "positive": 0
+    },
+    {
+      "id": 12295,
+      "topicId": 4171,
+      "categoryId": 7,
+      "slug": "silent-payments-v1-surviving-a-secp256k1-break",
+      "title": "Silent Payments v1: surviving a secp256k1 break",
+      "number": 1,
+      "author": {
+        "handle": "vazertuche",
+        "name": "Vazertuche",
+        "id": 449
+      },
+      "createdAt": "2027-01-01T00:33:13.996Z",
+      "positive": 1
+    },
+    {
+      "id": 12292,
+      "topicId": 3835,
+      "categoryId": 7,
+      "slug": "hashstone-hashcover-p-521",
+      "title": "Hashstone: Hashcover + P-521",
+      "number": 285,
+      "author": {
+        "handle": "Franky",
+        "name": null,
+        "id": 2286
+      },
+      "createdAt": "2027-01-01T00:27:01.896Z",
+      "positive": 0
+    },
+    {
+      "id": 12285,
+      "topicId": 4108,
+      "categoryId": 7,
+      "slug": "waystone-updates",
+      "title": "Waystone Updates",
+      "number": 49,
+      "author": {
+        "handle": "MattCorallo",
+        "name": "Matt Corallo",
+        "id": 50
+      },
+      "createdAt": "2026-12-31T21:10:28.030Z",
+      "positive": 2
+    },
+    {
+      "id": 12284,
+      "topicId": 4108,
+      "categoryId": 7,
+      "slug": "waystone-updates",
+      "title": "Waystone Updates",
+      "number": 48,
+      "author": {
+        "handle": "MattCorallo",
+        "name": "Matt Corallo",
+        "id": 50
+      },
+      "createdAt": "2026-12-31T21:07:15.961Z",
+      "positive": 1
+    },
+    {
+      "id": 12283,
+      "topicId": 4108,
+      "categoryId": 7,
+      "slug": "waystone-updates",
+      "title": "Waystone Updates",
+      "number": 47,
+      "author": {
+        "handle": "Jkk",
+        "name": null,
+        "id": 2403
+      },
+      "createdAt": "2026-12-31T21:01:43.716Z",
+      "positive": 1
+    },
+    {
+      "id": 12281,
+      "topicId": 4108,
+      "categoryId": 7,
+      "slug": "waystone-updates",
+      "title": "Waystone Updates",
+      "number": 46,
+      "author": {
+        "handle": "andrewtoth",
+        "name": "Andrew Toth",
+        "id": 438
+      },
+      "createdAt": "2026-12-31T20:59:49.526Z",
+      "positive": 0
+    },
+    {
+      "id": 12280,
+      "topicId": 4108,
+      "categoryId": 7,
+      "slug": "waystone-updates",
+      "title": "Waystone Updates",
+      "number": 45,
+      "author": {
+        "handle": "Jkk",
+        "name": null,
+        "id": 2403
+      },
+      "createdAt": "2026-12-31T20:44:04.472Z",
+      "positive": 0
+    },
+    {
+      "id": 12279,
+      "topicId": 4108,
+      "categoryId": 7,
+      "slug": "waystone-updates",
+      "title": "Waystone Updates",
+      "number": 44,
+      "author": {
+        "handle": "conicalflask",
+        "name": null,
+        "id": 2142
+      },
+      "createdAt": "2026-12-31T20:34:04.471Z",
+      "positive": 1
+    },
+    {
+      "id": 12278,
+      "topicId": 4108,
+      "categoryId": 7,
+      "slug": "waystone-updates",
+      "title": "Waystone Updates",
+      "number": 43,
+      "author": {
+        "handle": "AntoineP",
+        "name": "Antoine Poinsot",
+        "id": 12
+      },
+      "createdAt": "2026-12-31T20:33:56.588Z",
+      "positive": 2
+    },
+    {
+      "id": 12277,
+      "topicId": 4108,
+      "categoryId": 7,
+      "slug": "waystone-updates",
+      "title": "Waystone Updates",
+      "number": 42,
+      "author": {
+        "handle": "Jkk",
+        "name": null,
+        "id": 2403
+      },
+      "createdAt": "2026-12-31T20:29:53.401Z",
+      "positive": 0
+    },
+    {
+      "id": 12275,
+      "topicId": 4108,
+      "categoryId": 7,
+      "slug": "waystone-updates",
+      "title": "Waystone Updates",
+      "number": 41,
+      "author": {
+        "handle": "conicalflask",
+        "name": null,
+        "id": 2142
+      },
+      "createdAt": "2026-12-31T20:27:01.015Z",
+      "positive": 0
+    },
+    {
+      "id": 12274,
+      "topicId": 4108,
+      "categoryId": 7,
+      "slug": "waystone-updates",
+      "title": "Waystone Updates",
+      "number": 40,
+      "author": {
+        "handle": "Jkk",
+        "name": null,
+        "id": 2403
+      },
+      "createdAt": "2026-12-31T20:25:08.516Z",
+      "positive": 0
+    },
+    {
+      "id": 12273,
+      "topicId": 3789,
+      "categoryId": 7,
+      "slug": "waystone-bitcoin-cryptography-upgrade-proposal",
+      "title": "Waystone: Bitcoin cryptography upgrade proposal",
+      "number": 302,
+      "author": {
+        "handle": "AntoineP",
+        "name": "Antoine Poinsot",
+        "id": 12
+      },
+      "createdAt": "2026-12-31T20:23:17.199Z",
+      "positive": 1
+    },
+    {
+      "id": 12272,
+      "topicId": 4108,
+      "categoryId": 7,
+      "slug": "waystone-updates",
+      "title": "Waystone Updates",
+      "number": 39,
+      "author": {
+        "handle": "conicalflask",
+        "name": null,
+        "id": 2142
+      },
+      "createdAt": "2026-12-31T20:20:47.794Z",
+      "positive": 0
+    },
     {
       "id": 12271,
       "topicId": 4108,
@@ -51,7 +321,7 @@
         "id": 50
       },
       "createdAt": "2026-12-31T19:26:05.569Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 12268,
@@ -66,7 +336,7 @@
         "id": 2340
       },
       "createdAt": "2026-12-31T19:22:14.886Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 12267,
@@ -111,7 +381,7 @@
         "id": 1356
       },
       "createdAt": "2026-12-31T18:58:00.595Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 12263,
@@ -126,7 +396,7 @@
         "id": 2016
       },
       "createdAt": "2026-12-31T18:51:46.621Z",
-      "positive": 0
+      "positive": 1
     },
     {
       "id": 12262,
@@ -216,7 +486,7 @@
         "id": 50
       },
       "createdAt": "2026-12-31T16:41:53.695Z",
-      "positive": 1
+      "positive": 3
     },
     {
       "id": 12252,
@@ -456,7 +726,7 @@
         "id": 1889
       },
       "createdAt": "2026-12-31T11:22:05.289Z",
-      "positive": 1
+      "positive": 2
     },
     {
       "id": 12230,
@@ -29588,6 +29858,20 @@
     },
     {
       "id": 4141,
+      "tags": []
+    },
+    {
+      "id": 4177,
+      "tags": [
+        {
+          "id": 4,
+          "slug": "lightning",
+          "name": "lightning"
+        }
+      ]
+    },
+    {
+      "id": 4171,
       "tags": []
     }
   ],
